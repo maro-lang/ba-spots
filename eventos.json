@@ -1,25 +1,7 @@
 {
  "formato": "citas-bratislava-eventos/1",
- "generado": "2026-11-26T07:18+01:00",
+ "generado": "2026-12-03T07:01+01:00",
  "eventos": [
-  {
-   "n": "8. Benefičná pop-up večera Michala Kordoša",
-   "lugar": "Mlynica Bratislava",
-   "desde": "2026-11-26",
-   "hasta": "2026-11-26",
-   "horario": "",
-   "precio": "Vypredané / Sold out",
-   "desc": "",
-   "web": "https://www.ticketlive.sk/sk/event/beneficna-pop-up-vecera-michala-kordosa-bratislava-26-11-2026",
-   "tickets": "",
-   "fuente": "ticketlive.sk",
-   "id": "imp-be5fd190ce51",
-   "cat": "otro",
-   "t": {
-    "es": "8.ª cena benéfica pop-up de Michal Kordoš",
-    "en": "Michal Kordoš's 8th Charity Pop-up Dinner"
-   }
-  },
   {
    "n": "Aj ja som „Nežná“ Bratislavčanka",
    "lugar": "Stará radnica, Hlavné námestie 501/1",
@@ -41,103 +23,103 @@
    }
   },
   {
-   "n": "Cig Harvey: Si orchestrom i bombou",
-   "lugar": "Galéria Umelka, Dostojevského rad 2",
-   "desde": "2026-11-04",
-   "hasta": "2026-11-30",
-   "horario": "",
-   "precio": "5 €",
-   "desc": "Prostredníctvom súboru Si orchestrom i bombou Cig Harvey pripomína, že si treba vážiť chvíle, z ktorých môže behať mráz po chrbte a ktoré môžu vzbudiť emócie v srdciach – okamihy, ktoré telu i mysli naznačujú, že sú v prítomnosti niečoho výnimočného. Cig Harvey prostredníctvom zdanlivo obyčajných, všedných až banálnych výjavov každodenného života prebúdza úžas, obdiv i vzrušujúci strach z neznámeho a napĺňa ich jedinečnou energiou. Zasnežená ulica sa mení na priestor pokoja a očarenia, ktorý…",
-   "web": "https://goout.net/en/cig-harvey-si-orchestrom-i-bombou/szahuoy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1411,
-   "lng": 17.1174,
-   "id": "imp-976c207b50ee",
-   "cat": "exposicion",
-   "t": {
-    "es": "Cig Harvey: Eres orquesta y bomba",
-    "en": "Cig Harvey: You Are the Orchestra, You Are the Bomb"
-   }
-  },
-  {
-   "n": "Deanna Pizzitelli: Closer (an archive 24 project)",
-   "lugar": "Nová tržnica, Šancová 112",
-   "desde": "2026-11-05",
-   "hasta": "2026-11-30",
+   "n": "Bratislavské Vianoce 2026",
+   "lugar": "Bratislava – rôzne miesta",
+   "desde": "2026-11-27",
+   "hasta": "2027-01-03",
    "horario": "",
    "precio": "Gratis / Free",
-   "desc": "Nová Tržnica v Bratislave predstaví výstavu Closer (an archive 24 project) kanadskej vizuálnej umelkyne a fotografky Deanny Pizzitelli, ktorá žije a tvorí v Bratislave. Výstava prepája fotografiu, print, textil a neón a pozýva návštevníctvo bližšie k osobným spomienkam, fragmentom každodennosti a premenlivým významom obrazov. Pizzitelli pristupuje k svojmu archívu ako k otvorenému materiálu, ku ktorému sa môže opakovane vracať, pretvárať ho a objavovať v ňom nové súvislosti. Staršie fotografie…",
-   "web": "https://goout.net/en/deanna-pizzitelli-closer-an-archive-24-project/szwttoy/",
+   "desc": "Najčarovnejšie obdobie roka prichádza do ulíc Bratislavy tradične v novembri so začiatkom adventu. Všetko sa začína 27. novembra slávnostným otvorením Bratislavských Vianoc a rozsvietením vianočného stromčeka. Mesto sa rozžiari tisíckami svetiel, námestia sa rozvoňajú škoricou, punčom, dobrotami od lokálnych prevádzok, a v uliciach zaznie hudba, vianočný ruch aj koledy. Bratislavské Vianoce sú časom stretnutí, radosti a spoločného prežívania sviatočnej atmosféry – aj v roku 2026 ponúkajú…",
+   "web": "https://goout.net/en/bratislavske-vianoce-2026/szoreqy/",
    "tickets": "",
    "fuente": "GoOut",
-   "lat": 48.158,
-   "lng": 17.1251,
-   "id": "imp-25476512a57a",
-   "cat": "exposicion",
+   "lat": 48.1486,
+   "lng": 17.1077,
+   "id": "imp-788bf702df58",
+   "cat": "ninos",
    "t": {
-    "es": "Deanna Pizzitelli: Closer (an archive 24 project)",
-    "en": "Deanna Pizzitelli: Closer (an archive 24 project)"
+    "es": "Bratislavské Vianoce 2026",
+    "en": "Bratislavské Vianoce 2026"
    }
   },
   {
-   "n": "Dávid Soboň: Počkať, čo?",
-   "lugar": "Danubiana, Vodné dielo Slovensko",
-   "desde": "2026-09-15",
-   "hasta": "2026-11-29",
+   "n": "Elektrické mýty",
+   "lugar": "Pálffyho palác, Panská 19",
+   "desde": "2026-12-03",
+   "hasta": "2027-05-23",
    "horario": "",
    "precio": "",
-   "desc": "Text organizátora: Čítali ste tie encyklopédie? O káve, čokoláde, o sushi či čaji? Dávid Soboň v nich ilustruje, čo ho baví a popritom nám o tom rozpráva. Toľko toho chce povedať. Má na to taký trik: napíše si krátky text a vedľa neho do obrázka namnoží, čo sa do slov nevmestilo. Pokojne skoncentruje aj desať ďalších myšlienok do jedného vlákna. A my sa potom pozeráme... a nevieme sa odtrhnúť. Žiadnych 27 sekúnd (toľko je vraj priemerný čas, koľko vydržíme v galérii pred obrazom a podobné je…",
-   "web": "https://goout.net/en/david-sobon-pockat-co/szvrsmy/",
+   "desc": "Skupinová výstava Elektrické mýty prepája diela GMB s dielami zo zbierky Art Collection Telekom. Viac než 40 umelkýň a umelcov kriticky skúma technologický pokrok, jeho spoločenské dôsledky a postavenie človeka v dnešnom svete. Vybrané diela prostredníctvom sochy, maľby, inštalácie, fotografie, filmu či tapisérie reflektujú širšie spoločensko-politické javy a dejinné zvraty, ktoré majú priamy vplyv na ľudské životy. Spájajú sa v nich osobné i kolektívne, ale aj kozmické a metafyzické…",
+   "web": "https://goout.net/en/elektricke-myty/szwltpy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1422,
+   "lng": 17.1071,
+   "id": "imp-bdc1e2ab951c",
+   "cat": "exposicion",
+   "t": {
+    "es": "Mitos eléctricos",
+    "en": "Electric Myths"
+   }
+  },
+  {
+   "n": "Elektrické mýty",
+   "lugar": "Pálffyho palác, Zámocká 47",
+   "desde": "2026-12-02",
+   "hasta": "2028-05-23",
+   "horario": "",
+   "precio": "",
+   "desc": "Skupinová výstava Elektrické mýty prepája diela GMB s dielami zo zbierky Art Collection Telekom. Viac než 40 umelkýň a umelcov kriticky skúma technologický pokrok, jeho spoločenské dôsledky a postavenie človeka v dnešnom svete. Skupinová výstava Elektrické mýty v priestoroch Pálffyho paláca Galérie mesta Bratislavy (GMB) predstavuje diela viac než 40 medzinárodných umelkýň a umelcov. Historické diela a najnovšie akvizície zo zbierky GMB vstupujú do dialógu s dielami zo zbierky Art Collection…",
+   "web": "https://goout.net/en/elektricke-myty/szupeoy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 0.0,
+   "lng": 0.0,
+   "id": "imp-3085ec4a714c",
+   "cat": "exposicion",
+   "t": {
+    "es": "Mitos eléctricos",
+    "en": "Electric Myths"
+   }
+  },
+  {
+   "n": "Juraj Oravec: Na siedmom poschodí sna",
+   "lugar": "Danubiana, Vodné dielo Slovensko",
+   "desde": "2026-12-01",
+   "hasta": "2027-12-31",
+   "horario": "",
+   "precio": "",
+   "desc": "Juraj Oravec patrí k výrazným predstaviteľom svojej generácie, ktorá vstúpila do slovenského výtvarného umenia na začiatku osemdesiatych rokov. Od jeho prvých maliarskych, grafických a kresliarskych prác ho charakterizoval intelektuálny záujem príbuzný takmer faustovskému smädu po poznaní sveta, vesmíru, prírody, histórie a literatúry. Lákala ho atmosféra doby, babylon času s jeho intenzívnym prežívaním citovosti, zmyslovosti a snahy nadviazať dialóg so súčasnosťou. Oravec ho nadväzuje svojou…",
+   "web": "https://goout.net/en/juraj-oravec-na-siedmom-poschodi-sna/szsotpy/",
    "tickets": "",
    "fuente": "GoOut",
    "lat": 48.0342,
    "lng": 17.2326,
-   "id": "imp-16d28cfefcd0",
+   "id": "imp-eaf2637f358d",
    "cat": "exposicion",
    "t": {
-    "es": "Dávid Soboň: ¿Espera, qué?",
-    "en": "Dávid Soboň: Wait, What?"
+    "es": "Juraj Oravec: En el séptimo piso del sueño",
+    "en": "Juraj Oravec: On the Seventh Floor of a Dream"
    }
   },
   {
-   "n": "Ivan Ouhel: Pod povrchom",
-   "lugar": "Danubiana, Vodné dielo Slovensko",
-   "desde": "2026-09-01",
-   "hasta": "2026-11-29",
+   "n": "Katarína Vavrová: Pamäť neba",
+   "lugar": "Galéria na 1. poschodí, Ventúrska 9",
+   "desde": "2026-12-03",
+   "hasta": "2027-01-15",
    "horario": "",
-   "precio": "",
-   "desc": "Tvorba Ivana Ouhela zaujíma v kontexte českého umenia posledných desaťročí osobité miesto. Hoci bol členom voľného zoskupenia 12/15 Pozdě, ale přece a Umeleckej besedy, jeho maliarsky prejav si vždy zachovával výraznú individualitu. Krajina v jeho diele nikdy nebola iba zobrazením konkrétneho miesta, ale stala sa prostriedkom na zachytenie osobného prežívania, pamäti, pohybu a vzťahu človeka k okolitému svetu. Výstava Pod povrchom predstavuje prierez autorovou tvorbou od 90. rokov až po jeho…",
-   "web": "https://goout.net/en/ivan-ouhel-pod-povrchom/szsdfmy/",
+   "precio": "Gratis / Free",
+   "desc": "Výstava Pamäť neba predstavuje výber z tvorby Kataríny Vavrovej venovaný biblickým témam, ktoré sú prirodzenou a celoživotnou súčasťou jej umeleckého sveta. Autorka sa nimi intenzívne zaoberá už od čias vysokoškolských štúdií. Výrazným impulzom sa pre ňu stal študijný pobyt v Taliansku, predovšetkým návšteva Assisi, kde ju hlboko oslovila duchovná atmosféra miesta, jeho umenie a odkaz kresťanskej tradície. Vystavené diela otvárajú známe biblické príbehy a motívy, ktoré autorka interpretuje…",
+   "web": "https://goout.net/en/katarina-vavrova-pamat-neba/szhlvpy/",
    "tickets": "",
    "fuente": "GoOut",
-   "lat": 48.0342,
-   "lng": 17.2326,
-   "id": "imp-e31814dc48e0",
+   "lat": 48.1431,
+   "lng": 17.1064,
+   "id": "imp-44eb86db05a1",
    "cat": "exposicion",
    "t": {
-    "es": "Ivan Ouhel: Bajo la superficie",
-    "en": "Ivan Ouhel: Beneath the Surface"
-   }
-  },
-  {
-   "n": "Josh Edgoose: Swingujúci Londýn",
-   "lugar": "Galéria Umelka, Dostojevského rad 2",
-   "desde": "2026-11-04",
-   "hasta": "2026-11-30",
-   "horario": "",
-   "precio": "5 €",
-   "desc": "Joshua „Josh“ Edgoose má na Instagrame prezývku „Spicy Meatball“. Prečo? Nikto nevie. A presne tak pôsobia aj jeho fotografie: jemne a zároveň pikantne. Josh Edgoose, kameraman so silným záujmom o farbu, zhody okolností a šťastné náhody (ako sám hovorí), fotografuje presne tie obrazy, ktoré by si každý želal zachytiť. V jeho pohľade ožíva každodennosť, banalita aj obyčajnosť. A farby rozhodne nechýbajú. Vidieť hlavné mesto Anglicka jeho očami je ako objaviť Kodachrome po desaťročiach…",
-   "web": "https://goout.net/en/josh-edgoose-swingujuci-londyn/szehuoy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1411,
-   "lng": 17.1174,
-   "id": "imp-ec902b2bfd30",
-   "cat": "exposicion",
-   "t": {
-    "es": "Josh Edgoose: el Londres de los sesenta",
-    "en": "Josh Edgoose: Swinging London"
+    "es": "Katarína Vavrová: La memoria del cielo",
+    "en": "Katarína Vavrová: Memory of Heaven"
    }
   },
   {
@@ -221,26 +203,6 @@
    }
   },
   {
-   "n": "Mesiac fotografie 2026",
-   "lugar": "Bratislava – rôzne miesta",
-   "desde": "2026-11-02",
-   "hasta": "2026-11-30",
-   "horario": "",
-   "precio": "",
-   "desc": "Mesiac fotografie je najdlhšie trvajúci domáci a zároveň medzinárodne uznávaný festival na Slovensku. V poradí 36. ročník prináša v novembri unikátne výstavy klasikov aj súčasných autorov, krsty a prezentácie kníh, či vzdelávacie podujatia.",
-   "web": "https://goout.net/en/mesiac-fotografie-2026/szyduoy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1486,
-   "lng": 17.1077,
-   "id": "imp-7d185ea2fccd",
-   "cat": "festival",
-   "t": {
-    "es": "Mes de la Fotografía 2026",
-    "en": "Month of Photography 2026"
-   }
-  },
-  {
    "n": "Mestológia",
    "lugar": "TU–BA, Štúrová 12/4",
    "desde": "2026-11-01",
@@ -261,43 +223,23 @@
    }
   },
   {
-   "n": "Next 2026: Advanced Music Festival",
-   "lugar": "A4 – priestor súčasnej kultúry, Karpatská 2",
-   "desde": "2026-11-25",
-   "hasta": "2026-11-29",
+   "n": "Peter Župník: Pohľad – Oltár Majstra Pavla",
+   "lugar": "Pistoriho palác, Štefánikova 25",
+   "desde": "2026-12-03",
+   "hasta": "2027-01-14",
    "horario": "",
-   "precio": "69–159 €",
-   "desc": "Festival Next prezentuje aktuálnu tvorbu umelcov z celého sveta, hrajúcich živú a inšpiratívnu súčasnú hudbu bez žánrových obmedzení. Jeho názov symbolizuje spojenie výrazov „new“ a „experimental“. Radikálne melódie, živelné improvizácie, neošúchané zvuky, originálne hudobné techniky a koncepty, akustické nástroje aj inovatívna elektronika či multimediálne projekty. Už po 27. krát sa možno tešiť na päť dní inšpiratívnej hudby a zvukového umenia vyjadrujúceho dnešnú dobu vo viacerých…",
-   "web": "https://goout.net/en/next-2026-advanced-music-festival/szxpooy/",
+   "precio": "Gratis / Free",
+   "desc": "Výstava ponúka pôsobivé pohľady na hlavný oltár v Bazilike sv. Jakuba v Levoči. Fotografie vznikli v čase, keď prebiehalo reštaurovanie a autor mal jedinečnú možnosť vidieť a zachytiť unikátne dielo zblízka. Jeho zábery odkrývajú nové možnosti vnímania a nazerania na tvorbu Majstra Pavla z Levoče. Neskorogotický rezbár a sochár Majster Pavol je tvorcom najvyššieho dreveného oltára na svete, ktorý sa nachádza v levočskej Bazilike sv. Jakuba. Po roku 1500 sa usadil v Levoči, kde si zriadil…",
+   "web": "https://goout.net/en/peter-zupnik-pohlad-oltar-majstra-pavla/szilvpy/",
    "tickets": "",
    "fuente": "GoOut",
-   "lat": 48.1571,
-   "lng": 17.1136,
-   "id": "imp-13920c18dfff",
+   "lat": 48.1522,
+   "lng": 17.1065,
+   "id": "imp-50a000881f23",
    "cat": "exposicion",
    "t": {
-    "es": "Next 2026: Advanced Music Festival",
-    "en": "Next 2026: Advanced Music Festival"
-   }
-  },
-  {
-   "n": "Peter Dench: Vládnuca trieda",
-   "lugar": "Galéria Umelka, Dostojevského rad 2",
-   "desde": "2026-11-04",
-   "hasta": "2026-11-30",
-   "horario": "",
-   "precio": "5 €",
-   "desc": "Má Peter Dench rád Anglicko? Narodil sa v roku 1972 v deň sviatku Sv. Juraja a vyrastal v krajine, ktorá prechádzala dramatickými zmenami, zmietaná medzi konzervatívnymi tradíciami a túžbou po pokroku. Fascinovali ho obrazy, vďaka čomu sa čoskoro začal venovať dokumentárnej fotografii. Cestoval po svojej domovine, od najodľahlejších kútov vidieka cez veľké mestá až po prímorské mestečká, kde počasie využíva každú príležitosť, aby prekazilo turistom plány. Jeho fotografie zachytávajú svojrázne,…",
-   "web": "https://goout.net/en/peter-dench-vladnuca-trieda/szghuoy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1411,
-   "lng": 17.1174,
-   "id": "imp-aa998bae21db",
-   "cat": "exposicion",
-   "t": {
-    "es": "Peter Dench: La clase dirigente",
-    "en": "Peter Dench: The Ruling Class"
+    "es": "Peter Župník: Mirada – Retablo del Maestro Pablo",
+    "en": "Peter Župník: A Glimpse – The Altar of Master Pavol"
    }
   },
   {
@@ -318,46 +260,6 @@
    "t": {
     "es": "Historias de Irlanda",
     "en": "Stories from Ireland"
-   }
-  },
-  {
-   "n": "Před objektivem Jindřich Štreit",
-   "lugar": "Univerzitná knižnica, Ventúrska 11",
-   "desde": "2026-11-07",
-   "hasta": "2026-11-30",
-   "horario": "",
-   "precio": "Gratis / Free",
-   "desc": "V rámci mezinárodního festivalu Měsíc fotografie 2026 představí výstava nazvaná Před objektivem Jindřich Štreit jedinečný pohled na jednoho z nejvýznamnějších českých dokumentárních fotografů při příležitosti jeho 80. narozenin. Jindřich Štreit patří k nejfotografovanějším osobnostem české fotografie, avšak dosud neměl výstavu, která by mapovala, jak ho během jeho bohatého života i kariéry zachytili jeho kolegové, studenti, přátelé a blízcí.",
-   "web": "https://goout.net/en/pred-objektivem-jindrich-streit/szfrroy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1438,
-   "lng": 17.1066,
-   "id": "imp-a08922d11fb6",
-   "cat": "exposicion",
-   "t": {
-    "es": "Jindřich Štreit frente a la cámara",
-    "en": "Jindřich Štreit in Front of the Lens"
-   }
-  },
-  {
-   "n": "Radostina Doganova: Aj dnes stále prichádzam",
-   "lugar": "Staromestská galéria Zichy, Ventúrska 9",
-   "desde": "2026-10-09",
-   "hasta": "2026-11-27",
-   "horario": "",
-   "precio": "Gratis / Free",
-   "desc": "Komorná prezentácia maliarky Radostiny Doganovej je zamyslením zrelej (ženy) autorky nad vlastnou telesnosťou. V sérii skicovitých malieb, bez snahy o idealizáciu, dáva poctu ženskému telu. Na prvý pohľad je to séria „neatraktívnych“ častí „postfaktuálnej Venuše“, no práve v odmietnutí tela ako sexuálneho objektu nachádza jeho inú – bezprostrednejšiu podobu. Telo a jeho detaily v jej optike už nie je vystavené pohľadu ako objekt túžby, ale stáva sa nositeľom skúsenosti, zraniteľnosti, identity…",
-   "web": "https://goout.net/en/radostina-doganova-aj-dnes-stale-prichadzam/szcpjny/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1431,
-   "lng": 17.1064,
-   "id": "imp-db5f09a43986",
-   "cat": "exposicion",
-   "t": {
-    "es": "Radostina Doganova: Todavía hoy sigo llegando",
-    "en": "Radostina Doganova: Still Arriving Today"
    }
   },
   {
@@ -401,23 +303,23 @@
    }
   },
   {
-   "n": "Samotári",
-   "lugar": "Pistoriho palác, Štefánikova 25",
-   "desde": "2026-11-07",
-   "hasta": "2026-11-29",
+   "n": "Silvestrovský Lužifčák naživo",
+   "lugar": "Kácečko, Kamenné námestie 1/a",
+   "desde": "2026-12-03",
+   "hasta": "2026-12-03",
    "horario": "",
-   "precio": "Gratis / Free",
-   "desc": "Život dobrovoľných a nedobrovoľných samotárov pohľadom študentov a čerstvých absolventov Institutu tvůrčí fotografie FPF Slezské univerzity v Opavě. V strednej Európe ešte nikdy nežilo toľko osamelých. V roku 1930 v Česku žilo v jednočlenných domácnostiach 8 percent ľudí, v roku 2021 ich už bolo 39 percent, na Slovensku 35 percent a v Poľsku 23 percent. Kým pred sto rokmi v Prahe žili v jednom byte v priemere štyria ľudia, dnes v takmer polovici bytov býva jedna osoba. Už to zďaleka nie sú len…",
-   "web": "https://goout.net/en/samotari/szkguoy/",
-   "tickets": "",
+   "precio": "17 €",
+   "desc": "Text organizátora: Trendy sa aj tento rok vráti do Lužifčáka, aby s vami, Lužinom a Žifčákom odpálil ten najlepší Silvester. Aby ste si vy potom mohli zažiť aj ten s kamošmi a rodinou, nahrávame už 3. decembra v Kácečku. Podujatie nie je vhodné pre osoby mladšie ako 15 rokov.",
+   "web": "https://goout.net/en/silvestrovsky-luzifcak-nazivo/szwbtky/",
+   "tickets": "https://goout.net/en/silvestrovsky-luzifcak-nazivo/szwbtky/",
    "fuente": "GoOut",
-   "lat": 48.1522,
-   "lng": 17.1065,
-   "id": "imp-fb79dd6f01f5",
-   "cat": "exposicion",
+   "lat": 48.1454,
+   "lng": 17.114,
+   "id": "imp-02357ec8616e",
+   "cat": "otro",
    "t": {
-    "es": "Solitarios",
-    "en": "Loners"
+    "es": "Lužifčák de Fin de Año, en vivo",
+    "en": "Lužifčák New Year's Eve Special, Live"
    }
   },
   {
@@ -438,26 +340,6 @@
    "t": {
     "es": "Space to Space",
     "en": "Space to Space"
-   }
-  },
-  {
-   "n": "Spicy Depository",
-   "lugar": "Múzeum mesta Bratislavy, Radničná 1",
-   "desde": "2025-08-27",
-   "hasta": "2026-12-01",
-   "horario": "",
-   "precio": "",
-   "desc": "Témy, o ktorých sa v múzeách tradične mlčí. Séria komunitných podujatí Spicy Depository sa bude usilovať o sebareflexiu v rámci súčasnej muzeológie a prinášať nové prístupy k tomu, ako zbierky spracovávať, ako rozširovať hranice múzea a ako vytvárať inkluzívnejšie a angažovanejšie múzeum dneška. V novej sérii bude depozitár MMB otvorený témam, o ktorých sa v múzejných priestoroch tradične mlčí. Sexualita, migrácia či pôvod zbierkových predmetov získaných za nejasných okolností, sú spracované…",
-   "web": "https://goout.net/en/spicy-depository/szccvxx/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1434,
-   "lng": 17.1091,
-   "id": "imp-af67ac034008",
-   "cat": "charla",
-   "t": {
-    "es": "Spicy Depository",
-    "en": "Spicy Depository"
    }
   },
   {
@@ -521,63 +403,23 @@
    }
   },
   {
-   "n": "Tomáš Bulánek: Severným Vietnamom a Laosom",
-   "lugar": "Staromestská knižnica, Záhrebská 8",
-   "desde": "2026-10-09",
-   "hasta": "2026-11-30",
+   "n": "Večerný výhľad z veže Starej radnice",
+   "lugar": "Stará radnica, Hlavné námestie 501/1",
+   "desde": "2026-11-28",
+   "hasta": "2026-12-31",
    "horario": "",
-   "precio": "Gratis / Free",
-   "desc": "Fotografická výstava Tomáša Bulánka približuje cestu severným Vietnamom a Laosom, ktorú podnikol s kamarátom v novembri 2024. Navštívili Hanoi, Dien Bien Phu a Ninh Binh, v Laose sa plavili po rieke Nam Ou z Muang Khua do Nong Khiaw. Fotografie zachytávajú krásu miestnej krajiny, každodenný život aj ľudí, ktorých na ceste stretol. Autorovi učarovala najmä bezprostrednosť a láskavosť ľudí na vidieku, ale aj kontrast medzi rýchlo sa meniacim Vietnamom a Laosom, ktorý dodnes nesie stopy vojny.…",
-   "web": "https://goout.net/en/tomas-bulanek-severnym-vietnamom-a-laosom/szhhepy/",
+   "precio": "4 €",
+   "desc": "Veža Starej radnice ponúka od 28. novembra do konca decembra každý piatok, sobotu a nedeľu večerný výhľad na vianočnú Bratislavu až do 20:00. Návštevníci si môžu vychutnať pohľad na rozžiarené vianočné trhy na Hlavnom námestí aj na večernú panorámu mesta. Posledný vstup na vežu je o 19:30.",
+   "web": "https://goout.net/en/vecerny-vyhlad-z-veze-starej-radnice/szffvpy/",
    "tickets": "",
    "fuente": "GoOut",
-   "lat": 48.1561,
-   "lng": 17.1162,
-   "id": "imp-5ac49c8f0661",
-   "cat": "exposicion",
-   "t": {
-    "es": "Tomáš Bulánek: Por el norte de Vietnam y Laos",
-    "en": "Tomáš Bulánek: Through Northern Vietnam and Laos"
-   }
-  },
-  {
-   "n": "Vladimír Židlický: Reinterpretace leteckých fotografií z I. světové války",
-   "lugar": "Pistoriho palác, Štefánikova 25",
-   "desde": "2026-11-07",
-   "hasta": "2026-11-29",
-   "horario": "",
-   "precio": "Gratis / Free",
-   "desc": "Text organizátora: Soubor reinterpretací původních leteckých fotografií z I. světové války jsem vytvořil na památku mého dědečka, který v této válce jako osmadvacetiletý záložní důstojník rakousko-uherské armády padl. Hrou osudu jsem jako mladý hoch našel na půdě mezi starými fotografiemi několik originálních kontaktních fotografií (formát 6 × 9 a 6 × 4,5 cm) z té doby. Jednalo se o letecké fotografie patrně z italské fronty. Nevím, jak tyto fotografie souvisely s osudy mého dědečka v této…",
-   "web": "https://goout.net/en/vladimir-zidlicky-reinterpretace-leteckych-fotografii-z-i-svetove-valky/szeeuoy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1522,
-   "lng": 17.1065,
-   "id": "imp-14699f22d22e",
-   "cat": "exposicion",
-   "t": {
-    "es": "Vladimír Židlický: Fotos aéreas de la Primera Guerra Mundial reinterpretadas",
-    "en": "Vladimír Židlický: WWI Aerial Photographs Reinterpreted"
-   }
-  },
-  {
-   "n": "Zbierka oblečenia pre DePaul Slovensko",
-   "lugar": "Staromestská knižnica, Blumentálska 10/a",
-   "desde": "2026-11-23",
-   "hasta": "2026-11-27",
-   "horario": "",
-   "precio": "Gratis / Free",
-   "desc": "S jesenným počasím klesajú teploty, prichádza obdobie, ktoré je pre ľudí bez domova náročné. Staromestská knižnica každoročne organizuje zbierku oblečenia pre Depaul Slovensko, ktorá sa venuje pomoci ľuďom bez domova. Pridajte sa aj vy a pomôžte im prežiť zimu. Zbierame: Pánske oblečenie: zimné topánky a tenisky veľ. 40 - 44, nohavice, tepláky, bundy (zimné a prechodné), mikiny, tričká, spodné prádlo, ponožky, rukavice, čiapky, šiltovky Potraviny: paštéty, konzervy s otváraním, káva, čaj,…",
-   "web": "https://goout.net/en/zbierka-oblecenia-pre-depaul-slovensko/szvgepy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1528,
-   "lng": 17.1196,
-   "id": "imp-aa21a6abf3d8",
+   "lat": 48.1437,
+   "lng": 17.1087,
+   "id": "imp-4391f5877464",
    "cat": "otro",
    "t": {
-    "es": "Colecta de ropa para DePaul Eslovaquia",
-    "en": "Clothing Drive for DePaul Slovakia"
+    "es": "Vista nocturna desde la torre del Ayuntamiento Viejo",
+    "en": "Evening view from the Old Town Hall tower"
    }
   },
   {
@@ -603,1633 +445,21 @@
   {
    "n": "Vincent van Gogh",
    "lugar": "Sport Mall, Hodonínska 27",
-   "desde": "2026-11-26",
-   "hasta": "2026-11-26",
+   "desde": "2026-12-03",
+   "hasta": "2026-12-03",
    "horario": "09:00",
    "precio": "10–56 €",
    "desc": "„Snívam o svojom obraze – a potom maľujem svoj sen.“ Vincent van Gogh Unikatna imerzívna výstava vás vtiahne priamo do sveta farieb, emócií a príbehov jedného z najslávnejších predstaviteľov postimpresionizmu. A nemusíte byť práve znalcom umenia, aby ste si Van Gogha a jeho príbeh zamilovali! Stačí prísť a nechať sa uniesť. Spoznajte jedného z najikonickejších umelcov histórie tak, ako ste si to nikdy nedokázali predstaviť. Imerzívna výstava Vincent van Gogh premení priestory Sport Mall…",
-   "web": "https://goout.net/en/vincent-van-gogh/szcriky/",
-   "tickets": "https://goout.net/en/vincent-van-gogh/szcriky/",
+   "web": "https://goout.net/en/vincent-van-gogh/szxsiky/",
+   "tickets": "https://goout.net/en/vincent-van-gogh/szxsiky/",
    "fuente": "GoOut",
    "lat": 48.2081,
    "lng": 17.0402,
-   "id": "imp-78b827331812",
+   "id": "imp-2af47742e3ac",
    "cat": "exposicion",
    "t": {
     "es": "Vincent van Gogh",
     "en": "Vincent van Gogh"
-   }
-  },
-  {
-   "n": "Zrecykluj knihu: Vianočné dekorácie",
-   "lugar": "Staromestská knižnica, Záhrebská 8",
-   "desde": "2026-11-26",
-   "hasta": "2026-11-26",
-   "horario": "17:30",
-   "precio": "Gratis / Free",
-   "desc": "Staré knihy, nové vianočné príbehy. Zo stránok starých kníh vzniknú jedinečné vianočné ozdoby – jemné, poetické a plné osobitého šarmu. Počas workshopu si vyskúšate prácu s papierom, strihanie, lepenie a tvorbu dekorácií, ktoré dodajú vašim sviatkom ručne vyrábanú krásu. Pridajte sa k workshopu plnému strihania, lepenia a vianočnej atmosféry. Príďte si po práci oddýchnuť od každodenných starostí a ponorte sa do kreatívneho procesu tvorby vlastných vianočných dekorácií. Spolu s Lenkou z…",
-   "web": "https://goout.net/en/zrecykluj-knihu-vianocne-dekoracie/szehepy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1561,
-   "lng": 17.1162,
-   "id": "imp-8b27a188f12b",
-   "cat": "otro",
-   "t": {
-    "es": "Recicla un libro: adornos navideños",
-    "en": "Recycle a Book: Christmas Decorations"
-   }
-  },
-  {
-   "n": "AWS User Group KRK meetup #78 with Remitly",
-   "lugar": "",
-   "desde": "2026-11-26",
-   "hasta": "2026-11-26",
-   "horario": "18:00",
-   "precio": "",
-   "desc": "AWS meetup is back with a new chapter. Mark your calendar and stay in the loop for more info. 🗓 Save the Date 🍔 + 🍺 = Let's gather around appetizers and beverages at Remitly or Watch the stream on YouTube ([link](https://youtube.com/live/frkPeVh7TZs)) Hosted by: Maciej Lelusz, AWS Hero AWS Community Builders: Maria Kmita & Paweł Kusiński 🎤 Speakers: 〰️ Marek Szlagor, Staff Infrastructure Engineer at Remitly From 1 to N: Splitting a Monolith EKS Cluster Without Breaking Production 〰️ Pawel…",
-   "web": "https://www.meetup.com/aws-user-group-krakow/events/317102231/",
-   "tickets": "",
-   "fuente": "Meetup",
-   "id": "imp-06d9dc733b27",
-   "cat": "charla",
-   "t": {
-    "es": "AWS User Group KRK meetup #78 with Remitly",
-    "en": "AWS User Group KRK meetup #78 with Remitly"
-   }
-  },
-  {
-   "n": "Neskutočné príbehy Mórica Beňovského",
-   "lugar": "Bratislavské bábkové divadlo, Dunajská 36",
-   "desde": "2026-11-26",
-   "hasta": "2026-11-26",
-   "horario": "18:00",
-   "precio": "9 €",
-   "desc": "Inscenácia, ktorá prepája historické dobrodružstvo s fantáziou, baví aj učí a je určená mladším aj starším divákom, ktorí milujú cestovanie, humor a veľké príbehy. Dobrodružné a napínavé divadelné putovanie Mórica Beňovského prináša jeho neuveriteľný životný príbeh ako jedného z najznámejších dobrodruhov 18. storočia. Móric Beňovský – vojak, moreplavec, utečenec a legendárny kráľ Madagaskaru – vezme na cestu od Európy cez drsnú Kamčatku, nehostinné more až po exotické Japonsko či Taiwan. S…",
-   "web": "https://goout.net/en/neskutocne-pribehy-morica-benovskeho/szqoroy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1453,
-   "lng": 17.118,
-   "id": "imp-ac8a7eed070b",
-   "cat": "teatro",
-   "t": {
-    "es": "Las increíbles historias de Mauricio Beňovský",
-    "en": "The Incredible Stories of Maurice Benyovszky"
-   }
-  },
-  {
-   "n": "Zeleň v meste s Lenkou Márföldy",
-   "lugar": "Zichyho palác, Ventúrska 265/9",
-   "desde": "2026-11-26",
-   "hasta": "2026-11-26",
-   "horario": "18:00",
-   "precio": "20 €",
-   "desc": "V novembri sa na workshope s Lenkou Márföldy bude vyrábať adventný veniec.",
-   "web": "https://goout.net/en/zelen-v-meste-s-lenkou-marfoldy/szuqtoy/",
-   "tickets": "https://goout.net/en/zelen-v-meste-s-lenkou-marfoldy/szuqtoy/",
-   "fuente": "GoOut",
-   "lat": 48.1431,
-   "lng": 17.1064,
-   "id": "imp-d256552fd7fa",
-   "cat": "otro",
-   "t": {
-    "es": "Verde en la ciudad, con Lenka Márföldy",
-    "en": "Green in the City with Lenka Márföldy"
-   }
-  },
-  {
-   "n": "Noc vonku: spolupráca s Faust a o.z. Vagus",
-   "lugar": "Apponyiho palác, Radničná 577/1",
-   "desde": "2026-11-26",
-   "hasta": "2026-11-26",
-   "horario": "19:00",
-   "precio": "8 €",
-   "desc": "Aký je to pocit, keď sa do práce či za inými povinnosťami človek náhli po noci strávenej na ulici? Na Slovensku žije bez domova viac ako 71 000 ľudí, pričom približne ďalších 890 000 žije na hranici chudoby alebo sociálneho vylúčenia. Ide o vážny problém, ktorý potrebuje systémové riešenia. Aj preto sa Múzeum mesta Bratislavy v spolupráci s barom Faust zapája do iniciatívy Noc vonku, počas ktorej pozýva prespať vo vlastných spacákoch na nádvorí Apponyiho paláca. Príležitosť získať tak…",
-   "web": "https://goout.net/en/noc-vonku-spolupraca-s-faust-a-o-z-vagus/szrltoy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1434,
-   "lng": 17.1091,
-   "id": "imp-6fcce7397567",
-   "cat": "otro",
-   "t": {
-    "es": "Una noche a la intemperie (con Faust y Vagus)",
-    "en": "A Night Outside (with Faust and Vagus)"
-   }
-  },
-  {
-   "n": "Štefan Margita 70",
-   "lugar": "Reduta (Slovenská filharmónia), Medená 3",
-   "desde": "2026-11-26",
-   "hasta": "2026-11-26",
-   "horario": "19:00",
-   "precio": "20–25 €",
-   "desc": "Slovenská filharmónia",
-   "web": "https://www.filharmonia.sk/c2-2026",
-   "tickets": "https://www.filharmonia.sk/c2-2026",
-   "fuente": "Slovenská filharmónia",
-   "id": "imp-5095e2e50bc2",
-   "cat": "concierto",
-   "t": {
-    "es": "Štefan Margita 70",
-    "en": "Štefan Margita 70"
-   }
-  },
-  {
-   "n": "Irish Jam Session",
-   "lugar": "Dungeon Pub, Štefánikova 14",
-   "desde": "2026-11-26",
-   "hasta": "2026-11-26",
-   "horario": "19:30",
-   "precio": "",
-   "desc": "Ďalšia zo série jam session pre všetkých milovníkov írskej a keltskej hudby, ktorá sa koná v Dungeon Pub.",
-   "web": "https://goout.net/en/irish-jam-session/sznjfqy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1531,
-   "lng": 17.1069,
-   "id": "imp-df71e8e0d631",
-   "cat": "otro",
-   "t": {
-    "es": "Irish Jam Session",
-    "en": "Irish Jam Session"
-   }
-  },
-  {
-   "n": "Bratislavský Kaviár zimný",
-   "lugar": "Kácečko, Kamenné námestie 1/a",
-   "desde": "2026-11-26",
-   "hasta": "2026-11-26",
-   "horario": "20:00",
-   "precio": "14.99 €",
-   "desc": "Text organizátora: Tí najvyberanejší stand-up komici sa stretnú, aby vás spoločne zabavili v panelovej show Bratislavský Kaviár. Nie, toto nie je stand-up, tu uvidíte naozajstné zákulisie slovenského humoru. Traja komici komentujú aktuálne udalosti. Show vedie hviezda podcastu Lužifčák – Jakub Lužina a jeho verný sidekick Matej Moško. Trochu sa to podobá tým najlepším dielom Sedem s.r.o. Akurát, že sme mladší, zábavní, máme Lužinu a fungujeme aj na internete (napriek tomu, že máme Lužinu).…",
-   "web": "https://goout.net/en/bratislavsky-kaviar-zimny/szshxcy/",
-   "tickets": "https://goout.net/en/bratislavsky-kaviar-zimny/szshxcy/",
-   "fuente": "GoOut",
-   "lat": 48.1454,
-   "lng": 17.114,
-   "id": "imp-3450d024fc3c",
-   "cat": "otro",
-   "t": {
-    "es": "Bratislavský Kaviár: edición de invierno",
-    "en": "Bratislavský Kaviár: Winter Edition"
-   }
-  },
-  {
-   "n": "Nu Spirit Live: Prezident Lourajder + Hey Emil",
-   "lugar": "Nu Spirit Bar, Medená 96/16",
-   "desde": "2026-11-26",
-   "hasta": "2026-11-26",
-   "horario": "20:00",
-   "precio": "",
-   "desc": "Po dlhšom čase bude v Nu Spirit Bare znieť rap. Postará sa o to Prezident Lourajder, ktorý patrí k výrazným postavám domácej rapovej scény. Tento rok zavŕšil Prezident Lourajder albumovú trilógiu Opus Magnum albumom Final: Opus Magnum 3 a skladby z neho zaznejú aj na koncerte. Večer prinesie premyslený rap so sofistikovanými beatmi a textami, ktoré ďaleko presahujú bežné hip hopové klišé. Prezident Lourajder patrí k rapperom, ktorí majú čo povedať a vedia to povedať originálne. Sprevádzať ho…",
-   "web": "https://goout.net/en/nu-spirit-live-prezident-lourajder+hey-emil/sznwupy/",
-   "tickets": "https://www.ticketportal.sk/event/Nu-Spirit-LIVE-Prezident-Lourajder-DJ-Set-by-Hey-Emil",
-   "fuente": "GoOut",
-   "lat": 48.1422,
-   "lng": 17.1129,
-   "id": "imp-4b4c1aff2ec8",
-   "cat": "concierto",
-   "t": {
-    "es": "Nu Spirit Live: Prezident Lourajder + Hey Emil",
-    "en": "Nu Spirit Live: Prezident Lourajder + Hey Emil"
-   }
-  },
-  {
-   "n": "Žena s ovocím",
-   "lugar": "Šafko Klub, Šafárikovo nám. 7",
-   "desde": "2026-11-26",
-   "hasta": "2026-11-27",
-   "horario": "20:30",
-   "precio": "15–17 €",
-   "desc": "Koncert formácie Žena s ovocím v bratislavskom klube Šafko. Po niekoľkoročnej odmlke sa na pódiá vracia formácia Žena s ovocím, ktorú tvoria slovenskí multiinštrumentalisti Marián Slávka, Andrej Hruška a Juraj Námešný. Ich piesne rozprávajú osobné príbehy, starosti i radosti a nesú v sebe inšpirácie tvorbou Deža Ursinyho, Jara Filipa, Andreja Šebana a Mareka Brezovského. Debutový album Žena s ovocím vyšiel vo vydavateľstve Pavian Records a priniesol 15 skladieb, medzi nimi Kavárenský typ,…",
-   "web": "https://goout.net/en/zena-s-ovocim/szyvnpy/",
-   "tickets": "https://goout.net/en/zena-s-ovocim/szyvnpy/",
-   "fuente": "GoOut",
-   "lat": 48.1419,
-   "lng": 17.1155,
-   "id": "imp-e9dc5a77a15b",
-   "cat": "concierto",
-   "t": {
-    "es": "Mujer con fruta",
-    "en": "Woman with Fruit"
-   }
-  },
-  {
-   "n": "Relief: Vacho & Hans Clou",
-   "lugar": "Nu Spirit Bar, Medená 96/16",
-   "desde": "2026-11-26",
-   "hasta": "2026-11-26",
-   "horario": "22:00",
-   "precio": "",
-   "desc": "Vacho & Hans Clou prinesú do Nu Spirit Baru kvalitný house.",
-   "web": "https://goout.net/en/relief-vacho-and-hans-clou/szkocpy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1422,
-   "lng": 17.1129,
-   "id": "imp-a48b08d73f39",
-   "cat": "fiesta",
-   "t": {
-    "es": "Relief: Vacho & Hans Clou",
-    "en": "Relief: Vacho & Hans Clou"
-   }
-  },
-  {
-   "n": "Bratislavské Vianoce 2026",
-   "lugar": "Bratislava – rôzne miesta",
-   "desde": "2026-11-27",
-   "hasta": "2027-01-03",
-   "horario": "",
-   "precio": "Gratis / Free",
-   "desc": "Najčarovnejšie obdobie roka prichádza do ulíc Bratislavy tradične v novembri so začiatkom adventu. Všetko sa začína 27. novembra slávnostným otvorením Bratislavských Vianoc a rozsvietením vianočného stromčeka. Mesto sa rozžiari tisíckami svetiel, námestia sa rozvoňajú škoricou, punčom, dobrotami od lokálnych prevádzok, a v uliciach zaznie hudba, vianočný ruch aj koledy. Bratislavské Vianoce sú časom stretnutí, radosti a spoločného prežívania sviatočnej atmosféry – aj v roku 2026 ponúkajú…",
-   "web": "https://goout.net/en/bratislavske-vianoce-2026/szoreqy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1486,
-   "lng": 17.1077,
-   "id": "imp-788bf702df58",
-   "cat": "ninos",
-   "t": {
-    "es": "Bratislavské Vianoce 2026",
-    "en": "Bratislavské Vianoce 2026"
-   }
-  },
-  {
-   "n": "Error Fest 2026",
-   "lugar": "Pistoriho palác, Štefánikova 25",
-   "desde": "2026-11-27",
-   "hasta": "2026-11-28",
-   "horario": "",
-   "precio": "Gratis / Free",
-   "desc": "Od 27. novembra 2026 sa v Pistoriho paláci na Štefánikovej 25 v Bratislave uskutoční 20. ročník Medzinárodného festivalu bezdomoveckých divadiel Error 2025. Počas tohto jednodňového festivalu sa verejnosti predstavia divadlá aj zo Španielska a Talianska. Medzinárodný festival bezdomoveckých divadiel Error je jediný festival v Európe zameraný na divadlá, v ktorých hrajú ľudia bez domova a inak sociálne vylúčení či znevýhodnení ľudia. Vytvára priestor, kde môžu divadelné zoskupenia pracujúce s…",
-   "web": "https://goout.net/en/error-fest-2026/szcyuoy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1522,
-   "lng": 17.1065,
-   "id": "imp-3e07eb2720af",
-   "cat": "festival",
-   "t": {
-    "es": "Error Fest 2026",
-    "en": "Error Fest 2026"
-   }
-  },
-  {
-   "n": "Ranníček",
-   "lugar": "Staromestská knižnica, Blumentálska 10/a",
-   "desde": "2026-11-27",
-   "hasta": "2026-11-27",
-   "horario": "09:00",
-   "precio": "Gratis / Free",
-   "desc": "Ranné čítanie pre najmenších, s ktorým príjemne naštartujete svoj deň. Na chvíľu sa spolu zastavíme, započúvame do rozprávok a otvoríme dvere do sveta kníh. Čítať bude riaditeľka knižnice Janka Michalová. [Registrácia](https://forms.gle/UTBKUJc7vhmHhfnQ7) Program podujatí: 13. 11. – Na vrchol kopca (Marianne Dubucová): Dojímavý príbeh o priateľstve a šľachetnosti, ktorý vás inšpiruje k potulkám prírodou. Každú nedeľu putuje pani Jazvecová na vrchol neďalekého kopca. Pozná meno každého zvieraťa…",
-   "web": "https://goout.net/en/rannicek/szlfepy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1528,
-   "lng": 17.1196,
-   "id": "imp-2d91a5a23a92",
-   "cat": "ninos",
-   "t": {
-    "es": "Ranníček: lectura matinal para los más pequeños",
-    "en": "Ranníček: Morning Reading for Little Ones"
-   }
-  },
-  {
-   "n": "Debatujeme po anglicky",
-   "lugar": "Staromestská knižnica, Záhrebská 8",
-   "desde": "2026-11-27",
-   "hasta": "2026-11-27",
-   "horario": "10:00",
-   "precio": "Gratis / Free",
-   "desc": "Konverzačné stretnutie v anglickom jazyku zamerné na praktickú komunikáciu, rozvoj slovnej zásoby a získanie istoty pri rozprávaní. Program ponúka neformálnu diskusiu o knihách, cestovaní a témach z každodenného života bez zamerania na gramatické cvičenia. Podujatie je určené pre všetkých, ktorí si chcú precvičiť jazykové zručnosti v uvoľnenej atmosfére.",
-   "web": "https://goout.net/en/debatujeme-po-anglicky/szghepy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1561,
-   "lng": 17.1162,
-   "id": "imp-23bb947eb993",
-   "cat": "charla",
-   "t": {
-    "es": "Debates en inglés",
-    "en": "Debating in English"
-   }
-  },
-  {
-   "n": "Next Festival: Wouter Jaspers – Threshold Receiver",
-   "lugar": "A4 – priestor súčasnej kultúry, Karpatská 2",
-   "desde": "2026-11-27",
-   "hasta": "2026-11-27",
-   "horario": "10:00",
-   "precio": "25 €",
-   "desc": "Text organizátora: Čo môžeme počuť za hranicami ľudského sluchu? Ulice miest sú plné neviditeľných signálov. Elektrické vedenia, transformátory, trolejové drôty, telefónne nabíjačky a bezpečnostné senzory v obchodoch – to všetko vyžaruje do okolia elektromagnetické vlny. V pásme veľmi nízkych frekvencií (VLF) k nim pribúdajú aj prírodné rádiové javy, ako napríklad praskanie bleskov z búrok vzdialených desiatky kilometrov. Naším prostredím sa šíria aj vibrácie, ktoré rozrezonujú zábradlia,…",
-   "web": "https://goout.net/en/next-festival-wouter-jaspers-threshold-receiver/szevrpy/",
-   "tickets": "https://goout.net/en/next-festival-wouter-jaspers-threshold-receiver/szevrpy/",
-   "fuente": "GoOut",
-   "lat": 48.1571,
-   "lng": 17.1136,
-   "id": "imp-d12ab6b27b82",
-   "cat": "otro",
-   "t": {
-    "es": "Next Festival: Wouter Jaspers – Threshold Receiver",
-    "en": "Next Festival: Wouter Jaspers – Threshold Receiver"
-   }
-  },
-  {
-   "n": "Horkýže Slíže",
-   "lugar": "PEUGEOT aréna, Bratislava",
-   "desde": "2026-11-27",
-   "hasta": "2026-11-27",
-   "horario": "18:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://www.livemusic.sk/koncert/carovne-tour-horkyze-slize-bratislava-2026/49096",
-   "tickets": "https://www.ticketlive.sk/sk/event/horkyze-slize-bratislava-27-11-2026",
-   "fuente": "livemusic.sk",
-   "id": "imp-de0da166cc25",
-   "cat": "concierto",
-   "t": {
-    "es": "Horkýže Slíže",
-    "en": "Horkýže Slíže"
-   }
-  },
-  {
-   "n": "Stupavar Brewing Punk",
-   "lugar": "Nová Cvernovka Bratislava",
-   "desde": "2026-11-27",
-   "hasta": "2026-11-27",
-   "horario": "18:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://www.ticketlive.sk/sk/event/stupavar-brewing-punk-bratislava-27-11-2026",
-   "tickets": "https://www.ticketlive.sk/sk/event/stupavar-brewing-punk-bratislava-27-11-2026",
-   "fuente": "ticketlive.sk",
-   "id": "imp-27d257931b22",
-   "cat": "concierto",
-   "t": {
-    "es": "Stupavar Brewing Punk",
-    "en": "Stupavar Brewing Punk"
-   }
-  },
-  {
-   "n": "Lady Colors",
-   "lugar": "STARS auditorium, Bratislava",
-   "desde": "2026-11-27",
-   "hasta": "2026-11-27",
-   "horario": "19:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://www.livemusic.sk/koncert/lady-colors-bratislava-2026/49070",
-   "tickets": "https://www.ticketportal.sk/performance/1451244",
-   "fuente": "livemusic.sk",
-   "id": "imp-cbbc88aec983",
-   "cat": "concierto",
-   "t": {
-    "es": "Lady Colors",
-    "en": "Lady Colors"
-   }
-  },
-  {
-   "n": "Škvrny na slnku",
-   "lugar": "Štúdio Kaplnka, Ventúrska 3",
-   "desde": "2026-11-27",
-   "hasta": "2026-11-27",
-   "horario": "19:00",
-   "precio": "2–4 €",
-   "desc": "Škvrny na slnku sú v poradí treťou drámou Leopolda Laholu. Napísal ju počas svojej emigrácie vo Francúzsku. Táto dráma sa často označuje ako slovenský Zločin a trest, kvôli jasným tematickým paralelám v týchto dielach. V Škvrnách na slnku pracuje Lahola s témami ako sú zlo, determinizmus, vojna, či koncentračné tábory, ktoré mu boli blízke a v jeho tvorbe sa objavovali pomerne často. Zároveň sú to, prevažne, témy absolútne nadčasové, ktoré aj 70 rokov po napísaní hry majú stále čo povedať a…",
-   "web": "https://goout.net/en/skvrny-na-slnku/sznowny/",
-   "tickets": "https://goout.net/en/skvrny-na-slnku/sznowny/",
-   "fuente": "GoOut",
-   "lat": 48.1424,
-   "lng": 17.1064,
-   "id": "imp-bbaf1dca5c79",
-   "cat": "teatro",
-   "t": {
-    "es": "Manchas solares",
-    "en": "Sunspots"
-   }
-  },
-  {
-   "n": "Štefan Margita 70",
-   "lugar": "Reduta (Slovenská filharmónia), Medená 3",
-   "desde": "2026-11-27",
-   "hasta": "2026-11-27",
-   "horario": "19:00",
-   "precio": "20–25 €",
-   "desc": "Slovenská filharmónia",
-   "web": "https://www.filharmonia.sk/mm-2026",
-   "tickets": "https://www.filharmonia.sk/mm-2026",
-   "fuente": "Slovenská filharmónia",
-   "id": "imp-0c0188708db6",
-   "cat": "concierto",
-   "t": {
-    "es": "Štefan Margita 70",
-    "en": "Štefan Margita 70"
-   }
-  },
-  {
-   "n": "Il Est Vilaine",
-   "lugar": "Metropol, Špitálska 61",
-   "desde": "2026-11-27",
-   "hasta": "2026-11-27",
-   "horario": "19:30",
-   "precio": "",
-   "desc": "Parížske duo Il Est Vilaine prinesie do Metropolu svoju energickú zmes new wave, techna, disca a surf rocku. Ich skladba Surf Rider, vydaná pred desiatimi rokmi, dnes zažíva druhú vlnu úspechu aj vďaka režisérovi Paolovi Sorrentinovi, ktorý ju použil ako opakujúci sa motív vo filme La Grazia. Il Est Vilaine však nežije z minulosti. S novým albumom na ceste prichádza do Bratislavy s čerstvou energiou a večerom pre všetkých, ktorí majú radi hudbu trochu temnú, trochu divokú a hlavne takú, pri…",
-   "web": "https://goout.net/en/il-est-vilaine/szahlmy/",
-   "tickets": "https://www.ticketportal.sk/event/IL-EST-VILAINE",
-   "fuente": "GoOut",
-   "lat": 48.1503,
-   "lng": 17.1175,
-   "id": "imp-58ff848ba3d1",
-   "cat": "concierto",
-   "t": {
-    "es": "Il Est Vilaine",
-    "en": "Il Est Vilaine"
-   }
-  },
-  {
-   "n": "ČAD - NEP!ČUJ A HRAJ TOUR 2026",
-   "lugar": "Randal Club Bratislava",
-   "desde": "2026-11-27",
-   "hasta": "2026-11-27",
-   "horario": "19:30",
-   "precio": "",
-   "desc": "",
-   "web": "https://www.ticketlive.sk/sk/event/cad-nepicuj-a-hraj-tour-bratislava-27-11-2026",
-   "tickets": "https://www.ticketlive.sk/sk/event/cad-nepicuj-a-hraj-tour-bratislava-27-11-2026",
-   "fuente": "ticketlive.sk",
-   "id": "imp-aa34f250035d",
-   "cat": "concierto",
-   "t": {
-    "es": "ČAD: Nep!čuj a hraj Tour 2026",
-    "en": "ČAD: Nep!čuj a hraj Tour 2026"
-   }
-  },
-  {
-   "n": "Pulsation Face2Face: The Nexus",
-   "lugar": "A4 Studio, Trnavská cesta 39",
-   "desde": "2026-11-27",
-   "hasta": "2026-11-28",
-   "horario": "20:00",
-   "precio": "19–98 €",
-   "desc": "Pulsation predstavuje unikátny koncept Face2Face v A4 Studio. Unikátne dvojice umelcov a unikátny stage design pripravený špeciálne na tento event. Line-up: - Metrik - Grafix - Arcando - Subsonic - Black Sun Empire - Pythius - T & Sugah - Alcemist - Document One - Wingz - Creatures - PmdR - RomiE - Sieben",
-   "web": "https://goout.net/en/pulsation-face2face-the-nexus/szorsmy/",
-   "tickets": "https://goout.net/en/pulsation-face2face-the-nexus/szorsmy/",
-   "fuente": "GoOut",
-   "lat": 48.1635,
-   "lng": 17.1448,
-   "id": "imp-da19a52ca886",
-   "cat": "fiesta",
-   "t": {
-    "es": "Pulsation Face2Face: The Nexus",
-    "en": "Pulsation Face2Face: The Nexus"
-   }
-  },
-  {
-   "n": "Už je dobre",
-   "lugar": "Kácečko, Kamenné námestie 1/a",
-   "desde": "2026-11-27",
-   "hasta": "2026-11-27",
-   "horario": "20:00",
-   "precio": "Gratis / Free",
-   "desc": "Text organizátora: Zahoď svoje pracovné starosti a príď načerpať energiu, ktorú budeš potrebovať na celý víkend. Kácečko vám prináša Beyuzov unikátny projekt Už je dobre, ktorý poznáte aj z vysielania Rádia_FM. Tentoraz ale Beyuza nebudete iba počuť, ale budete ho za gramcami aj vidieť. Už je dobre si budete môcť vychutnávať každý piatok počas celej letnej sezóny (najmä) na našej terase a to už od 3. mája. Hráme za každého počasia a (hlavne) zadarmo. Áno, presne tak. Bez vstupného. A ak bude…",
-   "web": "https://goout.net/en/uz-je-dobre/szcdony/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1454,
-   "lng": 17.114,
-   "id": "imp-5a0202b4f62d",
-   "cat": "fiesta",
-   "t": {
-    "es": "Ya está bien (Beyuz)",
-    "en": "It's All Good Now (Beyuz)"
-   }
-  },
-  {
-   "n": "Gaja K-pop Party",
-   "lugar": "Šafko Klub, Šafárikovo nám. 7",
-   "desde": "2026-11-27",
-   "hasta": "2026-11-28",
-   "horario": "21:00",
-   "precio": "",
-   "desc": "Párty venovaná k-popovej hudbe so špeciálnym zameraním na tvorbu skupiny ATEEZ a setom DJe Bowena. Populárna k-popová séria sa vracia do Bratislavy s tematickým pokračovaním ATEEZ Special 2.0. Návštevníci sa môžu tešiť na večer plný skladieb od skupiny ATEEZ, ktoré doplní pestrý výber tanečnej hudby v štýle K-Pop, K-EDM a Pop od rôznych interpretov. O hudobný program sa postará DJ Bowen. 18+",
-   "web": "https://goout.net/en/gaja-k-pop-party/szfruoy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1419,
-   "lng": 17.1155,
-   "id": "imp-18242762d06b",
-   "cat": "fiesta",
-   "t": {
-    "es": "Gaja K-pop Party",
-    "en": "Gaja K-pop Party"
-   }
-  },
-  {
-   "n": "Back to Disco",
-   "lugar": "Aldea Club, Františkánske námestie 408/3",
-   "desde": "2026-11-27",
-   "hasta": "2026-11-27",
-   "horario": "22:00",
-   "precio": "",
-   "desc": "Back to Disco prichádza 27. novembra do Aldea Clubu s poriadnou dávkou disco energie. Možno čakať hity miléniovej generácie, ale aj moderné remixy oldschool klasík, ktoré nepustia z parketu. Vstupné: 8€ na mieste pre pánov, vstup zdarma na mieste pre dámy. 18+",
-   "web": "https://goout.net/en/back-to-disco/szftvny/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1443,
-   "lng": 17.1084,
-   "id": "imp-b55881a4949c",
-   "cat": "fiesta",
-   "t": {
-    "es": "Back to Disco",
-    "en": "Back to Disco"
-   }
-  },
-  {
-   "n": "Temný piatok: UnclPete",
-   "lugar": "Temný Ost Block, Kamenné námestie 1",
-   "desde": "2026-11-27",
-   "hasta": "2026-11-28",
-   "horario": "22:00",
-   "precio": "Gratis / Free",
-   "desc": "Pravidelná piatková párty v Temnom Ost Blocku. Večer prinesie UKG a house v podaní DJ-a UnclPete.",
-   "web": "https://goout.net/en/temny-piatok-unclpete/szsnwoy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1449,
-   "lng": 17.1143,
-   "id": "imp-edd6d1946a35",
-   "cat": "fiesta",
-   "t": {
-    "es": "Viernes oscuro: UnclPete",
-    "en": "Dark Friday: UnclPete"
-   }
-  },
-  {
-   "n": "Večerný výhľad z veže Starej radnice",
-   "lugar": "Stará radnica, Hlavné námestie 501/1",
-   "desde": "2026-11-28",
-   "hasta": "2026-12-31",
-   "horario": "",
-   "precio": "4 €",
-   "desc": "Veža Starej radnice ponúka od 28. novembra do konca decembra každý piatok, sobotu a nedeľu večerný výhľad na vianočnú Bratislavu až do 20:00. Návštevníci si môžu vychutnať pohľad na rozžiarené vianočné trhy na Hlavnom námestí aj na večernú panorámu mesta. Posledný vstup na vežu je o 19:30.",
-   "web": "https://goout.net/en/vecerny-vyhlad-z-veze-starej-radnice/szffvpy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1437,
-   "lng": 17.1087,
-   "id": "imp-4391f5877464",
-   "cat": "otro",
-   "t": {
-    "es": "Vista nocturna desde la torre del Ayuntamiento Viejo",
-    "en": "Evening view from the Old Town Hall tower"
-   }
-  },
-  {
-   "n": "BRaK: Edícia jeseň / zima 2026",
-   "lugar": "Nová tržnica, Šancová 112",
-   "desde": "2026-11-28",
-   "hasta": "2026-11-28",
-   "horario": "09:00",
-   "precio": "",
-   "desc": "Bratislavský knižný festival tento rok sa výnimočne rozširuje aj o jesenno-zimnú verziu. Po prvýkrát sa uskutoční v Novej tržnici na Trnavskom mýte 28. novembra 2026. Edícia jeseň / zima prinesie diskusie, autorské čítania, performancie, koncerty aj výstavy priamo v tržnici. Súčasťou jednodňového festivalu bude aj predajná výstava kníh, na ktorej festival privíta desiatky nezávislých vydavateľstiev.",
-   "web": "https://goout.net/en/brak-edicia-jesen-zima-2026/szmdboy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.158,
-   "lng": 17.1251,
-   "id": "imp-485e3fbfbee3",
-   "cat": "festival",
-   "t": {
-    "es": "BRaK: Edición otoño / invierno 2026",
-    "en": "BRaK: Autumn / Winter 2026 Edition"
-   }
-  },
-  {
-   "n": "Trh – Piac – Markt",
-   "lugar": "Stará tržnica, Nám. SNP 25",
-   "desde": "2026-11-28",
-   "hasta": "2026-11-28",
-   "horario": "09:00",
-   "precio": "Gratis / Free",
-   "desc": "Trh v Starej tržnici ponúka sezónne potraviny vyrobené a vypestované farmármi a malovýrobcami z okolia Bratislavy, ako aj kvalitné špeciality z krajín vzdialenejších. Kúpiť si tu môžete sezónne ovocie a zeleninu, mäsové a mliečne výrobky, pečivo, cukrovinky a iné delikatesy, nápoje. Trh sa koná od 09:00 do 15:00 a dopĺňa ho sprievodný program – pravidelné burzy, divadelné predstavenia pre deti, ako aj rôzne príležitostné tvorivé dielne a prednášky a chutné obedy v komunitnej kuchyni. Divadelné…",
-   "web": "https://goout.net/en/trh-piac-markt/szrfily/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1446,
-   "lng": 17.1117,
-   "id": "imp-16b9a0241bc8",
-   "cat": "ninos",
-   "t": {
-    "es": "Trh – Piac – Markt",
-    "en": "Trh – Piac – Markt"
-   }
-  },
-  {
-   "n": "Rozprávky o Malej tučnej víle",
-   "lugar": "Bratislavské bábkové divadlo, Dunajská 36",
-   "desde": "2026-11-28",
-   "hasta": "2026-11-28",
-   "horario": "10:00",
-   "precio": "9 €",
-   "desc": "Malá tučná víla, Trpajzel, Prechladnutá rybička, Prasisko, Špinavý zajac - svet hračiek, ktorý je citlivou paródiou svojráznych ľudských vlastností a jednania. Ako povedať niekomu nepríjemnú pravdu a zároveň ho neuraziť? A ako si ju vypočuť? Krátke príbehy o tom, ako zvládať hnev, naučiť sa prijímať kritiku a pracovať so svojimi nepeknými vlastnosťami sú tlmočené s detskou logikou a obrazným pohľadom na svet. Predstavenie je vhodné pre deti od 3 rokov.",
-   "web": "https://goout.net/en/rozpravky-o-malej-tucnej-vile/sztoroy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1453,
-   "lng": 17.118,
-   "id": "imp-4bc2d64460fb",
-   "cat": "ninos",
-   "t": {
-    "es": "Cuentos del Hada Gordita",
-    "en": "Tales of the Little Chubby Fairy"
-   }
-  },
-  {
-   "n": "Urban Market Winter Drop",
-   "lugar": "Nová tržnica, Šancová 112",
-   "desde": "2026-11-28",
-   "hasta": "2026-11-28",
-   "horario": "10:00",
-   "precio": "",
-   "desc": "Urban Market sa v zime mení a miesto klasickej edície prináša špeciálny drop – koncentrovanejšiu a trochu undergroundovejšiu verziu v bývalej herni v suteréne Novej Tržnice na Trnavskom mýte. Na jeden novembrový deň čaká návštevníkov výber mladého a čerstvého lokálneho dizajnu. Kurátorovaná selekcia predstaví nové mená, komunitné projekty a tvorcov a tvorkyne, ktorí robia veci po svojom. Urban Market Winter Drop je stále Urban Marketom, len v mladšej, surovejšej a intenzívnejšej podobe. Back…",
-   "web": "https://goout.net/en/urban-market-winter-drop/szuyaoy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.158,
-   "lng": 17.1251,
-   "id": "imp-e4d0e456e513",
-   "cat": "festival",
-   "t": {
-    "es": "Urban Market Winter Drop",
-    "en": "Urban Market Winter Drop"
-   }
-  },
-  {
-   "n": "Ideme naživo: Vianočná edícia",
-   "lugar": "Dom Albrechtovcov, Kapitulská 313/1",
-   "desde": "2026-11-28",
-   "hasta": "2026-11-28",
-   "horario": "15:00",
-   "precio": "35 €",
-   "desc": "Vianočný workshop v Dome Albrechtovcov na Kapitulskej ulici v Bratislave v rámci série Ideme NAŽIVO. Popoludnie spojené so svetielkami, hudbou, punčom a vôňou ihličia. V prostredí zimnej záhrady účastníkov lektorka Lenka Marfoldy – @lenka.marfoldy prevedie výrobou vlastného vianočného venca zo živého kvetinového materiálu. Záujemcovia si môžu priniesť vlastné sviečky alebo drobné ozdoby na dotvorenie adventného venca. Súčasťou stretnutia je aj nahliadnutie do histórie a príbehu Domu…",
-   "web": "https://goout.net/en/ideme-nazivo-vianocna-edicia/szttnpy/",
-   "tickets": "https://goout.net/en/ideme-nazivo-vianocna-edicia/szttnpy/",
-   "fuente": "GoOut",
-   "lat": 48.1441,
-   "lng": 17.1045,
-   "id": "imp-243fdcb6f293",
-   "cat": "otro",
-   "t": {
-    "es": "En vivo: edición navideña",
-    "en": "Going Live: Christmas Edition"
-   }
-  },
-  {
-   "n": "Orfeus Opening",
-   "lugar": "Koncertná sieň Dvorana, Zochova 1",
-   "desde": "2026-11-28",
-   "hasta": "2026-11-28",
-   "horario": "18:00",
-   "precio": "1–5.50 €",
-   "desc": "26. ročník Študentského festivalu súčasnej hudby Orfeus. Festival predstaví najnovšiu tvorbu mladej skladateľskej generácie. Odštartuje koncertom Orfeus Opening, na ktorom sa predstaví renomovaný poľský súbor Kwartludium, špecializujúci sa na interpretáciu súčasnej vážnej a experimentálnej hudby. V jeho podaní zaznejú v premiére diela študentov skladby Ľuboša Gabča, Táne Hrdinovej, Tomáša Kobielskeho, Stanislava Plyaku a Olesie Stepury. Orfeus vytvára priestor pre premiérové uvedenia nových…",
-   "web": "https://goout.net/en/orfeus-opening/szvrooy/",
-   "tickets": "https://goout.net/en/orfeus-opening/szvrooy/",
-   "fuente": "GoOut",
-   "lat": 48.1456,
-   "lng": 17.1034,
-   "id": "imp-f870b2cbd88b",
-   "cat": "concierto",
-   "t": {
-    "es": "Orfeus Opening",
-    "en": "Orfeus Opening"
-   }
-  },
-  {
-   "n": "Swingové Vianoce: Fats Jazz Band",
-   "lugar": "V-klub, Nám. SNP 12",
-   "desde": "2026-11-28",
-   "hasta": "2026-11-28",
-   "horario": "19:00",
-   "precio": "",
-   "desc": "Posledný tohtoročný hudobno-tanečný večer už predznamenáva vianočné obdobie. Táto téma sa nevyhla ani jazzovej hudbe a počas večera bude počuť množstvo skvelých swingových piesní s vianočnou či zimnou tématikou. Nezabudnuteľný večer v duchu prvej republiky bude opäť plný energickej hot jazzovej a swingovej hudby, tanca, dobrôtok a v neposlednom rade pozitívneho espritu. Celý večer bude hrať swingový orchester Fats Jazz Band pod vedením Ladislava Fančoviča. V rámci večera urobí tanečná škola…",
-   "web": "https://goout.net/en/swingove-vianoce-fats-jazz-band/szdpdpy/",
-   "tickets": "https://www.ticketportal.sk/event/SWINGOVE_VIANOCE?idpartner=528",
-   "fuente": "GoOut",
-   "lat": 48.1453,
-   "lng": 17.1118,
-   "id": "imp-942cd662e301",
-   "cat": "concierto",
-   "t": {
-    "es": "Navidad swing: Fats Jazz Band",
-    "en": "Swing Christmas: Fats Jazz Band"
-   }
-  },
-  {
-   "n": "Veselica – Scarlet Deer Inn: Strigôň & Sukuba",
-   "lugar": "Dungeon Pub, Štefánikova 14",
-   "desde": "2026-11-28",
-   "hasta": "2026-11-28",
-   "horario": "19:00",
-   "precio": "",
-   "desc": "Hudobný večer Veselica – Scarlet Deer Inn prinesie do Dungeon Pub spojenie folklórnych motívov, temnej atmosféry a stredovekej hudby v podaní formácií Strigôň a Sukuba Ensemble.",
-   "web": "https://goout.net/en/veselica-scarlet-deer-inn-strigon-and-sukuba/szrpfqy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1531,
-   "lng": 17.1069,
-   "id": "imp-80ac213cbaa9",
-   "cat": "fiesta",
-   "t": {
-    "es": "Veselica – Posada del Ciervo Escarlata: Strigón y Súcubo",
-    "en": "Veselica – Scarlet Deer Inn: Strigoi & Succubus"
-   }
-  },
-  {
-   "n": "Vstaňte, ak ste dnes večer tu",
-   "lugar": "Ticho a spol., Školská 14",
-   "desde": "2026-11-28",
-   "hasta": "2026-11-28",
-   "horario": "19:00",
-   "precio": "15 €",
-   "desc": "Monodráma s Ivanom Martinkom o bezmennom čudákovi, ktorý chce len jediné. Aby sme aspoň na malý moment boli spolu všetci tu. Hra znikla počas pandémie kovidu. Za jej zrodom stojí stret dvoch okolností – John Kolvenbach už dlhšie plánoval napísať hru o prepojení sa s publikom a do toho mu zavolal dlhoročný spolupracovník a priateľ Jim Ortlieb, aby preňho napísal hru. John Ortlieb za svoj výkon získal cenu Los Angeles Drama Critics Circle a s úspechom inscenáciu až dodnes hráva na viacerých…",
-   "web": "https://goout.net/en/vstante-ak-ste-dnes-vecer-tu/szdnumy/",
-   "tickets": "https://goout.net/en/vstante-ak-ste-dnes-vecer-tu/szdnumy/",
-   "fuente": "GoOut",
-   "lat": 48.1535,
-   "lng": 17.1159,
-   "id": "imp-3d627e8b24c1",
-   "cat": "teatro",
-   "t": {
-    "es": "Pónganse de pie si esta noche están aquí",
-    "en": "Stand Up If You're Here Tonight"
-   }
-  },
-  {
-   "n": "Sarah Brightman",
-   "lugar": "PEUGEOT aréna Bratislava",
-   "desde": "2026-11-28",
-   "hasta": "2026-11-28",
-   "horario": "19:30",
-   "precio": "",
-   "desc": "",
-   "web": "https://www.livemusic.sk/koncert/sarah-brightman-bratislava-2026/47228",
-   "tickets": "https://www.ticketportal.sk/performance/219011",
-   "fuente": "livemusic.sk",
-   "id": "imp-da73e97f6ce5",
-   "cat": "concierto",
-   "t": {
-    "es": "Sarah Brightman",
-    "en": "Sarah Brightman"
-   }
-  },
-  {
-   "n": "Zabiť Františka + Sofi Khedekel",
-   "lugar": "Telocvičňa, Račianska 78",
-   "desde": "2026-11-28",
-   "hasta": "2026-11-28",
-   "horario": "19:30",
-   "precio": "12 €",
-   "desc": "Akustický dvojkoncert slovensko-ukrajinského pesničkárstva v neobvyklých priestoroch telocvične. Zabiť Františka – nápaditá kombinácia intelektuálne vyzretých textov vo forme krásosmútiacich brikoláží a ľahko rozpoznateľného, podmanivého hlasového prejavu z neho robia jednu z najvýraznejších tvárí súčasného česko-slovenského pesničkárstva. Sám svoju hudbu označuje ako „alt-folk“, hlásiac tým vedome odklon od zažitých žánrových trópov folku smerom k alternatívnej hudbe. Na konte má dva štúdiové…",
-   "web": "https://goout.net/en/zabit-frantiska+sofi-khedekel/sznodpy/",
-   "tickets": "https://goout.net/en/zabit-frantiska+sofi-khedekel/sznodpy/",
-   "fuente": "GoOut",
-   "lat": 48.1832,
-   "lng": 17.1319,
-   "id": "imp-f8eb91ad0c39",
-   "cat": "concierto",
-   "t": {
-    "es": "Zabiť Františka + Sofi Khedekel",
-    "en": "Zabiť Františka + Sofi Khedekel"
-   }
-  },
-  {
-   "n": "Žužuleta – 30. výročie",
-   "lugar": "Šafko Klub, Šafárikovo nám. 7",
-   "desde": "2026-11-28",
-   "hasta": "2026-11-29",
-   "horario": "20:00",
-   "precio": "12 €",
-   "desc": "30. ročné výročie hip-hop formácie Žužuleta v klube Šafko. Fanúšikovia si budú môcť zakúpiť novú platňu Žužuleta 1996 – 2026, a sólové projekty jednotlivých členov, ktoré vyšli na platni a CD. Súčasťou bude aj burza vinylových platní.",
-   "web": "https://goout.net/en/zuzuleta-30-vyrocie/szwjsoy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1419,
-   "lng": 17.1155,
-   "id": "imp-5a4b72c4fbeb",
-   "cat": "concierto",
-   "t": {
-    "es": "Žužuleta: 30 aniversario",
-    "en": "Žužuleta: 30th Anniversary"
-   }
-  },
-  {
-   "n": "Disco 2000",
-   "lugar": "Kácečko, Kamenné námestie 1/a",
-   "desde": "2026-11-28",
-   "hasta": "2026-11-28",
-   "horario": "22:00",
-   "precio": "",
-   "desc": "Možnosť návratu do teenagerských čias a tanca na svetoznáme hity, ktoré frčali v sluchátkach discmanov a mp3jok v prvých rokoch nového tisícročia. Disco šlágre prvej akosti vyberie majster DJ-ingu Julo alias Python.",
-   "web": "https://goout.net/en/disco-2000/sznfcpy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1454,
-   "lng": 17.114,
-   "id": "imp-7ba733a57e0c",
-   "cat": "fiesta",
-   "t": {
-    "es": "Disco 2000",
-    "en": "Disco 2000"
-   }
-  },
-  {
-   "n": "Leporelo 2.0",
-   "lugar": "Nu Spirit Bar, Medená 96/16",
-   "desde": "2026-11-28",
-   "hasta": "2026-11-28",
-   "horario": "22:00",
-   "precio": "",
-   "desc": "Večer plný producentov slovenského labelu Leporelo a.k.a. Leporelo je späť a.k.a. Leporelo 2.0 a ponúkne house, techno a minimal.",
-   "web": "https://goout.net/en/leporelo-2-0/szlocpy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1422,
-   "lng": 17.1129,
-   "id": "imp-7b72bc7177eb",
-   "cat": "fiesta",
-   "t": {
-    "es": "Leporelo 2.0",
-    "en": "Leporelo 2.0"
-   }
-  },
-  {
-   "n": "Temná sobota: Tess",
-   "lugar": "Temný Ost Block, Kamenné námestie 1",
-   "desde": "2026-11-28",
-   "hasta": "2026-11-29",
-   "horario": "22:00",
-   "precio": "Gratis / Free",
-   "desc": "Pravidelná sobotná párty v Temnom Ost Blocku. Večer sa bude niesť vo zvukoch RnB, caribbean a afro hudby v podaní DJ-ky Tess.",
-   "web": "https://goout.net/en/temna-sobota-tess/szunwoy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1449,
-   "lng": 17.1143,
-   "id": "imp-9be287fe3449",
-   "cat": "fiesta",
-   "t": {
-    "es": "Sábado oscuro: Tess",
-    "en": "Dark Saturday: Tess"
-   }
-  },
-  {
-   "n": "Power&Rave",
-   "lugar": "Alpha Prime Crossfit, Technická 4313/7",
-   "desde": "2026-11-29",
-   "hasta": "2026-11-29",
-   "horario": "08:30",
-   "precio": "9,50 €",
-   "desc": "Intenzívny workout doplnený nabitým DJ setom, ktorý z každého dostane absolútne maximum. ​Čo event prinesie: - ​Hodinový intenzívny workout (vystriedajú sa dve hodinové skupiny po 30 ľudí) - ​DJ set prispôsobený workoutu - ​Jedinečnú atmosféru v priestoroch Alpha Prime Cross Fit - ​Skúsených trénerov dohliadajúcich na správnu techniku - ​Káva, snacky a hydratácia - ​Záverečný final rave ​A samozrejme, skvelu atmosféru a dobité baterky. Harmonogram: - 8:30 Otvorenie - 8:45 Intro pre 1. skupinu…",
-   "web": "https://goout.net/en/power-and-rave/szqotpy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1746,
-   "lng": 17.1777,
-   "id": "imp-ef85f62ccc53",
-   "cat": "concierto",
-   "t": {
-    "es": "Power&Rave",
-    "en": "Power&Rave"
-   }
-  },
-  {
-   "n": "Neskutočné príbehy Mórica Beňovského",
-   "lugar": "Bratislavské bábkové divadlo, Dunajská 36",
-   "desde": "2026-11-29",
-   "hasta": "2026-11-29",
-   "horario": "10:00",
-   "precio": "9 €",
-   "desc": "Inscenácia, ktorá prepája historické dobrodružstvo s fantáziou, baví aj učí a je určená mladším aj starším divákom, ktorí milujú cestovanie, humor a veľké príbehy. Dobrodružné a napínavé divadelné putovanie Mórica Beňovského prináša jeho neuveriteľný životný príbeh ako jedného z najznámejších dobrodruhov 18. storočia. Móric Beňovský – vojak, moreplavec, utečenec a legendárny kráľ Madagaskaru – vezme na cestu od Európy cez drsnú Kamčatku, nehostinné more až po exotické Japonsko či Taiwan. S…",
-   "web": "https://goout.net/en/neskutocne-pribehy-morica-benovskeho/szroroy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1453,
-   "lng": 17.118,
-   "id": "imp-a17a7ea04d3f",
-   "cat": "teatro",
-   "t": {
-    "es": "Las increíbles historias de Mauricio Beňovský",
-    "en": "The Incredible Stories of Maurice Benyovszky"
-   }
-  },
-  {
-   "n": "Next Festival v GMB",
-   "lugar": "Mirbachov palác, Františkánske nám. 11",
-   "desde": "2026-11-29",
-   "hasta": "2026-11-29",
-   "horario": "15:00",
-   "precio": "Gratis / Free",
-   "desc": "Festival súčasnej experimentálnej hudby NEXT sa vracia do Galérie mesta Bratislavy a v Mirbachovom paláci uvedie vystúpenia Maryie Kamarovej a Vojta Drneka. Koncerty skúmajú netradičné zvukové možnosti akordeónu aj nájdených zvukových objektov found objects. Tvorba Maryie Kamarovej sa pohybuje na priesečníku zvukového umenia, performancie a inštalácie a pracuje s priestorovými situáciami, miesto-špecifickými intervenciami a akustickou prítomnosťou nájdených objektov. Český skladateľ Vojta…",
-   "web": "https://goout.net/en/next-festival-v-gmb/szwavpy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1449,
-   "lng": 17.1079,
-   "id": "imp-20ef3e7baf39",
-   "cat": "concierto",
-   "t": {
-    "es": "Festival Next en GMB",
-    "en": "Next Festival at GMB"
-   }
-  },
-  {
-   "n": "Bratislava Matched Gay Men Speed Dating Zoom Lounge",
-   "lugar": "1 Zámocká, Zámock 779/1, 811 01 Bratislava, Slovakia, Bratislava I",
-   "desde": "2026-11-29",
-   "hasta": "2026-11-29",
-   "horario": "20:00",
-   "precio": "",
-   "desc": "🫶 Gay Speed Dating on Zoom – Personality Matched for Bratislava Locals ⚠️ Important: RSVP ≠ registration. To attend, pick your age group below, sign up, and finish the personality quiz. Places are limited. Choose your age range to sign up: Ages 18-32 → [REGISTER HERE](https://theliveround.com/product?productId=777&productType=onlineSpeedDatingGay&city=Bratislava&groupurlname=pixel-porch-game-dev-collective&ar=18-32&face_v=5057) Ages 30-46 → [REGISTER…",
-   "web": "https://www.meetup.com/pixel-porch-game-dev-collective/events/317562893/",
-   "tickets": "",
-   "fuente": "Meetup",
-   "id": "imp-85e183e4ee1b",
-   "cat": "charla",
-   "t": {
-    "es": "Bratislava Matched Gay Men Speed Dating Zoom Lounge",
-    "en": "Bratislava Matched Gay Men Speed Dating Zoom Lounge"
-   }
-  },
-  {
-   "n": "Bratislava Practical Speed Dating for Local Singles",
-   "lugar": "5 túrova, Štúrova 21/5, 811 02 Bratislava-Staré Mesto, Slovakia, Bratislava",
-   "desde": "2026-11-29",
-   "hasta": "2026-11-29",
-   "horario": "20:00",
-   "precio": "",
-   "desc": "💝 Bratislava Speed Dating – Personality Matched & Hosted on Zoom Genuine conversations with real locals — all from your living room. We match you with compatible Bratislava locals using a quick personality quiz. You'll chat one-on-one on Zoom in short timed rounds while a host guides the session. Choose your age range to register: Ages 18-32 → [REGISTER…",
-   "web": "https://www.meetup.com/pixel-porch-game-dev-collective/events/317558863/",
-   "tickets": "",
-   "fuente": "Meetup",
-   "id": "imp-3b3ac12f59ed",
-   "cat": "charla",
-   "t": {
-    "es": "Bratislava Practical Speed Dating for Local Singles",
-    "en": "Bratislava Practical Speed Dating for Local Singles"
-   }
-  },
-  {
-   "n": "Bratislava Ten Minutes to Meet Your Match",
-   "lugar": "799 Škarniclova, Škarniclova 799, 811 01 Bratislava-Staré Mesto, Slovakia, Bratislava",
-   "desde": "2026-11-29",
-   "hasta": "2026-11-29",
-   "horario": "20:00",
-   "precio": "",
-   "desc": "💘 Meet Bratislava Singles Tonight – Hosted Speed Dating on Zoom Meet Bratislava singles from home. We sort the matching, you just turn up. It's simple: complete a short personality quiz, jump on Zoom, and meet Bratislava singles in guided one-on-one rounds. Matches shared afterwards. Pick your age group and sign up: Ages 18-32 → [REGISTER…",
-   "web": "https://www.meetup.com/dirt-under-our-shoes-trail-crew/events/317552803/",
-   "tickets": "",
-   "fuente": "Meetup",
-   "id": "imp-dd7280dac484",
-   "cat": "charla",
-   "t": {
-    "es": "Bratislava Ten Minutes to Meet Your Match",
-    "en": "Bratislava Ten Minutes to Meet Your Match"
-   }
-  },
-  {
-   "n": "Bratislava Verified Singles Speed Dating From Anywhere Nearby",
-   "lugar": "5C Šancová, Šancová 5049/5C, 811 04 Bratislava-Staré Mesto, Slovakia, Bratislava",
-   "desde": "2026-11-29",
-   "hasta": "2026-11-29",
-   "horario": "20:00",
-   "precio": "",
-   "desc": "❤️‍🔥 Bratislava Zoom Speed Dating – Personality & Age Matched Meet Bratislava singles from home. We sort the matching, you just turn up. You'll cycle through short one-on-one video chats with Bratislava locals matched to you by age and personality. A host keeps the evening flowing smoothly. Find your age group below: Ages 18-32 → [REGISTER…",
-   "web": "https://www.meetup.com/face-painting-bootcamp-crew/events/317551533/",
-   "tickets": "",
-   "fuente": "Meetup",
-   "id": "imp-eff81bf74045",
-   "cat": "charla",
-   "t": {
-    "es": "Bratislava Verified Singles Speed Dating From Anywhere Nearby",
-    "en": "Bratislava Verified Singles Speed Dating From Anywhere Nearby"
-   }
-  },
-  {
-   "n": "Riadená degustácia s čajovým someliérom",
-   "lugar": "Teabar, Zámocká 6890/18",
-   "desde": "2026-11-30",
-   "hasta": "2026-11-30",
-   "horario": "15:00",
-   "precio": "15 €",
-   "desc": "Riadená degustácia čajov čínskou metódou gong fu cha. Predstavené budú čaje s odlišným spracovaním, pôvodom a chuťovým profilom, od ľahších a sladkých až po plné a výrazné. Degustácia prebieha tradičnou čínskou metódou gong fu cha. Metóda umožňuje presne porovnať jednotlivé čaje v rovnakých podmienkach a sledovať ich vývoj v nálevoch. Riadenú degustáciu vedie sinológ Michal Butor. Dôraz je kladený na pôvod čajov, spracovanie a rozdiely v chuťovom profile červených čajov. Čajové štúdio Teabar…",
-   "web": "https://goout.net/en/riadena-degustacia-s-cajovym-somelierom/szmyupy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1444,
-   "lng": 17.0993,
-   "id": "imp-2c4dd64732d9",
-   "cat": "otro",
-   "t": {
-    "es": "Cata guiada con un sumiller de té",
-    "en": "Guided tasting with a tea sommelier"
-   }
-  },
-  {
-   "n": "Lucie Bílá - Bíle Vánoce",
-   "lugar": "Divadlo Nová scéna, Bratislava",
-   "desde": "2026-11-30",
-   "hasta": "2026-11-30",
-   "horario": "17:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://www.livemusic.sk/koncert/bile-vanoce-lucie-bile-bratislava-2026-11-30-17-00/58817",
-   "tickets": "https://www.novascena.sk/podujatia/bile-vanoce-lucie-bile-2026",
-   "fuente": "livemusic.sk",
-   "id": "imp-af2156fce0cb",
-   "cat": "concierto",
-   "t": {
-    "es": "Lucie Bílá: Blanca Navidad",
-    "en": "Lucie Bílá: White Christmas"
-   }
-  },
-  {
-   "n": "Dungeons & Dragons Sessions: Na ceste hrdinov",
-   "lugar": "Dungeon Pub, Štefánikova 14",
-   "desde": "2026-11-30",
-   "hasta": "2026-11-30",
-   "horario": "18:00",
-   "precio": "",
-   "desc": "Stolná hra na hrdinov (TTRPG) v Dungeon Pub. Stretnutie hráčov Dungeons & Dragons určené pre začiatočníkov aj pokročilých nadšencov stolných RPG hier.",
-   "web": "https://goout.net/en/dungeons-and-dragons-sessions-na-ceste-hrdinov/szgjfqy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1531,
-   "lng": 17.1069,
-   "id": "imp-cb83458b3d2f",
-   "cat": "otro",
-   "t": {
-    "es": "Sesiones de Dungeons & Dragons: En el camino de los héroes",
-    "en": "Dungeons & Dragons Sessions: On the Path of Heroes"
-   }
-  },
-  {
-   "n": "Môj vzor, Božský Karel",
-   "lugar": "STARS auditorium, Bratislava",
-   "desde": "2026-11-30",
-   "hasta": "2026-11-30",
-   "horario": "19:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://www.livemusic.sk/koncert/moj-vzor-bozsky-karel-gott-bratislava-2026/50858",
-   "tickets": "https://www.ticketportal.sk/performance/212325",
-   "fuente": "livemusic.sk",
-   "id": "imp-8158e3c83319",
-   "cat": "concierto",
-   "t": {
-    "es": "Mi ídolo, el divino Karel (Gott)",
-    "en": "My Idol, the Divine Karel (Gott)"
-   }
-  },
-  {
-   "n": "Tma",
-   "lugar": "PAKT, Pionierska 3276/17",
-   "desde": "2026-11-30",
-   "hasta": "2026-11-30",
-   "horario": "19:00",
-   "precio": "8–20 €",
-   "desc": "IBU – Inštitút Blaha Uhlára uvádza inscenáciu Tma. Inscenácia Tma balansuje na hranici medzi realitou a surreálnym obrazom sveta, v ktorom sa prelínajú groteskné aj tragické momenty ľudskej existencie. Temný javiskový priestor evokuje vnútorné svety postáv – strach, neistotu, manipuláciu – pričom z tejto čiernej prázdnoty magicky vystupujú bohato farebné postavy, kontrastujúce s pochmúrnou atmosférou. Dramaturgia inscenácie čerpá z voľnej improvizácie a polytematickej dekompozície.…",
-   "web": "https://goout.net/en/tma/sztotny/",
-   "tickets": "https://goout.net/en/tma/sztotny/",
-   "fuente": "GoOut",
-   "lat": 48.1692,
-   "lng": 17.1253,
-   "id": "imp-9e086592aa84",
-   "cat": "teatro",
-   "t": {
-    "es": "Oscuridad",
-    "en": "Darkness"
-   }
-  },
-  {
-   "n": "Škvrny na slnku",
-   "lugar": "Štúdio Kaplnka, Ventúrska 3",
-   "desde": "2026-11-30",
-   "hasta": "2026-11-30",
-   "horario": "19:00",
-   "precio": "2–4 €",
-   "desc": "Škvrny na slnku sú v poradí treťou drámou Leopolda Laholu. Napísal ju počas svojej emigrácie vo Francúzsku. Táto dráma sa často označuje ako slovenský Zločin a trest, kvôli jasným tematickým paralelám v týchto dielach. V Škvrnách na slnku pracuje Lahola s témami ako sú zlo, determinizmus, vojna, či koncentračné tábory, ktoré mu boli blízke a v jeho tvorbe sa objavovali pomerne často. Zároveň sú to, prevažne, témy absolútne nadčasové, ktoré aj 70 rokov po napísaní hry majú stále čo povedať a…",
-   "web": "https://goout.net/en/skvrny-na-slnku/szmowny/",
-   "tickets": "https://goout.net/en/skvrny-na-slnku/szmowny/",
-   "fuente": "GoOut",
-   "lat": 48.1424,
-   "lng": 17.1064,
-   "id": "imp-0a619a45aa01",
-   "cat": "teatro",
-   "t": {
-    "es": "Manchas solares",
-    "en": "Sunspots"
-   }
-  },
-  {
-   "n": "Apatiáni 2026. Zápisky z paranormálnej plavby",
-   "lugar": "A4 – priestor súčasnej kultúry, Karpatská 2",
-   "desde": "2026-11-30",
-   "hasta": "2026-11-30",
-   "horario": "20:00",
-   "precio": "0–15 €",
-   "desc": "Dá sa uniknúť? A keď sa dá, tak kam? A keď je kam, tak ako? A keď je jasné kam a ako, tak načo? Novodobá Loď bláznov sa dáva do pohybu. Slovenský Bludný Holanďan napína plachty a Krížnik Potemkin strieľa slepými na všetky svetové strany. Zmätená posádka sa vydáva za protagonistov divadelnej inscenácie a popri plavbe v hustnúcej informačnej hmle sa snaží odovzdať svoje vlastné posolstvo mestu a svetu o tom, či môže byť pesimizmus plnohodnotný životný postoj a či je možné prehrať boj o…",
-   "web": "https://goout.net/en/apatiani-2026-zapisky-z-paranormalnej-plavby/szxwhny/",
-   "tickets": "https://goout.net/en/apatiani-2026-zapisky-z-paranormalnej-plavby/szxwhny/",
-   "fuente": "GoOut",
-   "lat": 48.1571,
-   "lng": 17.1136,
-   "id": "imp-c4fb5b9a4446",
-   "cat": "teatro",
-   "t": {
-    "es": "Los apáticos 2026. Notas de un viaje paranormal",
-    "en": "The Apathetics 2026: Notes from a Paranormal Voyage"
-   }
-  },
-  {
-   "n": "Juraj Oravec: Na siedmom poschodí sna",
-   "lugar": "Danubiana, Vodné dielo Slovensko",
-   "desde": "2026-12-01",
-   "hasta": "2027-12-31",
-   "horario": "",
-   "precio": "",
-   "desc": "Juraj Oravec patrí k výrazným predstaviteľom svojej generácie, ktorá vstúpila do slovenského výtvarného umenia na začiatku osemdesiatych rokov. Od jeho prvých maliarskych, grafických a kresliarskych prác ho charakterizoval intelektuálny záujem príbuzný takmer faustovskému smädu po poznaní sveta, vesmíru, prírody, histórie a literatúry. Lákala ho atmosféra doby, babylon času s jeho intenzívnym prežívaním citovosti, zmyslovosti a snahy nadviazať dialóg so súčasnosťou. Oravec ho nadväzuje svojou…",
-   "web": "https://goout.net/en/juraj-oravec-na-siedmom-poschodi-sna/szsotpy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.0342,
-   "lng": 17.2326,
-   "id": "imp-eaf2637f358d",
-   "cat": "exposicion",
-   "t": {
-    "es": "Juraj Oravec: En el séptimo piso del sueño",
-    "en": "Juraj Oravec: On the Seventh Floor of a Dream"
-   }
-  },
-  {
-   "n": "SHIFTS26",
-   "lugar": "Double Tree by Hilton, Trnavská cesta 27/A",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-01",
-   "horario": "09:00",
-   "precio": "848.70–1217.70 €",
-   "desc": "Investičná konferencia SHIFTS26 sa uskutoční 1. decembra 2026 v hoteli Double Tree by Hilton. Rozhodovanie sa dnes odohráva v prostredí permanentnej neistoty. Zatiaľ čo sa vďaka vede a medicíne 3.0 otvárajú úplne nové horizonty života, časté zmeny a tlak na okamžitý výsledok postupne vytláčajú schopnosť myslieť v čase. Pritom práve dlhodobý pohľad dnes rozhoduje o tom, kto obstojí — ako jednotlivec aj ako spoločnosť. Zdravie, kapitál, technológie aj hodnoty sa zbiehajú v jedinej otázke: Ako sa…",
-   "web": "https://goout.net/en/shifts26/szffciy/",
-   "tickets": "https://goout.net/en/shifts26/szffciy/",
-   "fuente": "GoOut",
-   "lat": 48.1607,
-   "lng": 17.1379,
-   "id": "imp-d6d38e5124e4",
-   "cat": "charla",
-   "t": {
-    "es": "SHIFTS26",
-    "en": "SHIFTS26"
-   }
-  },
-  {
-   "n": "Nov.28/Dec.1-Dec.5 Hungarian Thermal Spa Escape & Christmas City Break",
-   "lugar": "M. R. Štefánik Airport Bratislava, Ivanská cesta, Bratislava",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-01",
-   "horario": "15:25",
-   "precio": "",
-   "desc": "1–5 December 2026 (Optional Extension: 28 November–5 December) Following the success of our previous trips, AAA is delighted to return to Hungary for another relaxing Thermal Spa & Sightseeing holiday. Enjoy five days combining Europe's famous healing thermal waters with visits to some of Central Europe's most beautiful cities. Relax in natural medicinal pools, indulge in affordable spa treatments, stroll through charming Christmas markets, and explore historic Budapest, Bratislava, Vienna and…",
-   "web": "https://www.meetup.com/aaa-outdoor-hiking-adventure-travel/events/314527286/",
-   "tickets": "",
-   "fuente": "Meetup",
-   "id": "imp-efa63a02221c",
-   "cat": "charla",
-   "t": {
-    "es": "28 nov / 1–5 dic: Escapada a las termas de Hungría y ciudad navideña",
-    "en": "Nov.28/Dec.1-Dec.5 Hungarian Thermal Spa Escape & Christmas City Break"
-   }
-  },
-  {
-   "n": "FÍHA tralala - pesničková šou s Budíkom",
-   "lugar": "SUD - Slovenský umelecký dvor, Bratislava",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-01",
-   "horario": "17:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://www.livemusic.sk/koncert/pesnickova-sou-s-budikom-fiha-tralala-bratislava-2026-12-01/52811",
-   "tickets": "https://www.ticketportal.sk/performance/213739",
-   "fuente": "livemusic.sk",
-   "id": "imp-f3dace075d4e",
-   "cat": "concierto",
-   "t": {
-    "es": "FÍHA tralala: show de canciones con Budík",
-    "en": "FÍHA tralala: Song Show with Budík"
-   }
-  },
-  {
-   "n": "Keď máš 50, už nečakáš na povolenie žiť",
-   "lugar": "Knihžnica, Zámocká 26",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-01",
-   "horario": "17:30",
-   "precio": "25 €",
-   "desc": "Diskusia na tému Keď máš 50, už nečakáš na povolenie žiť v Knihžnici sa uskutoční 1. decembra. Hosťky: Janette Šimková – koučka a midlife mentorka, Petra Kubányi zdieľa svoj príbeh Moderuje: Lucia Ilašenko",
-   "web": "https://goout.net/en/ked-mas-50-uz-necakas-na-povolenie-zit/szmruoy/",
-   "tickets": "https://goout.net/en/ked-mas-50-uz-necakas-na-povolenie-zit/szmruoy/",
-   "fuente": "GoOut",
-   "lat": 48.1448,
-   "lng": 17.1006,
-   "id": "imp-de3e7eb92274",
-   "cat": "charla",
-   "t": {
-    "es": "A los 50 ya no esperas permiso para vivir",
-    "en": "At 50 You No Longer Wait for Permission to Live"
-   }
-  },
-  {
-   "n": "Sima Magušinová - Advent s Vami 2026",
-   "lugar": "Blumentálsky kostol, Bratislava",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-01",
-   "horario": "18:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://www.livemusic.sk/koncert/advent-s-vami-sima-magusinova-bratislava-2026/59715",
-   "tickets": "https://predpredaj.sk/sk/listky/sima-magusinova-s-kapelou-advent-s-vami-2026-bratislava-2026-12-01/?utm_source=live_music",
-   "fuente": "livemusic.sk",
-   "id": "imp-e62ca9ce1e35",
-   "cat": "concierto",
-   "t": {
-    "es": "Sima Magušinová: Adviento con ustedes 2026",
-    "en": "Sima Magušinová: Advent with You 2026"
-   }
-  },
-  {
-   "n": "EnsembleSpectrum",
-   "lugar": "Malá sála SF, Reduta (Slovenská filharmónia), Medená 3",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-01",
-   "horario": "19:00",
-   "precio": "14 €",
-   "desc": "Slovenská filharmónia",
-   "web": "https://www.filharmonia.sk/kh1-2026",
-   "tickets": "https://www.filharmonia.sk/kh1-2026",
-   "fuente": "Slovenská filharmónia",
-   "id": "imp-810b498a2693",
-   "cat": "concierto",
-   "t": {
-    "es": "EnsembleSpectrum",
-    "en": "EnsembleSpectrum"
-   }
-  },
-  {
-   "n": "Froné & Ficture",
-   "lugar": "Nová Cvernovka, Račianska 1575/78",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-01",
-   "horario": "19:00",
-   "precio": "8–12 €",
-   "desc": "Intímny koncert na pomedzí ambientu, súčasnej vážnej hudby a elektroniky. Nový autorský projekt Terezy Froncovej sa prvýkrát predstaví s producentom Ficture.",
-   "web": "https://goout.net/en/frone-and-ficture/szmfvpy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1831,
-   "lng": 17.1317,
-   "id": "imp-43fa1d18a5d1",
-   "cat": "concierto",
-   "t": {
-    "es": "Froné & Ficture",
-    "en": "Froné & Ficture"
-   }
-  },
-  {
-   "n": "K-POP Fever",
-   "lugar": "PEUGEOT aréna, Bratislava",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-01",
-   "horario": "19:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://www.livemusic.sk/koncert/k-pop-fever-bratislava-2026/51244",
-   "tickets": "https://predpredaj.sk/sk/listky/k-pop-fever-2026-12-01/?utm_source=live_music",
-   "fuente": "livemusic.sk",
-   "id": "imp-b596c8c7fb5c",
-   "cat": "concierto",
-   "t": {
-    "es": "K-POP Fever",
-    "en": "K-POP Fever"
-   }
-  },
-  {
-   "n": "Môj vzor, Božský Karel",
-   "lugar": "STARS auditorium, Bratislava",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-01",
-   "horario": "19:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://www.livemusic.sk/koncert/moj-vzor-bozsky-karel-gott-bratislava-2026-12-01/58811",
-   "tickets": "https://www.ticketportal.sk/performance/220101",
-   "fuente": "livemusic.sk",
-   "id": "imp-7ac01a0921a0",
-   "cat": "concierto",
-   "t": {
-    "es": "Mi ídolo, el divino Karel (Gott)",
-    "en": "My Idol, the Divine Karel (Gott)"
-   }
-  },
-  {
-   "n": "Pavol Hammel Poetika Tour 2026",
-   "lugar": "Spoločenský dom Záhorská Bystrica, Bratislava",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-01",
-   "horario": "19:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://www.livemusic.sk/koncert/poetika-tour-pavol-hammel-bratislava-zahorska-bystrica-2026-12-03/59167",
-   "tickets": "https://www.ticketportal.sk/performance/220444",
-   "fuente": "livemusic.sk",
-   "id": "imp-94a9dac2efc9",
-   "cat": "concierto",
-   "t": {
-    "es": "Pavol Hammel Poetika Tour 2026",
-    "en": "Pavol Hammel Poetika Tour 2026"
-   }
-  },
-  {
-   "n": "Queen Abba pri sviečkach",
-   "lugar": "DK Ružinov - Veľká sála, Bratislava",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-01",
-   "horario": "19:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://www.livemusic.sk/koncert/pri-svieckach-queen-abba-bratislava-2026/53482",
-   "tickets": "https://www.ticketportal.sk/performance/214415",
-   "fuente": "livemusic.sk",
-   "id": "imp-e2d78c498c85",
-   "cat": "concierto",
-   "t": {
-    "es": "Queen y ABBA a la luz de las velas",
-    "en": "Queen & ABBA by Candlelight"
-   }
-  },
-  {
-   "n": "Škvrny na slnku",
-   "lugar": "Štúdio Kaplnka, Ventúrska 3",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-01",
-   "horario": "19:00",
-   "precio": "2–4 €",
-   "desc": "Škvrny na slnku sú v poradí treťou drámou Leopolda Laholu. Napísal ju počas svojej emigrácie vo Francúzsku. Táto dráma sa často označuje ako slovenský Zločin a trest, kvôli jasným tematickým paralelám v týchto dielach. V Škvrnách na slnku pracuje Lahola s témami ako sú zlo, determinizmus, vojna, či koncentračné tábory, ktoré mu boli blízke a v jeho tvorbe sa objavovali pomerne často. Zároveň sú to, prevažne, témy absolútne nadčasové, ktoré aj 70 rokov po napísaní hry majú stále čo povedať a…",
-   "web": "https://goout.net/en/skvrny-na-slnku/szlowny/",
-   "tickets": "https://goout.net/en/skvrny-na-slnku/szlowny/",
-   "fuente": "GoOut",
-   "lat": 48.1424,
-   "lng": 17.1064,
-   "id": "imp-27fbe6cb7c44",
-   "cat": "teatro",
-   "t": {
-    "es": "Manchas solares",
-    "en": "Sunspots"
-   }
-  },
-  {
-   "n": "Čechomor - Proměny po 25. letech",
-   "lugar": "GOPASS ARÉNA (Športová hala Pasienky), Bratislava",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-01",
-   "horario": "20:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://www.livemusic.sk/koncert/tour-promeny-po-25-letech-cechomor-bratislava-2026/46756",
-   "tickets": "https://www.ticketportal.sk/performance/1203686",
-   "fuente": "livemusic.sk",
-   "id": "imp-bd8a26778291",
-   "cat": "concierto",
-   "t": {
-    "es": "Čechomor: Proměny, 25 años después",
-    "en": "Čechomor: Proměny 25 Years On"
-   }
-  },
-  {
-   "n": "Elektrické mýty",
-   "lugar": "Pálffyho palác, Zámocká 47",
-   "desde": "2026-12-02",
-   "hasta": "2028-05-23",
-   "horario": "",
-   "precio": "",
-   "desc": "Skupinová výstava Elektrické mýty prepája diela GMB s dielami zo zbierky Art Collection Telekom. Viac než 40 umelkýň a umelcov kriticky skúma technologický pokrok, jeho spoločenské dôsledky a postavenie človeka v dnešnom svete. Skupinová výstava Elektrické mýty v priestoroch Pálffyho paláca Galérie mesta Bratislavy (GMB) predstavuje diela viac než 40 medzinárodných umelkýň a umelcov. Historické diela a najnovšie akvizície zo zbierky GMB vstupujú do dialógu s dielami zo zbierky Art Collection…",
-   "web": "https://goout.net/en/elektricke-myty/szupeoy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 0.0,
-   "lng": 0.0,
-   "id": "imp-3085ec4a714c",
-   "cat": "exposicion",
-   "t": {
-    "es": "Mitos eléctricos",
-    "en": "Electric Myths"
-   }
-  },
-  {
-   "n": "Riadená degustácia s čajovým someliérom",
-   "lugar": "Teabar, Zámocká 6890/18",
-   "desde": "2026-12-02",
-   "hasta": "2026-12-02",
-   "horario": "16:00",
-   "precio": "15 €",
-   "desc": "Riadená degustácia čajov čínskou metódou gong fu cha. Predstavené budú čaje s odlišným spracovaním, pôvodom a chuťovým profilom, od ľahších a sladkých až po plné a výrazné. Degustácia prebieha tradičnou čínskou metódou gong fu cha. Metóda umožňuje presne porovnať jednotlivé čaje v rovnakých podmienkach a sledovať ich vývoj v nálevoch. Riadenú degustáciu vedie sinológ Michal Butor. Dôraz je kladený na pôvod čajov, spracovanie a rozdiely v chuťovom profile červených čajov. Čajové štúdio Teabar…",
-   "web": "https://goout.net/en/riadena-degustacia-s-cajovym-somelierom/sznyupy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1444,
-   "lng": 17.0993,
-   "id": "imp-570fc8fb9b5c",
-   "cat": "otro",
-   "t": {
-    "es": "Cata guiada con un sumiller de té",
-    "en": "Guided tasting with a tea sommelier"
-   }
-  },
-  {
-   "n": "Svadba",
-   "lugar": "Burkovňa, Ventúrska 3",
-   "desde": "2026-12-02",
-   "hasta": "2026-12-02",
-   "horario": "17:30",
-   "precio": "2–4 €",
-   "desc": "Text organizátora: No tak, drahí hostia! Poďte sa posadiť, nehanbite sa. Zasadnite s nami k spoločnému stolu, oslavujeme významný deň! Dášenka a Mikuláš sa berú. Na ich svadbe sa stretnú všetci, známi i tí čo sa na známych len hrajú a tiež takí, ktorí sa hrajú na niekoho úplne iného. Rozpráva sa o všetkom a pritom sa nepovie nič. Hlavné je, že stoly sa prehýbajú – humrami a Tokajom, chlebom a vodou… akurát tá polievka je málo slaná a nevesta? Nebozkaná! Zábava je v plnom prúde, vylepšiť ju…",
-   "web": "https://goout.net/en/svadba/szgtopy/",
-   "tickets": "https://goout.net/en/svadba/szgtopy/",
-   "fuente": "GoOut",
-   "lat": 48.1424,
-   "lng": 17.1064,
-   "id": "imp-97c8f68cfbcc",
-   "cat": "teatro",
-   "t": {
-    "es": "La boda",
-    "en": "The Wedding"
-   }
-  },
-  {
-   "n": "Piesne z Kabinetu: Martin Geišberg + Nils Bloch + Milibea",
-   "lugar": "Nová Cvernovka, Račianska 1575/78",
-   "desde": "2026-12-02",
-   "hasta": "2026-12-02",
-   "horario": "18:30",
-   "precio": "10 €",
-   "desc": "Piesne z Kabinetu prinesú do Novej Cvernovky 3 mená z domácej i zahraničnej scény. Martin Geišberg (SK) – pesničkár, herec a rozprávač. Nils Bloch (DK/RS) – dánsky pesničkár, ktorý momentálne pôsobí v Belehrade. Robí melancholický, atmosférický indie folk, postavený na jemných gitarových melódiách a výraznom hlase. Jeho hudba je miestami až filmová, niekde medzi alternatívnym folkom a indie. Zahrá úplne sólo, len akustická gitara a spev. Milibea (RS) – mladá srbská pesničkárka z Nového Sadu.…",
-   "web": "https://goout.net/en/piesne-z-kabinetu-martin-geisberg+nils-bloch+milibea/szsnopy/",
-   "tickets": "https://goout.net/en/piesne-z-kabinetu-martin-geisberg+nils-bloch+milibea/szsnopy/",
-   "fuente": "GoOut",
-   "lat": 48.1831,
-   "lng": 17.1317,
-   "id": "imp-095a82f487e3",
-   "cat": "concierto",
-   "t": {
-    "es": "Canciones del Gabinete: Martin Geišberg + Nils Bloch + Milibea",
-    "en": "Songs from the Cabinet: Martin Geišberg + Nils Bloch + Milibea"
-   }
-  },
-  {
-   "n": "Celebrating the Music of Ennio Morricone",
-   "lugar": "PEUGEOT aréna Bratislava",
-   "desde": "2026-12-02",
-   "hasta": "2026-12-02",
-   "horario": "19:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://www.livemusic.sk/koncert/celebrating-the-music-of-ennio-morricone-bratislava-2026/47743",
-   "tickets": "https://www.ticketportal.sk/performance/211659",
-   "fuente": "livemusic.sk",
-   "id": "imp-19579e65a45a",
-   "cat": "concierto",
-   "t": {
-    "es": "Celebrating the Music of Ennio Morricone",
-    "en": "Celebrating the Music of Ennio Morricone"
-   }
-  },
-  {
-   "n": "Denis Bango hrá Fvck_Kvlt",
-   "lugar": "Stará tržnica, Nám. SNP 25",
-   "desde": "2026-12-02",
-   "hasta": "2026-12-02",
-   "horario": "20:00",
-   "precio": "29–39 €",
-   "desc": "Po dvoch vypredaných koncertoch vo veľkom štúdiu Slovenského rozhlasu sa Denis Bango vracia so svojím klavírnym vystúpením do legendárnej Starej Tržnice v Bratislave. Okrem prierezu tým najlepším z jeho doterajšej tvorby prvý raz zaznejú aj piesne z pripravovaného nového albumu, ktoré pred vydaním bude možné počuť iba v tento večer. A nebudú chýbať ani nikde nevydané čisto klavírne skladby.",
-   "web": "https://goout.net/en/denis-bango-hra-fvck-kvlt/szaksmy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1446,
-   "lng": 17.1117,
-   "id": "imp-f0f53f6efd53",
-   "cat": "concierto",
-   "t": {
-    "es": "Denis Bango toca Fvck_Kvlt",
-    "en": "Denis Bango Plays Fvck_Kvlt"
-   }
-  },
-  {
-   "n": "Vianoce v meste: Alan Murin",
-   "lugar": "Alchymista pub, Františkánske námestie 10",
-   "desde": "2026-12-02",
-   "hasta": "2026-12-02",
-   "horario": "20:00",
-   "precio": "",
-   "desc": "V stredu, 2. decembra sa v Alchymistovi v Bratislave uskutoční špeciálna vianočá edícia Vianoce v meste. Tešiť sa možno na večer plný hudby, energie a sviatočnej atmosféry, ktorého vrcholom bude živé vystúpenie Alana Murina. O klubovú atmosféru pred koncertom aj po ňom sa postarajú DJs Spin a Triple P. 18+ Kúpnu cenu vstupenky na toto podujatie nie je možné uhradiť prostredníctvom Poukazu GoOut, ani inými spôsobmi, ktoré nie sú uvedené vo Všeobecných obchodných podmienkach Ticketportal SK.",
-   "web": "https://goout.net/en/vianoce-v-meste-alan-murin/szeqtpy/",
-   "tickets": "https://www.ticketportal.sk/event/VIANOCE-V-MESTE-ALAN-MURIN-LIVE",
-   "fuente": "GoOut",
-   "lat": 48.1449,
-   "lng": 17.1081,
-   "id": "imp-71405930b78b",
-   "cat": "concierto",
-   "t": {
-    "es": "Navidad en la ciudad: Alan Murin",
-    "en": "Christmas in Town: Alan Murin"
-   }
-  },
-  {
-   "n": "Elektrické mýty",
-   "lugar": "Pálffyho palác, Panská 19",
-   "desde": "2026-12-03",
-   "hasta": "2027-05-23",
-   "horario": "",
-   "precio": "",
-   "desc": "Skupinová výstava Elektrické mýty prepája diela GMB s dielami zo zbierky Art Collection Telekom. Viac než 40 umelkýň a umelcov kriticky skúma technologický pokrok, jeho spoločenské dôsledky a postavenie človeka v dnešnom svete. Vybrané diela prostredníctvom sochy, maľby, inštalácie, fotografie, filmu či tapisérie reflektujú širšie spoločensko-politické javy a dejinné zvraty, ktoré majú priamy vplyv na ľudské životy. Spájajú sa v nich osobné i kolektívne, ale aj kozmické a metafyzické…",
-   "web": "https://goout.net/en/elektricke-myty/szwltpy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1422,
-   "lng": 17.1071,
-   "id": "imp-bdc1e2ab951c",
-   "cat": "exposicion",
-   "t": {
-    "es": "Mitos eléctricos",
-    "en": "Electric Myths"
-   }
-  },
-  {
-   "n": "Katarína Vavrová: Pamäť neba",
-   "lugar": "Galéria na 1. poschodí, Ventúrska 9",
-   "desde": "2026-12-03",
-   "hasta": "2027-01-15",
-   "horario": "",
-   "precio": "Gratis / Free",
-   "desc": "Výstava Pamäť neba predstavuje výber z tvorby Kataríny Vavrovej venovaný biblickým témam, ktoré sú prirodzenou a celoživotnou súčasťou jej umeleckého sveta. Autorka sa nimi intenzívne zaoberá už od čias vysokoškolských štúdií. Výrazným impulzom sa pre ňu stal študijný pobyt v Taliansku, predovšetkým návšteva Assisi, kde ju hlboko oslovila duchovná atmosféra miesta, jeho umenie a odkaz kresťanskej tradície. Vystavené diela otvárajú známe biblické príbehy a motívy, ktoré autorka interpretuje…",
-   "web": "https://goout.net/en/katarina-vavrova-pamat-neba/szhlvpy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1431,
-   "lng": 17.1064,
-   "id": "imp-44eb86db05a1",
-   "cat": "exposicion",
-   "t": {
-    "es": "Katarína Vavrová: La memoria del cielo",
-    "en": "Katarína Vavrová: Memory of Heaven"
-   }
-  },
-  {
-   "n": "Peter Župník: Pohľad – Oltár Majstra Pavla",
-   "lugar": "Pistoriho palác, Štefánikova 25",
-   "desde": "2026-12-03",
-   "hasta": "2027-01-14",
-   "horario": "",
-   "precio": "Gratis / Free",
-   "desc": "Výstava ponúka pôsobivé pohľady na hlavný oltár v Bazilike sv. Jakuba v Levoči. Fotografie vznikli v čase, keď prebiehalo reštaurovanie a autor mal jedinečnú možnosť vidieť a zachytiť unikátne dielo zblízka. Jeho zábery odkrývajú nové možnosti vnímania a nazerania na tvorbu Majstra Pavla z Levoče. Neskorogotický rezbár a sochár Majster Pavol je tvorcom najvyššieho dreveného oltára na svete, ktorý sa nachádza v levočskej Bazilike sv. Jakuba. Po roku 1500 sa usadil v Levoči, kde si zriadil…",
-   "web": "https://goout.net/en/peter-zupnik-pohlad-oltar-majstra-pavla/szilvpy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1522,
-   "lng": 17.1065,
-   "id": "imp-50a000881f23",
-   "cat": "exposicion",
-   "t": {
-    "es": "Peter Župník: Mirada – Retablo del Maestro Pablo",
-    "en": "Peter Župník: A Glimpse – The Altar of Master Pavol"
-   }
-  },
-  {
-   "n": "Silvestrovský Lužifčák naživo",
-   "lugar": "Kácečko, Kamenné námestie 1/a",
-   "desde": "2026-12-03",
-   "hasta": "2026-12-03",
-   "horario": "",
-   "precio": "17 €",
-   "desc": "Text organizátora: Trendy sa aj tento rok vráti do Lužifčáka, aby s vami, Lužinom a Žifčákom odpálil ten najlepší Silvester. Aby ste si vy potom mohli zažiť aj ten s kamošmi a rodinou, nahrávame už 3. decembra v Kácečku. Podujatie nie je vhodné pre osoby mladšie ako 15 rokov.",
-   "web": "https://goout.net/en/silvestrovsky-luzifcak-nazivo/szwbtky/",
-   "tickets": "https://goout.net/en/silvestrovsky-luzifcak-nazivo/szwbtky/",
-   "fuente": "GoOut",
-   "lat": 48.1454,
-   "lng": 17.114,
-   "id": "imp-02357ec8616e",
-   "cat": "otro",
-   "t": {
-    "es": "Lužifčák de Fin de Año, en vivo",
-    "en": "Lužifčák New Year's Eve Special, Live"
    }
   },
   {
@@ -2280,16 +510,74 @@
    "horario": "17:30",
    "precio": "2–4 €",
    "desc": "Text organizátora: No tak, drahí hostia! Poďte sa posadiť, nehanbite sa. Zasadnite s nami k spoločnému stolu, oslavujeme významný deň! Dášenka a Mikuláš sa berú. Na ich svadbe sa stretnú všetci, známi i tí čo sa na známych len hrajú a tiež takí, ktorí sa hrajú na niekoho úplne iného. Rozpráva sa o všetkom a pritom sa nepovie nič. Hlavné je, že stoly sa prehýbajú – humrami a Tokajom, chlebom a vodou… akurát tá polievka je málo slaná a nevesta? Nebozkaná! Zábava je v plnom prúde, vylepšiť ju…",
-   "web": "https://goout.net/en/svadba/szitopy/",
-   "tickets": "https://goout.net/en/svadba/szitopy/",
+   "web": "https://goout.net/en/svadba/szeliqy/",
+   "tickets": "https://goout.net/en/svadba/szeliqy/",
    "fuente": "GoOut",
    "lat": 48.1424,
    "lng": 17.1064,
-   "id": "imp-80d52fe0c827",
+   "id": "imp-95fd5772ca1f",
    "cat": "teatro",
    "t": {
     "es": "La boda",
     "en": "The Wedding"
+   }
+  },
+  {
+   "n": "TU–BA Archirun Club: Bratislavské ikony – Od Manderláku k mrakodrapu",
+   "lugar": "TU–BA, Štúrová 12/4",
+   "desde": "2026-12-03",
+   "hasta": "2026-12-03",
+   "horario": "17:30",
+   "precio": "Gratis / Free",
+   "desc": "Beh je určený pre všetkých a tomu je prispôsobená dĺžka, tempo aj náročnosť trasy. Témou piateho behu sú Bratislavské ikony: Od prvej výškovej budovy v Bratislave Manderlák k mrakodrapu Eurovea tower. Štartuje sa o 17:30 pred TU-BA. Registrácia cez [Stravu](https://www.strava.com/clubs/2260534). Bežecký kapitán je Kubo Hrubý.",
+   "web": "https://goout.net/en/tu-ba-archirun-club-bratislavske-ikony-od-manderlaku-k-mrakodrapu/szijjqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1432,
+   "lng": 17.113,
+   "id": "imp-e0b9d06adfbb",
+   "cat": "concierto",
+   "t": {
+    "es": "TU–BA Archirun Club: Iconos de Bratislava – De Manderlák al rascacielos",
+    "en": "TU–BA Archirun Club: Bratislava Icons – From Manderlák to the Skyscraper"
+   }
+  },
+  {
+   "n": "Laureáti CE ZA AR 2026: Ateliér 008",
+   "lugar": "TU–BA, Štúrová 12/4",
+   "desde": "2026-12-03",
+   "hasta": "2026-12-03",
+   "horario": "18:00",
+   "precio": "Gratis / Free",
+   "desc": "Príležitosť zažiť architektúru zblízka a spoznať príbehy, ktoré stoja za ocenenými dielami. Cyklus prednášok a diskusií prináša jedinečnú príležitosť stretnúť sa s laureátmi 25. ročníka CE ZA AR. V decembri privíta TU–BA Jána Kukuľu a Romanu Kukuľovú z Ateliéru 008, ktorí predstavia svoj víťazný projekt – Transformáciu domu v Harmónii. Prostredníctvom ich rozprávania budú môcť návštevníci nahliadnuť do priebehu porotcovských obhliadok, spoznať autorský prístup aj proces vzniku diela. Program…",
+   "web": "https://goout.net/en/laureati-ce-za-ar-2026-atelier-008/szojjqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1432,
+   "lng": 17.113,
+   "id": "imp-8a1285ef5908",
+   "cat": "otro",
+   "t": {
+    "es": "Ganadores de los premios CE ZA AR 2026: Ateliér 008",
+    "en": "CE ZA AR 2026 Winners: Studio 008"
+   }
+  },
+  {
+   "n": "The Next AI Startups Worth Building Out of Bratislava",
+   "lugar": "Coworking Cvernovka, Račianska 1575/78, 831 02 Bratislava-Nové Mesto, Slovakia, Bratislava",
+   "desde": "2026-12-03",
+   "hasta": "2026-12-03",
+   "horario": "18:00",
+   "precio": "",
+   "desc": "// Registrácia tu: fi.co/e/406892 // AI makes building easier. Finding a problem worth solving is still the hard part. AI has made it possible to build products faster and cheaper than ever. But just because you can build something doesn't mean anyone will pay for it. The best startup opportunities often come from problems people encounter in their everyday work. So which problems are worth turning into businesses? Join experienced founders and investors as we explore promising problem areas,…",
+   "web": "https://www.meetup.com/meetup-group-ihlnkcsi/events/317555338/",
+   "tickets": "",
+   "fuente": "Meetup",
+   "id": "imp-b84b897ff4a2",
+   "cat": "charla",
+   "t": {
+    "es": "The Next AI Startups Worth Building Out of Bratislava",
+    "en": "The Next AI Startups Worth Building Out of Bratislava"
    }
   },
   {
@@ -2308,6 +596,26 @@
    "t": {
     "es": "🎄 El escenario es tuyo: noche de micrófono abierto [AWS User Group Bratislava]",
     "en": "🎄 The Stage is Yours: Open Mic Night [AWS User Group Bratislava]"
+   }
+  },
+  {
+   "n": "Aufguss Sauna",
+   "lugar": "Secret Sauna Club, Vajnorská 1346/135",
+   "desde": "2026-12-03",
+   "hasta": "2026-12-03",
+   "horario": "19:00",
+   "precio": "16–20 €",
+   "desc": "Večerný saunový rituál Aufguss s TomKingom v bratislavskom Secret Sauna Club. Podujatie spája tradičné saunovanie pod holým nebom, vedené rituály a priestor na oddych v saunách a ochladzovacích bazénoch na Vajnorskej 135. Rezervácia miesta prebieha priamo v členskom systéme organizátora alebo na ich stránke. Účet v klube je bezplatný, vstup na podujatie je spoplatnený. 18 +",
+   "web": "https://goout.net/en/aufguss-sauna/szcmiqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1833,
+   "lng": 17.1593,
+   "id": "imp-a2b5bc990fbc",
+   "cat": "otro",
+   "t": {
+    "es": "Aufguss Sauna",
+    "en": "Aufguss Sauna"
    }
   },
   {
@@ -2427,6 +735,26 @@
    }
   },
   {
+   "n": "Vianočné štvrtky: Majestic Monika",
+   "lugar": "Kácečko, Kamenné námestie 1/a",
+   "desde": "2026-12-03",
+   "hasta": "2026-12-03",
+   "horario": "20:00",
+   "precio": "Gratis / Free",
+   "desc": "Vianočné štvrtky – menej stresu, viac glittru, hudby a pohody. Každý týždeň iný hosť, ale vibe ostáva rovnaký. Štvrtky sa hrá mix vianočných pokladov aj klasík, ktoré vyliečia nervy rýchlejšie než varené víno.",
+   "web": "https://goout.net/en/vianocne-stvrtky-majestic-monika/szrliqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1454,
+   "lng": 17.114,
+   "id": "imp-086057ed84e2",
+   "cat": "fiesta",
+   "t": {
+    "es": "Jueves navideños: Majestic Monika",
+    "en": "Christmas Thursdays: Majestic Monika"
+   }
+  },
+  {
    "n": "Jana Andrejková: Zvieram ťa v náručí",
    "lugar": "Staromestská galéria Zichy, Ventúrska 9",
    "desde": "2026-12-04",
@@ -2464,6 +792,26 @@
    "t": {
     "es": "Kundy Crew: ¿Qué daría otra por esto?",
     "en": "Kundy Crew: What would another woman give for this?"
+   }
+  },
+  {
+   "n": "Zbierka pre Vagus: Sancta + Blame Your Genes + ďalší",
+   "lugar": "Temný Ost Block, Kamenné námestie 1",
+   "desde": "2026-12-04",
+   "hasta": "2026-12-04",
+   "horario": "",
+   "precio": "",
+   "desc": "Zbierka pre Vagus vo zvukoch techna a house v Temnom Ost Blocku.",
+   "web": "https://goout.net/en/zbierka-pre-vagus-sancta+blame-your-genes+dalsi/szwkiqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1449,
+   "lng": 17.1143,
+   "id": "imp-c265024ccfc4",
+   "cat": "fiesta",
+   "t": {
+    "es": "Colección para Vagus: Sancta + Blame Your Genes + otros",
+    "en": "Collection for Vagus: Sancta + Blame Your Genes + more"
    }
   },
   {
@@ -2583,6 +931,26 @@
    }
   },
   {
+   "n": "Bad Karma Boy",
+   "lugar": "Nová tržnica, Šancová 112",
+   "desde": "2026-12-04",
+   "hasta": "2026-12-04",
+   "horario": "19:30",
+   "precio": "18–40 €",
+   "desc": "Bez pravidiel a limitov. Piaty štúdiový album Bad Karma Boy prináša žánrovú slobodu, výrazné melódie a fúzie zásadných hlasov domácej scény. Album Liminal vyšiel 23. októbra a v piatok 4. decembra si ho možno vypočuť naživo a pozrieť, ako ho kapela uvedie do sveta v Novej Tržnici.",
+   "web": "https://goout.net/en/bad-karma-boy/szufiqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.158,
+   "lng": 17.1251,
+   "id": "imp-402ba95cf109",
+   "cat": "concierto",
+   "t": {
+    "es": "Bad Karma Boy",
+    "en": "Bad Karma Boy"
+   }
+  },
+  {
    "n": "Bratislava Happy Hours!",
    "lugar": "Spilka beer & restaurant, Legionárska 8, 811 07 Bratislava-Staré Mesto, Slovakia, Bratislava",
    "desde": "2026-12-04",
@@ -2618,24 +986,6 @@
    "t": {
     "es": "Adonxs",
     "en": "Adonxs"
-   }
-  },
-  {
-   "n": "Blue Effect Tribute - Pocta Radimovi Hladíkovi",
-   "lugar": "Majestic Music Club Bratislava",
-   "desde": "2026-12-04",
-   "hasta": "2026-12-04",
-   "horario": "20:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://www.ticketlive.sk/sk/event/blue-effect-tribute-bratislava-04-12-2026",
-   "tickets": "https://www.ticketlive.sk/sk/event/blue-effect-tribute-bratislava-04-12-2026",
-   "fuente": "ticketlive.sk",
-   "id": "imp-681b465c4da1",
-   "cat": "concierto",
-   "t": {
-    "es": "Tributo a Blue Effect: homenaje a Radim Hladík",
-    "en": "Blue Effect Tribute: Homage to Radim Hladík"
    }
   },
   {
@@ -2699,6 +1049,26 @@
    }
   },
   {
+   "n": "Mikuláš v Greate",
+   "lugar": "Great Club, Suché mýto 6",
+   "desde": "2026-12-04",
+   "hasta": "2026-12-04",
+   "horario": "22:00",
+   "precio": "",
+   "desc": "Mikulášska párty zo série Great patrí mladým v priestoroch bratislavského Great Clubu. 16 +",
+   "web": "https://goout.net/en/mikulas-v-greate/szihhqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.147,
+   "lng": 17.1068,
+   "id": "imp-afdeb67ade78",
+   "cat": "fiesta",
+   "t": {
+    "es": "San Nicolás en Greate",
+    "en": "St. Nicholas in Greate"
+   }
+  },
+  {
    "n": "Soft Core: Kolektívne pohybové vzdelávanie",
    "lugar": "Telocvičňa, Račianska 78",
    "desde": "2026-12-05",
@@ -2736,6 +1106,46 @@
    "t": {
     "es": "Trh – Piac – Markt",
     "en": "Trh – Piac – Markt"
+   }
+  },
+  {
+   "n": "Bratislavská zberateľská burza",
+   "lugar": "Tržnica Nivy, Mlynské nivy 5A",
+   "desde": "2026-12-05",
+   "hasta": "2026-12-05",
+   "horario": "11:00",
+   "precio": "",
+   "desc": "Pravidelná zberateľská burza sa koná každú sobotu od 11:00 do 19:00 v priestoroch Tržnice Nivy. Na podujatí sa predstavia predajcovia pohľadníc, mincí, známok, šperkov, bižutérie a starožitností, pričom v ponuke sa objavujú aj knihy, grafiky, gramoplatne, časopisy, CD, komiksy či plagáty. Záujemcovia o predaj: zberatelskaburzaba@gmail.com",
+   "web": "https://goout.net/en/bratislavska-zberatelska-burza/szofgqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.147,
+   "lng": 17.1271,
+   "id": "imp-c4a91a77789c",
+   "cat": "otro",
+   "t": {
+    "es": "Bolsa de coleccionistas de Bratislava",
+    "en": "Bratislava Collectors' Fair"
+   }
+  },
+  {
+   "n": "Stretnutie s Mikulášom",
+   "lugar": "OC Nivy, Mlynské nivy 4122/3",
+   "desde": "2026-12-05",
+   "hasta": "2026-12-05",
+   "horario": "12:00",
+   "precio": "",
+   "desc": "Popoludnie s Mikulášom, anjelom a čertom v centrálnej eventovej zóne na Nivách prinesie mikulášske balíčky pre deti, vianočné tvorivé dielničky aj písanie listu Ježiškovi. Súčasťou programu sú stretnutia s Mikulášom v časoch - 12:00 – 13:00 - 14:00 – 15:00 - 16:00 – 17:00 Registracia je možné získať cez aplikáciu Ahoj Nivy!",
+   "web": "https://goout.net/en/stretnutie-s-mikulasom/szjciqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1467,
+   "lng": 17.1237,
+   "id": "imp-3f27e6f2049c",
+   "cat": "ninos",
+   "t": {
+    "es": "Encuentro con San Nicolás",
+    "en": "Meeting with St. Nicholas"
    }
   },
   {
@@ -2875,6 +1285,46 @@
    }
   },
   {
+   "n": "No Limits: Lukas.O",
+   "lugar": "Great Club, Suché mýto 6",
+   "desde": "2026-12-05",
+   "hasta": "2026-12-05",
+   "horario": "22:00",
+   "precio": "",
+   "desc": "Sobotná noc No Limits v bratislavskom Great Club v sprievode Lukas.O. 18 +",
+   "web": "https://goout.net/en/no-limits-lukas-o/szleiqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.147,
+   "lng": 17.1068,
+   "id": "imp-7660f062b802",
+   "cat": "fiesta",
+   "t": {
+    "es": "No Limits: Lukas.O",
+    "en": "No Limits: Lukas.O"
+   }
+  },
+  {
+   "n": "Temná sobota: Sonia",
+   "lugar": "Temný Ost Block, Kamenné námestie 1",
+   "desde": "2026-12-05",
+   "hasta": "2026-12-06",
+   "horario": "22:00",
+   "precio": "Gratis / Free",
+   "desc": "Pravidelná sobotná párty v Temnom Ost Blocku. Večer sa bude niesť vo zvukoch hip-hopu, caribbean a afro hudby v podaní DJ-ky Sonie.",
+   "web": "https://goout.net/en/temna-sobota-sonia/szxkiqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1449,
+   "lng": 17.1143,
+   "id": "imp-e0df337adc23",
+   "cat": "fiesta",
+   "t": {
+    "es": "Temná sobota: Sonia",
+    "en": "Temná sobota: Sonia"
+   }
+  },
+  {
    "n": "Zachránené Vianoce",
    "lugar": "Pistoriho palác, Štefánikova 25",
    "desde": "2026-12-06",
@@ -2892,6 +1342,26 @@
    "t": {
     "es": "Zachránené Vianoce",
     "en": "Zachránené Vianoce"
+   }
+  },
+  {
+   "n": "Vianočný workshop s Linou Solovei",
+   "lugar": "Freddie I’m Ready Too, Žižkova 9",
+   "desde": "2026-12-06",
+   "hasta": "2026-12-06",
+   "horario": "11:00",
+   "precio": "65 €",
+   "desc": "Workshop výroby vianočných vencov s Linou Solovei. Príležitosť stráviť príjemnú nedeľnú dopoludňajšiu chvíľu plnú vianočnej nálady a tvorivosti. Účastníci budú mať možnosť si vytvoriť vlastný jedinečný vianočný veniec z čerstvej zelene a sviatočných ozdôb a užiť si pritom uvoľnenú atmosféru a príjemnú spoločnosť. Každý účastník si odnesie domov svoj vlastný ručne vyrobený vianočný veniec.",
+   "web": "https://goout.net/en/vianocny-workshop-s-linou-solovei/szociqy/",
+   "tickets": "https://goout.net/en/vianocny-workshop-s-linou-solovei/szociqy/",
+   "fuente": "GoOut",
+   "lat": 48.1406,
+   "lng": 17.0959,
+   "id": "imp-9336ae551e1f",
+   "cat": "otro",
+   "t": {
+    "es": "Taller navideño con Lina Solovei",
+    "en": "Christmas Workshop with Lina Solovei"
    }
   },
   {
@@ -3024,6 +1494,26 @@
    "t": {
     "es": "Baby Lasagna",
     "en": "Baby Lasagna"
+   }
+  },
+  {
+   "n": "Participácia k víťaznému návrhu – Zimný prístav",
+   "lugar": "TU–BA, Štúrová 12/4",
+   "desde": "2026-12-07",
+   "hasta": "2026-12-07",
+   "horario": "17:30",
+   "precio": "Gratis / Free",
+   "desc": "Na transformáciu Zimného prístav bola vyhlásená v roku 2026 verejná otvorená urbanistická anonymná súťaž, ktorá od 9. novembra pozná svojho víťaza. Bolo prihlásených 123 návrhov, z ktorých 7 postúpilo do 2. kola. Medzinárodná porota vybrala na základe svojho odborného posúdenia ten najlepší, ktorý si je možné spolu s ďalšími šiestimi pozrieť na výstave v TU–BA. Na komentovanej prehliadke k víťaznému návrhu, budú priblížené základné princípy víťazného návrhu. Bude možné dozvedieť sa aj o to,…",
+   "web": "https://goout.net/en/participacia-k-vitaznemu-navrhu-zimny-pristav/szqjjqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1432,
+   "lng": 17.113,
+   "id": "imp-e3106c413af9",
+   "cat": "otro",
+   "t": {
+    "es": "Participación en la propuesta ganadora – Puerto de invierno",
+    "en": "Participation in the winning proposal – Winter Harbor"
    }
   },
   {
@@ -3273,6 +1763,24 @@
    }
   },
   {
+   "n": "Built in Slovakia, Sold Worldwide: Founder Lessons",
+   "lugar": "Coworking Cvernovka, Račianska 1575/78, 831 02 Bratislava-Nové Mesto, Slovakia, Bratislava",
+   "desde": "2026-12-09",
+   "hasta": "2026-12-09",
+   "horario": "18:00",
+   "precio": "",
+   "desc": "// Register here: fi.co/e/406839 // What does it really take to build a business in Slovakia and grow beyond its borders? Every successful company starts somewhere. Often with a small team, limited resources, and more questions than answers. What happens between that first idea and building a business with international customers? How do you find your first customers, build the right team, enter new markets, and survive the decisions that don't go according to plan? Join entrepreneurs who have…",
+   "web": "https://www.meetup.com/meetup-group-ihlnkcsi/events/317555463/",
+   "tickets": "",
+   "fuente": "Meetup",
+   "id": "imp-e7ea90ffa578",
+   "cat": "charla",
+   "t": {
+    "es": "Built in Slovakia, Sold Worldwide: Founder Lessons",
+    "en": "Built in Slovakia, Sold Worldwide: Founder Lessons"
+   }
+  },
+  {
    "n": "Forma nasleduje prírodu: Sochárske realizácie Marie Bartuszovej vo verejnom priestore",
    "lugar": "Mirbachov palác, Františkánske nám. 11",
    "desde": "2026-12-09",
@@ -3281,7 +1789,7 @@
    "precio": "Gratis / Free",
    "desc": "Prednáška historičky umenia a kurátorky Gabriely Garlatyovej zameraná na monumentálne realizácie Marie Bartuszovej spojené s architektúrou a verejným priestorom v Mirbachovom paláci (Kaviareň Emil). Maria Bartuszová (1936 – 1996) patrí k najvýznamnejším osobnostiam stredoeurópskeho povojnového sochárstva, ktorej dielo si získalo celosvetové uznanie. Hoci sa preslávila najmä subtílnymi, krehkými sadrovými plastikami a haptickými objektmi inšpirovanými prírodnými bioformami (vajcia, kvapky,…",
    "web": "https://goout.net/en/forma-nasleduje-prirodu-socharske-realizacie-marie-bartuszovej-vo-verejnom/szesspy/",
-   "tickets": "",
+   "tickets": "https://goout.net/en/forma-nasleduje-prirodu-socharske-realizacie-marie-bartuszovej-vo-verejnom/szesspy/",
    "fuente": "GoOut",
    "lat": 48.1449,
    "lng": 17.1079,
@@ -3290,6 +1798,26 @@
    "t": {
     "es": "La forma sigue a la naturaleza: Obras escultóricas de Maria Bartuszová en el espacio público",
     "en": "Form follows nature: Sculptural realizations by Maria Bartuszová in public spaces"
+   }
+  },
+  {
+   "n": "CityMakers: Snøhetta",
+   "lugar": "TU–BA, Štúrová 12/4",
+   "desde": "2026-12-09",
+   "hasta": "2026-12-09",
+   "horario": "18:30",
+   "precio": "Gratis / Free",
+   "desc": "Ako môže architektúra vytvárať hodnotu ďaleko za hranicami samotnej budovy? V prednáške predstaví Patrick Lüth, partner štúdia Snøhetta, prístup renomovaného medzinárodného ateliéru k tvorbe miest, verejných priestorov a komunít. Na príkladoch ikonických projektov, ako Nórska národná opera v Osle, ale aj menších experimentálnych intervencií ukáže, ako môže architektúra podporovať každodenný život, nečakané stretnutia a silnejší vzťah ľudí k mestu. Súčasťou prednášky bude aj pohľad na filozofiu…",
+   "web": "https://goout.net/en/citymakers-snohetta/szrjjqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1432,
+   "lng": 17.113,
+   "id": "imp-a899d9bc1a8f",
+   "cat": "otro",
+   "t": {
+    "es": "CityMakers: Snøhetta",
+    "en": "CityMakers: Snøhetta"
    }
   },
   {
@@ -3389,6 +1917,24 @@
    }
   },
   {
+   "n": "Bonis, Poulenc, Dvořák",
+   "lugar": "Reduta (Slovenská filharmónia), Medená 3",
+   "desde": "2026-12-10",
+   "hasta": "2026-12-10",
+   "horario": "19:00",
+   "precio": "18–22 €",
+   "desc": "Slovenská filharmónia",
+   "web": "https://www.filharmonia.sk/a3-2026",
+   "tickets": "https://www.filharmonia.sk/a3-2026",
+   "fuente": "Slovenská filharmónia",
+   "id": "imp-c97502d12339",
+   "cat": "concierto",
+   "t": {
+    "es": "Bonis, Poulenc, Dvorak",
+    "en": "Bonis, Poulenc, Dvořák"
+   }
+  },
+  {
    "n": "Jarek Nohavica",
    "lugar": "Radošinské naivné divadlo, Bratislava",
    "desde": "2026-12-10",
@@ -3425,6 +1971,26 @@
    }
   },
   {
+   "n": "Friends of Asia",
+   "lugar": "Jazztikot, Biela 5",
+   "desde": "2026-12-10",
+   "hasta": "2026-12-10",
+   "horario": "19:30",
+   "precio": "",
+   "desc": "Live: Friends of Asia",
+   "web": "https://www.songkick.com/concerts/43341209-friends-of-asia-at-jazztikot",
+   "tickets": "",
+   "fuente": "Songkick",
+   "lat": 48.14424,
+   "lng": 17.10757,
+   "id": "imp-e0be6b5d909f",
+   "cat": "concierto",
+   "t": {
+    "es": "Friends of Asia",
+    "en": "Friends of Asia"
+   }
+  },
+  {
    "n": "Uprising Winter Edition 2026",
    "lugar": "Majestic Music Club, Karpatská 2",
    "desde": "2026-12-10",
@@ -3442,6 +2008,1472 @@
    "t": {
     "es": "Uprising Winter Edition 2026",
     "en": "Uprising Winter Edition 2026"
+   }
+  },
+  {
+   "n": "Vianočné štvrtky: Kar'ma",
+   "lugar": "Kácečko, Kamenné námestie 1/a",
+   "desde": "2026-12-10",
+   "hasta": "2026-12-10",
+   "horario": "20:00",
+   "precio": "Gratis / Free",
+   "desc": "Vianočné štvrtky – menej stresu, viac glittru, hudby a pohody. Každý týždeň iný hosť, ale vibe ostáva rovnaký. Štvrtky sa hrá mix vianočných pokladov aj klasík, ktoré vyliečia nervy rýchlejšie než varené víno.",
+   "web": "https://goout.net/en/vianocne-stvrtky-karma/szsliqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1454,
+   "lng": 17.114,
+   "id": "imp-7b33e1861b40",
+   "cat": "fiesta",
+   "t": {
+    "es": "Jueves navideños: Kar'ma",
+    "en": "Christmas Thursdays: Kar'ma"
+   }
+  },
+  {
+   "n": "Światłodźwięki V4 v A4: Festival audiovizuálneho umenia",
+   "lugar": "A4 – priestor súčasnej kultúry, Karpatská 2",
+   "desde": "2026-12-11",
+   "hasta": "2026-12-12",
+   "horario": "",
+   "precio": "0–15 €",
+   "desc": "Trúbka s elektronikou, vlastnoručne zostrojené zvukové nástroje, tekuté analógové projekcie aj grafické partitúry pre syntetizátory: festival Światłodźwięki (Svetlozvuky) prináša do A4 dva dni experimentov so zvukom a živým obrazom. Światłodźwięki V4 2026 je druhým ročníkom festivalu audiovizuálneho umenia naprieč celým Vyšehradským regiónom. Tohtoročný program, ktorý predstavuje umelcov zo všetkých štyroch krajín publiku v každej krajine, vzdáva hold eklektickému a umelecky aktuálnemu stavu…",
+   "web": "https://goout.net/en/swiatlodzwieki-v4-v-a4-festival-audiovizualneho-umenia/szxeiqy/",
+   "tickets": "https://goout.net/en/swiatlodzwieki-v4-v-a4-festival-audiovizualneho-umenia/szxeiqy/",
+   "fuente": "GoOut",
+   "lat": 48.1571,
+   "lng": 17.1136,
+   "id": "imp-061a7bfe0f11",
+   "cat": "festival",
+   "t": {
+    "es": "Światłodźwięki V4 en A4: Festival de Arte Audiovisual",
+    "en": "Światłodźwięki V4 in A4: Festival of Audiovisual Art"
+   }
+  },
+  {
+   "n": "Creative Mornings: Heart/Soul s Michalom Belejom",
+   "lugar": "TU–BA, Štúrová 12/4",
+   "desde": "2026-12-11",
+   "hasta": "2026-12-11",
+   "horario": "08:30",
+   "precio": "Gratis / Free",
+   "desc": "Michal Belej vymenil reklamnú kariéru za divadlo. Keď ide o srdce, hlava musí občas ustúpiť. Opustiť reklamnú kariéru a venovať sa nezávislému divadlu nebolo možno najracionálnejšie rozhodnutie. Ale bolo od srdca. Michal Belej je dramatik a režisér Divadla NUDE, ktorý verí, že divadlo nemusí patriť len na javisko. Preto ho tvorí aj v nočnom klube, bývalej kotolni či prázdnom bazéne. Zdá sa, že keď počúva svoje srdce, občas skončí na celkom nečakaných miestach. Potrebná registrácia na…",
+   "web": "https://goout.net/en/creative-mornings-heart-soul-s-michalom-belejom/sztjjqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1432,
+   "lng": 17.113,
+   "id": "imp-a17b00eed842",
+   "cat": "charla",
+   "t": {
+    "es": "Creative Mornings: Corazón/Alma con Michal Belej",
+    "en": "Creative Mornings: Heart/Soul with Michal Belej"
+   }
+  },
+  {
+   "n": "Vincent van Gogh - Hviezdna noc / Tvorivý workshop + Prehliadka výstavy",
+   "lugar": "Sport Mall, Hodonínska 27",
+   "desde": "2026-12-11",
+   "hasta": "2026-12-11",
+   "horario": "15:00",
+   "precio": "39 €",
+   "desc": "Niekedy stačí pokračovať Koláž, kresba a maľba. Náhodná kompozícia sa ďalej rozvíja, kým v nej účastník nenájde vlastný obraz. Tentoraz umenie nebudete len pozorovať. Budete ho tvoriť. VÝTVARNÝ WORKSHOP 15:00-19:00 / v rámci workshopu aj prehliadka výstavy, ktorá prebieha samostatne pred workshopom, odporúčame prísť na 15:00, začiatok workshopu o 16:00 pod vedením Mgr. art. Rudolf Látečka a doc. Ing. arch. Danica Končeková Na výstave Vincent van Gogh prebieha séria výtvarných workshopov, počas…",
+   "web": "https://goout.net/en/vincent-van-gogh-hviezdna-noc-tvorivy-workshop+prehliadka-vystavy/szbkdqy/",
+   "tickets": "https://goout.net/en/vincent-van-gogh-hviezdna-noc-tvorivy-workshop+prehliadka-vystavy/szbkdqy/",
+   "fuente": "GoOut",
+   "lat": 48.2081,
+   "lng": 17.0402,
+   "id": "imp-ec6d13157ad0",
+   "cat": "exposicion",
+   "t": {
+    "es": "Vincent van Gogh - La noche estrellada / Taller creativo + Visita a la exposición",
+    "en": "Vincent van Gogh - Starry Night / Creative Workshop + Exhibition Tour"
+   }
+  },
+  {
+   "n": "Cestopisná prednáška s Vitem Szaridze: Sichuan & Yunnan – Lov čaju v srdci Číny",
+   "lugar": "Teabar, Zámocká 6890/18",
+   "desde": "2026-12-11",
+   "hasta": "2026-12-11",
+   "horario": "17:00",
+   "precio": "15 €",
+   "desc": "Dobrodružná cesta naprieč čajovými oblasťami Sichuanu a Yunnanu. Hľadanie, objavovanie a ochutnávanie autentických čínskych čajov priamo v ich domovine. Návštevy čajových záhrad, výrobní a stretnutia s miestnymi pestovateľmi. Cestovanie bez znalosti čínskeho jazyka a bez sinológa – alebo ako si poradiť, keď slová nestačia. Príroda, ľudia, kultúra, nečakané situácie a príbehy, ktoré sa do bežných cestopisov nezmestia. Praktické skúsenosti s plánovaním podobnej cesty – od logistiky a dopravy až…",
+   "web": "https://goout.net/en/cestopisna-prednaska-s-vitem-szaridze-sichuan-and-yunnan-lov-caju-v-srdci-ciny/szyyupy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1444,
+   "lng": 17.0993,
+   "id": "imp-74f46a0df888",
+   "cat": "otro",
+   "t": {
+    "es": "Conferencia de viajes con Vite Szaridze: Sichuan y Yunnan – En busca del té en el corazón de China",
+    "en": "Travel lecture with Vito Szaridze: Sichuan & Yunnan – Tea Hunting in the Heart of China"
+   }
+  },
+  {
+   "n": "O rukavičke",
+   "lugar": "Staromestské centrum kultúry a vzdelávania, Gaštanová 19, Gaštanová 19",
+   "desde": "2026-12-11",
+   "hasta": "2026-12-11",
+   "horario": "17:00",
+   "precio": "3 €",
+   "desc": "Tanečné interaktívne predstavenie pre najmenších. Zima zavítala aj do lesa a lesné zvieratká z rôznych kútov sveta hľadajú úkryt. Prichýli ich dedkova teplá rukavica. Dokážu sa však v malej rukavici dohodnúť? Potrebná registrácia cez [formulár]( https://forms.gle/8S1xFoSsFj7oye239).",
+   "web": "https://goout.net/en/o-rukavicke/szrwfqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1661,
+   "lng": 17.0793,
+   "id": "imp-3b34b4d6790b",
+   "cat": "teatro",
+   "t": {
+    "es": "Sobre el guante",
+    "en": "About the glove"
+   }
+  },
+  {
+   "n": "Vianoce na Devíne",
+   "lugar": "Hrad Devín, Muránská 10",
+   "desde": "2026-12-11",
+   "hasta": "2026-12-11",
+   "horario": "17:00",
+   "precio": "2 €",
+   "desc": "Zážitkové podujatie Vianoce na Devíne na hrade Devín priblíži vianočné zvyky z rôznych období a ponúkne spoločné zdobenie stromčeka. Program zahŕňa tvorivé aktivity inšpirované vianočnými tradíciami, koledy, hravý program pre deti aj dospelých a spoločné zdobenie stromčeka vlastnoručne vyrobenými ozdobami alebo ozdobami vytvorenými priamo na hrade z prírodných materiálov. Rozsvietenie vyzdobeného stromčeka je naplánované na 18:15. Deti do 3 rokov zdarma.",
+   "web": "https://goout.net/en/vianoce-na-devine/szbgvpy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1745,
+   "lng": 16.9811,
+   "id": "imp-fc1d55378753",
+   "cat": "otro",
+   "t": {
+    "es": "Navidad en Devín",
+    "en": "Christmas at Devín Castle"
+   }
+  },
+  {
+   "n": "Jarek Nohavica",
+   "lugar": "Veľké koncertné štúdio Slov. rozhlasu, Bratislava",
+   "desde": "2026-12-11",
+   "hasta": "2026-12-11",
+   "horario": "18:00",
+   "precio": "",
+   "desc": "",
+   "web": "https://www.livemusic.sk/koncert/jarek-nohavica-bratislava-11-12-2026/58440",
+   "tickets": "https://www.ticketportal.sk/performance/1210628",
+   "fuente": "livemusic.sk",
+   "id": "imp-4b8a1dedcbf9",
+   "cat": "concierto",
+   "t": {
+    "es": "Jarek Nohavica",
+    "en": "Jarek Nohavica"
+   }
+  },
+  {
+   "n": "Terchovské Vianoce - Jasliková pobožnosť",
+   "lugar": "Veľký evanjelický kostol, Panenská 28, Bratislava",
+   "desde": "2026-12-11",
+   "hasta": "2026-12-11",
+   "horario": "18:00",
+   "precio": "",
+   "desc": "",
+   "web": "https://www.livemusic.sk/koncert/terchovske-vianoce-bratislava-2026/47176",
+   "tickets": "https://www.ticketportal.sk/performance/211404",
+   "fuente": "livemusic.sk",
+   "id": "imp-98298c8ee957",
+   "cat": "concierto",
+   "t": {
+    "es": "Navidad en Terchová - Celebración del nacimiento de Jesús",
+    "en": "Terchová Christmas – Nativity Scene Service"
+   }
+  },
+  {
+   "n": "Adam Stvoriteľ",
+   "lugar": "Divadlo Lab, Svoradova 4",
+   "desde": "2026-12-11",
+   "hasta": "2026-12-11",
+   "horario": "19:00",
+   "precio": "2–8 €",
+   "desc": "„Ťažká je hlava, ktorá nosí korunu,“ hovorí známy citát. O jeho pravdivosti sa má čoskoro presvedčiť Adam, vynálezca, anarchista, samozvolený sudca a popierač súčasného sveta. Znechutený ľudstvom vynesie rozsudok – svet musí byť zničený. Jeho konaniu prihliadajú nezbedné, možno trochu znudené Satyrky, ktoré sa rozhodnú udeliť mu lekciu. A tak sa z Adama ničiteľa stáva Adam stvoriteľ. Nová úloha je však ťažká, preťažká. V ceste k novému svetu Adamovi stojí ego a jeho vlastné výtvory. Kto by to…",
+   "web": "https://goout.net/en/adam-stvoritel/szptopy/",
+   "tickets": "https://goout.net/en/adam-stvoritel/szptopy/",
+   "fuente": "GoOut",
+   "lat": 48.1453,
+   "lng": 17.1021,
+   "id": "imp-382ea8684eb7",
+   "cat": "teatro",
+   "t": {
+    "es": "Adam Stvoriteľ",
+    "en": "Adam the Creator"
+   }
+  },
+  {
+   "n": "Bonis, Poulenc, Dvořák",
+   "lugar": "Reduta (Slovenská filharmónia), Medená 3",
+   "desde": "2026-12-11",
+   "hasta": "2026-12-11",
+   "horario": "19:00",
+   "precio": "18–22 €",
+   "desc": "Slovenská filharmónia",
+   "web": "https://www.filharmonia.sk/b3-2026",
+   "tickets": "https://www.filharmonia.sk/b3-2026",
+   "fuente": "Slovenská filharmónia",
+   "id": "imp-89c859f6376a",
+   "cat": "concierto",
+   "t": {
+    "es": "Bonis, Poulenc, Dvorak",
+    "en": "Bonis, Poulenc, Dvořák"
+   }
+  },
+  {
+   "n": "Hulejová x Jureš x Štefánik",
+   "lugar": "Hviezdoslavovo námestie, Hviezdoslavovo nám.",
+   "desde": "2026-12-11",
+   "hasta": "2026-12-11",
+   "horario": "19:00",
+   "precio": "Gratis / Free",
+   "desc": "Hudobný projekt ktorý spája tri jedinečné osobnosti z rôznych hudobných svetov. Hulejová x Jureš x Štefánik, ktorý prepájajú folklórnu tradíciu so súčasnou elektronikou a autorskou tvorbou. Speváčka Simona Hulejová, formovaná folklórnym zázemím aj jazzovou a alternatívnou scénou, spojila sily s Martinom Štefánikom z Ľudových Mladistiev a Jurešom Líškom z Fallgrapp. Ich spoločný projekt vychádza z inšpirácie tradičnou hudbou, nie však prostredníctvom priamych citácií. Namiesto toho pracuje so…",
+   "web": "https://goout.net/en/hulejova-x-jures-x-stefanik/szefvpy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1413,
+   "lng": 17.1075,
+   "id": "imp-52bd3ccfefcc",
+   "cat": "concierto",
+   "t": {
+    "es": "Hulejová c. Jureš c. Štefánik",
+    "en": "Hulejová v Jureš v Štefánik"
+   }
+  },
+  {
+   "n": "Vianočný slnovrat: Kvartálny večierok pesničkárov",
+   "lugar": "Ticho a spol., Školská 14",
+   "desde": "2026-12-11",
+   "hasta": "2026-12-11",
+   "horario": "19:00",
+   "precio": "12 €",
+   "desc": "Vianočný slnovrat – kvartálny večierok pesničkárov v podniku Ticho a spol. Slnovrat predstavoval koncom 70. rokov a v prvej polovici 80. rokov 20. storočia osobitý fenomén bratislavskej neoficiálnej kultúrnej scény. Jeho základ tvorilo sedem autorov piesní – Ivan Hoffmann, Miloš Janoušek, Julo Kazimír, Paľo Malovič, Martin Mašek, Peter Michalovič a Dušan Valúch –, ku ktorým sa pripájal premenlivý okruh spoluhráčov. Prvý vianočne ladený večer Slnovratu zaznel v podzemnom Divadle u Rolanda v…",
+   "web": "https://goout.net/en/vianocny-slnovrat-kvartalny-vecierok-pesnickarov/szstopy/",
+   "tickets": "https://goout.net/en/vianocny-slnovrat-kvartalny-vecierok-pesnickarov/szstopy/",
+   "fuente": "GoOut",
+   "lat": 48.1535,
+   "lng": 17.1159,
+   "id": "imp-724f0af04f29",
+   "cat": "concierto",
+   "t": {
+    "es": "Solsticio de Navidad: Fiesta trimestral de cantautores",
+    "en": "Winter Solstice: Quarterly Singer-Songwriter Party"
+   }
+  },
+  {
+   "n": "Štefan Štec s Fajtou - ŠTEDRUJ",
+   "lugar": "Majestic Music Club Bratislava",
+   "desde": "2026-12-11",
+   "hasta": "2026-12-11",
+   "horario": "19:00",
+   "precio": "Vypredané / Sold out",
+   "desc": "",
+   "web": "https://www.ticketlive.sk/sk/event/stefan-stec-stedruj-bratislava-mmc-11-12-2026",
+   "tickets": "",
+   "fuente": "ticketlive.sk",
+   "id": "imp-71ef1067e0a1",
+   "cat": "concierto",
+   "t": {
+    "es": "Štefan Štec con Fajta - ŠTEDRUJ",
+    "en": "Štefan Štec with Fajta – ŠTEDRUJ"
+   }
+  },
+  {
+   "n": "Ned",
+   "lugar": "Hviezdoslavovo námestie, Hviezdoslavovo nám.",
+   "desde": "2026-12-11",
+   "hasta": "2026-12-11",
+   "horario": "20:00",
+   "precio": "Gratis / Free",
+   "desc": "DJ Ned pochádza z Kene, no už takmer desať rokov žije na Slovensku. Vo svojich setoch a produkcii kombinuje štýly ako afrobeats, reggae, dancehall, hip hop a africké rytmy.",
+   "web": "https://goout.net/en/ned/szxwfqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1413,
+   "lng": 17.1075,
+   "id": "imp-bec6e7a55cbe",
+   "cat": "fiesta",
+   "t": {
+    "es": "Ned",
+    "en": "Ned"
+   }
+  },
+  {
+   "n": "WWW Neurobeat: 20 rokov od debutu",
+   "lugar": "DK Zrkadlový háj, Rovniankova 3",
+   "desde": "2026-12-11",
+   "hasta": "2026-12-11",
+   "horario": "20:00",
+   "precio": "15 €",
+   "desc": "V decembri 2026 uplynie 20 rokov od vydania debutového albumu Neurobeat ktorým sa česká formácia WWW vrátila na hudobnú scénu a naplno rozvinula svoj osobitý zvukový svet. Toto výročie oslavujú koncertmi a 11. decembra 2026 sa zastavia aj v Bratislave. Kapela WWW vznikla v Prahe začiatkom 90. rokov, v období pádu komunistického režimu v bývalom Československu. Patrila k prvým kapelám v Česku, ktoré experimentovali s rapom. Postupne začala využívať živé nástroje a vzdialila sa od klasickej…",
+   "web": "https://goout.net/en/www-neurobeat-20-rokov-od-debutu/szravpy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1169,
+   "lng": 17.1108,
+   "id": "imp-bf96f16220d2",
+   "cat": "concierto",
+   "t": {
+    "es": "WWW Neurobeat: 20 años desde su debut",
+    "en": "WWW Neurobeat: 20 years since its debut"
+   }
+  },
+  {
+   "n": "Kludne: Neraev + OQB + ďalší",
+   "lugar": "Temný Ost Block, Kamenné námestie 1",
+   "desde": "2026-12-11",
+   "hasta": "2026-12-12",
+   "horario": "22:00",
+   "precio": "Gratis / Free",
+   "desc": "Drum and bass párty v Temnom Ost Blocku 11. decembra.",
+   "web": "https://goout.net/en/kludne-neraev+oqb+dalsi/szykiqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1449,
+   "lng": 17.1143,
+   "id": "imp-0a35a59dadfe",
+   "cat": "fiesta",
+   "t": {
+    "es": "Tranquilamente: Neraev + OQB + otros",
+    "en": "Kludne: Neraev + OQB + others"
+   }
+  },
+  {
+   "n": "Okamžité krepčenie: Škrupo + Metys",
+   "lugar": "Kácečko, Kamenné námestie 1/a",
+   "desde": "2026-12-11",
+   "hasta": "2026-12-11",
+   "horario": "22:00",
+   "precio": "",
+   "desc": "Najdlhšie fungujúci hip-hopový žúr na bratislavskej scéne, ktorý uzrel svetlo sveta ešte v roku 2007 sa hlási o slovo v Kácečku. O hudobné selekcie sa postarajú DJs Metys a Škrupo. 18+",
+   "web": "https://goout.net/en/okamzite-krepcenie-skrupo+metys/sztliqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1454,
+   "lng": 17.114,
+   "id": "imp-1db44e6662ed",
+   "cat": "fiesta",
+   "t": {
+    "es": "Rizado instantáneo: Škrupo + Metys",
+    "en": "Instant frizz control: Škrupo + Metys"
+   }
+  },
+  {
+   "n": "Spektraal: Sideral + Denes Toth + Enyta & Zana",
+   "lugar": "Aldea Club, Františkánske námestie 408/3",
+   "desde": "2026-12-11",
+   "hasta": "2026-12-11",
+   "horario": "22:00",
+   "precio": "12 €",
+   "desc": "Spektraal sa v decembri vracia s ďalšou edíciou a zahraničným headlinerom Sideral. Za projektom Sideral stojí taliansky producent Diego, ktorý po rokoch tvorby pod menom Bastinov prichádza s novou hudobnou identitou a osobitým zvukom. Jeho tvorba prepája hypnotické rytmy, podmanivé atmosféry a emotívne melódie. Výraznou súčasťou jeho hudobnej cesty je aj spolupráca s Mind Against a releasy na ich labeli Habitat. Po jeho boku sa predstaví už tradičně aj rezident noci Denes Toth, ktorého sety…",
+   "web": "https://goout.net/en/spektraal-sideral+denes-toth+enyta-and-zana/szowmpy/",
+   "tickets": "https://goout.net/en/spektraal-sideral+denes-toth+enyta-and-zana/szowmpy/",
+   "fuente": "GoOut",
+   "lat": 48.1443,
+   "lng": 17.1084,
+   "id": "imp-f9ccf7579bb9",
+   "cat": "fiesta",
+   "t": {
+    "es": "Spektraal: Sideral + Denes Toth + Enyta & Zana",
+    "en": "Spektraal: Sideral + Denes Toth + Enyta & Zana"
+   }
+  },
+  {
+   "n": "The Drop: Maghi",
+   "lugar": "Great Club, Suché mýto 6",
+   "desde": "2026-12-11",
+   "hasta": "2026-12-11",
+   "horario": "22:00",
+   "precio": "",
+   "desc": "Piatková klubová noc The Drop v Great Club Bratislava s hudobným setom od Maghi. 18 +",
+   "web": "https://goout.net/en/the-drop-maghi/szreiqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.147,
+   "lng": 17.1068,
+   "id": "imp-56adaf0382b6",
+   "cat": "fiesta",
+   "t": {
+    "es": "The Drop: Maghi",
+    "en": "The Drop: Maghi"
+   }
+  },
+  {
+   "n": "Made2Matter Afterparty: Dorothyyy + Coby + Lavra",
+   "lugar": "Temný Ost Block, Kamenné námestie 1",
+   "desde": "2026-12-12",
+   "hasta": "2026-12-12",
+   "horario": "",
+   "precio": "Gratis / Free",
+   "desc": "Afterparty M2M Design Marketu v Temnom Ost Blocku s DJs Dorothyyy, Coby a Lavra.",
+   "web": "https://goout.net/en/made2matter-afterparty-dorothyyy+coby+lavra/szdliqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1449,
+   "lng": 17.1143,
+   "id": "imp-51b961ca159a",
+   "cat": "fiesta",
+   "t": {
+    "es": "Made2Matter Afterparty: Dorothyyy + Coby + Lavra",
+    "en": "Made2Matter Afterparty: Dorothyyy + Coby + Lavra"
+   }
+  },
+  {
+   "n": "Trh – Piac – Markt",
+   "lugar": "Stará tržnica, Nám. SNP 25",
+   "desde": "2026-12-12",
+   "hasta": "2026-12-12",
+   "horario": "09:00",
+   "precio": "Gratis / Free",
+   "desc": "Trh v Starej tržnici ponúka sezónne potraviny vyrobené a vypestované farmármi a malovýrobcami z okolia Bratislavy, ako aj kvalitné špeciality z krajín vzdialenejších. Kúpiť si tu môžete sezónne ovocie a zeleninu, mäsové a mliečne výrobky, pečivo, cukrovinky a iné delikatesy, nápoje. Trh sa koná od 09:00 do 15:00 a dopĺňa ho sprievodný program – pravidelné burzy, divadelné predstavenia pre deti, ako aj rôzne príležitostné tvorivé dielne a prednášky a chutné obedy v komunitnej kuchyni. Divadelné…",
+   "web": "https://goout.net/en/trh-piac-markt/szmfily/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1446,
+   "lng": 17.1117,
+   "id": "imp-5e2e4d5311c8",
+   "cat": "ninos",
+   "t": {
+    "es": "Trh – Piac – Markt",
+    "en": "Trh – Piac – Markt"
+   }
+  },
+  {
+   "n": "Bach zblízka",
+   "lugar": "Koncertná sieň Dvorana, Zochova 1",
+   "desde": "2026-12-12",
+   "hasta": "2026-12-12",
+   "horario": "10:00",
+   "precio": "8–10 €",
+   "desc": "Moderovaný koncert pre deti a rodičov. Malí aj veľkí poslucháči sa dostanú blízko k Bachovej hudbe: ako znie, z čoho je poskladaná a prečo oslovuje aj po troch storočiach. Vystupujúci: - Solamente Naturali - Miloš Valent – umelecký vedúci",
+   "web": "https://goout.net/en/bach-zblizka/szybrpy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1456,
+   "lng": 17.1034,
+   "id": "imp-8db3fd4f2210",
+   "cat": "concierto",
+   "t": {
+    "es": "Bach zblízka",
+    "en": "Bach zblízka"
+   }
+  },
+  {
+   "n": "Made2Matter Design Market",
+   "lugar": "Temný Ost Block, Kamenné námestie 1",
+   "desde": "2026-12-12",
+   "hasta": "2026-12-12",
+   "horario": "10:00",
+   "precio": "Gratis / Free",
+   "desc": "Dizajnový trh lokálnych tvorcov Made2Matter Design Market sa uskutoční v Temnom Ost Blocku 12. decembra.",
+   "web": "https://goout.net/en/made2matter-design-market/szcliqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1449,
+   "lng": 17.1143,
+   "id": "imp-256acae1ccac",
+   "cat": "otro",
+   "t": {
+    "es": "Made2Matter Design Market",
+    "en": "Made2Matter Design Market"
+   }
+  },
+  {
+   "n": "Snehulienka a sedem trpaslíkov",
+   "lugar": "Bratislavské bábkové divadlo, Dunajská 36",
+   "desde": "2026-12-12",
+   "hasta": "2026-12-12",
+   "horario": "10:00",
+   "precio": "9 €",
+   "desc": "Svieži pohľad na príbeh o závisti a zlobe, ale aj o láske a priateľstve. Rozprávka bratov Grimmovcov o Snehulienke má tisíc podôb. Bratislavské bábkové divadlo prináša novú – tisícprvú. Tvorivý tím rešpektuje dobre známu, trochu strašidelnú zápletku klasického príbehu (žiarlivá macocha chce srdce Snehulienky, horár jej však prinesie srdce zvieraťa, macocha sa pokúsi zbaviť Snehulienky otráveným jablkom, Snehulienka doň zahryzne a...), ale tento detský minihoror originálne aktualizuje a prináša…",
+   "web": "https://goout.net/en/snehulienka-a-sedem-trpaslikov/szfqfqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1453,
+   "lng": 17.118,
+   "id": "imp-9379263bd221",
+   "cat": "ninos",
+   "t": {
+    "es": "Blancanieves y los siete enanitos",
+    "en": "Snow White and the Seven Dwarfs"
+   }
+  },
+  {
+   "n": "Bratislava Discovery: Castlemania",
+   "lugar": "Clarion Congress Hotel Bratislava, Žabotova 2, Bratislava-Staré Mesto",
+   "desde": "2026-12-12",
+   "hasta": "2026-12-12",
+   "horario": "10:30",
+   "precio": "",
+   "desc": "Regional exploration for Bratislava newcomers and first-timers. After gathering at our centrally-located meeting point, we will first head up to Bratislava Castle with an unparalleled panorama over the capital. Afterwards, we will take a local bus to the Danube/Morava confluence, where Devín castle looms tall and proud at on a strategic rock. After acknowledging its mighty presence from the in- and outside, we'll go look for a nearby Iron Curtain memorial and stroll through quaint and…",
+   "web": "https://www.meetup.com/bratislava/events/317552151/",
+   "tickets": "",
+   "fuente": "Meetup",
+   "id": "imp-cdecf5bc8f42",
+   "cat": "charla",
+   "t": {
+    "es": "Bratislava Discovery: Castlemania",
+    "en": "Bratislava Discovery: Castlemania"
+   }
+  },
+  {
+   "n": "Ukáž mi tržnicu bejby – Prechádzka históriou Tržnice",
+   "lugar": "Nová tržnica, Šancová 112",
+   "desde": "2026-12-12",
+   "hasta": "2026-12-12",
+   "horario": "10:30",
+   "precio": "10 €",
+   "desc": "Text organizátora Čo všetko sa skrýva za presklenými stenami Novej tržnice? Poďte s nami na neformálnu prehliadku budovy na Trnavskom mýte a spoznajte jej príbeh – od jej architektúry až po zaujímavý vývoj počas jej fungovania. Pozrieme sa na rôzne etapy jej existencie, premeny, rozhodnutia a zásahy, ktoré jej dali podobu – tie vydarené aj tie menej šťastné. Nahliadneme aj do zákulisia a technického zázemia budovy, do priestorov, ktoré bežný návštevník často nevidí, no práve ony odhaľujú jej…",
+   "web": "https://goout.net/en/ukaz-mi-trznicu-bejby-prechadzka-historiou-trznice/szspfqy/",
+   "tickets": "https://goout.net/en/ukaz-mi-trznicu-bejby-prechadzka-historiou-trznice/szspfqy/",
+   "fuente": "GoOut",
+   "lat": 48.158,
+   "lng": 17.1251,
+   "id": "imp-33bc52dcba42",
+   "cat": "otro",
+   "t": {
+    "es": "Enséñame el mercado, cariño – Un paseo por la historia del Mercado",
+    "en": "Show me the Market Hall, baby – A walk through the history of the Market Hall"
+   }
+  },
+  {
+   "n": "Morning Disco x Metropol",
+   "lugar": "Metropol, Špitálska 61",
+   "desde": "2026-12-12",
+   "hasta": "2026-12-12",
+   "horario": "11:00",
+   "precio": "15 €",
+   "desc": "V sobotu, 12. decembra sa uskutoční sviatočné Morning Disco v bratislavskom Metropole. Tešiť sa možno na Tona S., DJ-a Škrupa, a DJ-a Vec, live saxofón Mária Beláka, T-boya na mikrofóne, party steps workshop a tanečný showcase od Franky Dee. Časť výťažku bude venovaný organizáciám Deťom s rakovinou a Vagus.",
+   "web": "https://goout.net/en/morning-disco-x-metropol/szsuupy/",
+   "tickets": "https://goout.net/en/morning-disco-x-metropol/szsuupy/",
+   "fuente": "GoOut",
+   "lat": 48.1503,
+   "lng": 17.1175,
+   "id": "imp-2d25943c3e3c",
+   "cat": "fiesta",
+   "t": {
+    "es": "Morning Disco x Metropol",
+    "en": "Morning Disco x Metropol"
+   }
+  },
+  {
+   "n": "Nepovolaným vstup zakázaný – expedícia do útrob tržnice",
+   "lugar": "Nová tržnica, Šancová 112",
+   "desde": "2026-12-12",
+   "hasta": "2026-12-12",
+   "horario": "12:30",
+   "precio": "10 €",
+   "desc": "Text organizátora Tento moment nezažije každý. Dvere s nápisom “Nepovolaným vstup zakázaný” jemne odignorujeme a v sprievode riaditeľa tržnice uskutočníme expedičný zostup do útrob, ktoré sú ukryté pred očami verejnosti. Aj napriek tomu tieto priestory žijú vlastným životom. Na to aby objekt ako tržnica fungovala potrebuje personál, ktorý zabezpečuje údržbu, čistotu priestoru a a vlastne všetko čo máme pocit, že funguje len tak. Priestory v ktorých sa personál pohybuje tvoria rôzne chodby a…",
+   "web": "https://goout.net/en/nepovolanym-vstup-zakazany-expedicia-do-utrob-trznice/szupfqy/",
+   "tickets": "https://goout.net/en/nepovolanym-vstup-zakazany-expedicia-do-utrob-trznice/szupfqy/",
+   "fuente": "GoOut",
+   "lat": 48.158,
+   "lng": 17.1251,
+   "id": "imp-0f189753988b",
+   "cat": "otro",
+   "t": {
+    "es": "Prohibida la entrada a personas no autorizadas: expedición a las entrañas del mercado",
+    "en": "No unauthorized entry – an expedition into the bowels of the market"
+   }
+  },
+  {
+   "n": "Berlin Vintage",
+   "lugar": "Kácečko, Kamenné námestie 1/a",
+   "desde": "2026-12-12",
+   "hasta": "2026-12-12",
+   "horario": "13:00",
+   "precio": "Gratis / Free",
+   "desc": "Kácečko pozýva na bratislavský Berlin Vintage Pop-Up Sale so selekciou prémiového vintage oblečenia.",
+   "web": "https://goout.net/en/berlin-vintage/szuliqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1454,
+   "lng": 17.114,
+   "id": "imp-7462dd5b2a66",
+   "cat": "otro",
+   "t": {
+    "es": "Berlin Vintage",
+    "en": "Berlin Vintage"
+   }
+  },
+  {
+   "n": "Do Room #5 Rice paper lamp",
+   "lugar": "A4 – priestor súčasnej kultúry, Karpatská 2",
+   "desde": "2026-12-12",
+   "hasta": "2026-12-12",
+   "horario": "14:00",
+   "precio": "0–15 €",
+   "desc": "V rámci posledného tohtoročného podujatia Do Room sa bude vyrábať vlastná lampa z ryžového papiera na drevenej konštrukcii. Je to príjemný spôsob, ako zakončiť rok a odniesť si domov niečo útulné na zimné večery. Predchádzajúce skúsenosti nie sú potrebné. Workshop bude prebiehať v angličtine. Do Room je séria tvorivých dielní otvorená pre každého, kto si chce vyskúšať niečo nové, vytvoriť niečo vlastné a experimentovať s rôznymi materiálmi a technikami. Príležitosť stráviť trochu času…",
+   "web": "https://goout.net/en/do-room-5-rice-paper-lamp/szqmtpy/",
+   "tickets": "https://goout.net/en/do-room-5-rice-paper-lamp/szqmtpy/",
+   "fuente": "GoOut",
+   "lat": 48.1571,
+   "lng": 17.1136,
+   "id": "imp-386885cc7fa2",
+   "cat": "otro",
+   "t": {
+    "es": "Habitación n.º 5 Lámpara de papel de arroz",
+    "en": "For Room #5 Rice paper lamp"
+   }
+  },
+  {
+   "n": "Rodinný program: Odtlačky reality",
+   "lugar": "Mirbachov palác, Františkánske nám. 11",
+   "desde": "2026-12-12",
+   "hasta": "2026-12-12",
+   "horario": "14:00",
+   "precio": "4 €",
+   "desc": "Víkendový tvorivý program v Mirbachovom paláci pre deti a rodičov zameraný na médium grafiky a techniku linorytu pod vedením galerijných pedagogičiek Vendelíny Kováčovej a Ludmily Hrachovinovej. Účastníci podujatia spolu s galerijnou pedagogičkou Vendelínou Kováčovou navštívia Grafické kabinety, ktoré sú súčasťou architektúry Mirbachovho paláca a v dvoch miestnostiach ukrývajú až 290 grafík. Program priblíži médium grafiky v porovnaní s maľbou, ale aj dejiny tlače a zameria sa na výtvarné…",
+   "web": "https://goout.net/en/rodinny-program-odtlacky-reality/sznsspy/",
+   "tickets": "https://goout.net/en/rodinny-program-odtlacky-reality/sznsspy/",
+   "fuente": "GoOut",
+   "lat": 48.1449,
+   "lng": 17.1079,
+   "id": "imp-cfcfdda00dfb",
+   "cat": "ninos",
+   "t": {
+    "es": "Programa familiar: Huellas de la realidad",
+    "en": "Family Program: Imprints of Reality"
+   }
+  },
+  {
+   "n": "Vianočné dielničky: Vianočný baliaci papier",
+   "lugar": "Hviezdoslavovo námestie, Hviezdoslavovo nám.",
+   "desde": "2026-12-12",
+   "hasta": "2026-12-12",
+   "horario": "14:00",
+   "precio": "Gratis / Free",
+   "desc": "Vianočné dielničky v rodinnej zóne. Spolu s Dankou Sališovou sa bude vyrábať vianočný baliaci papier, ktorý si bude môcť účastník vziať domov.",
+   "web": "https://goout.net/en/vianocne-dielnicky-vianocny-baliaci-papier/szdxfqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1413,
+   "lng": 17.1075,
+   "id": "imp-be33046c247b",
+   "cat": "otro",
+   "t": {
+    "es": "Talleres navideños: Papel de regalo navideño",
+    "en": "Christmas workshops: Christmas wrapping paper"
+   }
+  },
+  {
+   "n": "German Language Lab Eurovea",
+   "lugar": "Eurovea, Pribinova 8, 811 09 Bratislava-Ružinov, Slovakia, Bratislava",
+   "desde": "2026-12-12",
+   "hasta": "2026-12-12",
+   "horario": "14:30",
+   "precio": "",
+   "desc": "Casual pop-up study event for dedicated German learners to interact and practice their language skills in a stress-free setting. Event is facilitated by a native-speaking tutor who will guide the group through discussions and games. Suitable for levels A2-C1 and above, patient native speakers welcome too. Admission: EUR 10.00 in cash (please bring exact amount) HOW TO JOIN: Step 1: RSVP here on Meetup first Step 2: Complete RSVP at…",
+   "web": "https://www.meetup.com/bratislava/events/317552169/",
+   "tickets": "",
+   "fuente": "Meetup",
+   "id": "imp-149a9c10c04e",
+   "cat": "charla",
+   "t": {
+    "es": "German Language Lab Eurovea",
+    "en": "German Language Lab Eurovea"
+   }
+  },
+  {
+   "n": "Procesia",
+   "lugar": "Ticho a spol., Školská 14",
+   "desde": "2026-12-12",
+   "hasta": "2026-12-12",
+   "horario": "16:00",
+   "precio": "5–12 €",
+   "desc": "Text organizátora: Procesia je pochodom situácií, ktoré za sebou zanechávame ako stopy. Je obzretím za tým, čo sme stratili a čo v nás zostáva. Pohybová inscenácia, inšpirovaná mýtom o Orfeovi a Eurydike, sa obzerá za cestou, ktorou sme prešli. Je pohybom, ktorý nás formoval. Je myšlienkou, ktorá nás zmenila. Je krokom, ktorý nás poháňal vpred. Je zastavením, z ktorého sa zrodí náš ďalší krok. Dielo prepája fyzické divadlo a mímu. Inscenácia vznikla počas workshopov fyzického divadla pod…",
+   "web": "https://goout.net/en/procesia/szuuspy/",
+   "tickets": "https://goout.net/en/procesia/szuuspy/",
+   "fuente": "GoOut",
+   "lat": 48.1535,
+   "lng": 17.1159,
+   "id": "imp-5b35c6a98396",
+   "cat": "teatro",
+   "t": {
+    "es": "Procesia",
+    "en": "Procesia"
+   }
+  },
+  {
+   "n": "Slovak Language Walk Eurovea",
+   "lugar": "Eurovea, Pribinova 8, 811 09 Bratislava-Ružinov, Slovakia, Bratislava",
+   "desde": "2026-12-12",
+   "hasta": "2026-12-12",
+   "horario": "16:15",
+   "precio": "",
+   "desc": "Ahoj, also trying to improve your Slovak one step at a time? Come join us for an open, mutual language practice walk. We will first gather at a conveniently located meeting spot and then follow an easy walking route nearby. In case of rain, the group will be heading to a coffee shop instead. Optionally, the walk may conclude at a casual restaurant or street food place. Afterwards, whoever is up for it can join us for the [International Night](https://bratislava.ixpat.com/internationalnight).…",
+   "web": "https://www.meetup.com/bratislava/events/317552189/",
+   "tickets": "",
+   "fuente": "Meetup",
+   "id": "imp-510be1b22e60",
+   "cat": "charla",
+   "t": {
+    "es": "Slovak Language Walk Eurovea",
+    "en": "Slovak Language Walk Eurovea"
+   }
+  },
+  {
+   "n": "Fragile & Robo Opatovský",
+   "lugar": "Veľké koncertné štúdio Slov. rozhlasu, Bratislava",
+   "desde": "2026-12-12",
+   "hasta": "2026-12-12",
+   "horario": "16:30",
+   "precio": "",
+   "desc": "",
+   "web": "https://www.livemusic.sk/koncert/fragile-robo-opatovsky-bratislava-2026/56376",
+   "tickets": "https://www.ticketportal.sk/performance/1210612",
+   "fuente": "livemusic.sk",
+   "id": "imp-b29547853fa3",
+   "cat": "concierto",
+   "t": {
+    "es": "Fragile y Robo Opatovský",
+    "en": "Fragile & Robo Opatovsky"
+   }
+  },
+  {
+   "n": "Cestopisná prednáška s Vitem Szaridze: Singapur & Malajzia – Liu Bao Párty",
+   "lugar": "Teabar, Zámocká 6890/18",
+   "desde": "2026-12-12",
+   "hasta": "2026-12-12",
+   "horario": "17:00",
+   "precio": "15 €",
+   "desc": "Po stopách starých čajových skladov Malajzie a Singapuru. Cestovateľské rozprávanie, fotografie a objavovanie tajomstiev čaju Liu Bao. Nebude to len prednáška o čaji. Účastníkov čaká predovšetkým cestovateľské rozprávanie plné fotografií, prírody, miestnej kultúry, jedla a stretávania sa s ľuďmi. Pozrie sa do zákulisia Malajzie a Singapuru, na miesta, kam bežný turista často nezavíta. Veľká časť večera však bude venovaná samotnému Liu Bao a fenoménu mokrého skladovania (湿仓) v podmienkach…",
+   "web": "https://goout.net/en/cestopisna-prednaska-s-vitem-szaridze-singapur-and-malajzia-liu-bao-party/szdavpy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1444,
+   "lng": 17.0993,
+   "id": "imp-8f30d0903e3a",
+   "cat": "charla",
+   "t": {
+    "es": "Conferencia de viajes con Vite Szaridze: Singapur y Malasia – Fiesta Liu Bao",
+    "en": "Travel lecture with Vito Szaridze: Singapore & Malaysia – Liu Bao Party"
+   }
+  },
+  {
+   "n": "Držitelia",
+   "lugar": "Design Factory – Sýpka Jarovce, Námestie pri sýpke 6",
+   "desde": "2026-12-12",
+   "hasta": "2026-12-12",
+   "horario": "19:00",
+   "precio": "7–25 €",
+   "desc": "Duet o ľuďoch, držiteľoch. Vo vybraných termínoch je duet uvádzaný v dvojvečeri so sólom Ja som placebo Michala Heribana. Hlasy v hlave hovoria, že nie sme schopní veľkých vecí. \\ Že to, čo robíme, už dávno za nič nestojí. \\ Hlasy opakujú. Že to, o čom snívame, sa nestane nám.\\ Zajtra tu bude nová šanca a ja sa jej chopím. Akých predstáv o sebe sa držíte? Akých strachov a presvedčení? Sme slobodní? Pohybové výkony Michala Heribana a Barbory Janákovej sú absolútne presné, vyvážené, zohraté a…",
+   "web": "https://goout.net/en/drzitelia/szsgqoy/",
+   "tickets": "https://goout.net/en/drzitelia/szsgqoy/",
+   "fuente": "GoOut",
+   "lat": 48.0651,
+   "lng": 17.114,
+   "id": "imp-f9a6877d48ea",
+   "cat": "otro",
+   "t": {
+    "es": "Titulares",
+    "en": "Keepers"
+   }
+  },
+  {
+   "n": "Friends of Asia",
+   "lugar": "Pálffyho palc, Zámocká",
+   "desde": "2026-12-12",
+   "hasta": "2026-12-12",
+   "horario": "19:00",
+   "precio": "",
+   "desc": "Live: Friends of Asia",
+   "web": "https://www.songkick.com/concerts/43444259-friends-of-asia-at-palffyho-palc",
+   "tickets": "",
+   "fuente": "Songkick",
+   "lat": 48.14485,
+   "lng": 17.10117,
+   "id": "imp-995ef18cb792",
+   "cat": "concierto",
+   "t": {
+    "es": "Friends of Asia",
+    "en": "Friends of Asia"
+   }
+  },
+  {
+   "n": "International Night Bratislava",
+   "lugar": "Clarion Congress Hotel Bratislava, Žabotova 2, Bratislava-Staré Mesto",
+   "desde": "2026-12-12",
+   "hasta": "2026-12-12",
+   "horario": "19:00",
+   "precio": "",
+   "desc": "A night of global networking and cultural exchange for expats and locals. Join our group, strike up a chat and build instant rapport with new friends from around the world. To keep things fun and mingly, we'll host a community quiz and other social games. 19:00 Welcome 19:30 Icebreakers 20:00 Community Quiz 21:30 Info/Socializing 22:30 Open End Admission: EUR 5.00 (cash at the door) To secure your spots, please ... Step 1: RSVP here on Meetup first (optional but recommended) Step 2: Complete…",
+   "web": "https://www.meetup.com/bratislava/events/315955457/",
+   "tickets": "",
+   "fuente": "Meetup",
+   "id": "imp-c93230a3e7ed",
+   "cat": "charla",
+   "t": {
+    "es": "Noche internacional de Bratislava",
+    "en": "International Night Bratislava"
+   }
+  },
+  {
+   "n": "Inými Slovami (krst albumu) + Lara Samson",
+   "lugar": "Šafko Klub, Šafárikovo nám. 7",
+   "desde": "2026-12-12",
+   "hasta": "2026-12-13",
+   "horario": "19:00",
+   "precio": "",
+   "desc": "Text organizátora Už 12. decembra sa vidíme v Šafko Klube, kde chceme osláviť veľmi dôležitý moment v našej tvorbe a to je krst albumu Inými Slovami - \"Komu uveríš''. Okrem nás sa môžte tešiť aj na Laru Samson! Jej debutový album sa len chystá, ale už teraz nám z neho niečo predstaví a my sa na to veľmi tešíme. Album sa krstí len raz, tak buďte pri tom s nami! 18 +",
+   "web": "https://goout.net/en/inymi-slovami-krst-albumu+lara-samson/szkciqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1419,
+   "lng": 17.1155,
+   "id": "imp-0cfb8c56ccee",
+   "cat": "concierto",
+   "t": {
+    "es": "Inými Slovami (presentación del álbum) + Lara Samson",
+    "en": "In Other Words (album launch) + Lara Samson"
+   }
+  },
+  {
+   "n": "Mama je späť",
+   "lugar": "Aldea Club, Františkánske námestie 408/3",
+   "desde": "2026-12-12",
+   "hasta": "2026-12-12",
+   "horario": "20:00",
+   "precio": "15 €",
+   "desc": "Jedinečná party pre všetky ženy – v skoršom čase, sa uskutoční v popradskom Surprise City Club. Mama je späť je nový eventový formát určený výhradne ženám, ktoré hľadajú autentický klubový zážitok. Večer plný populárnych hitov a skladieb od (nielen) ženských interpretiek je naplánovaný do 23:00, pričom lístok platí aj na následnú klubovú párty. Celý koncept je otvorený všetkým ženám bez rozdielu, ktoré sa stotožňujú s myšlienkou exkluzívneho ženského eventu v čase, ktorý rešpektuje ich ranný…",
+   "web": "https://goout.net/en/mama-je-spat/szjvamy/",
+   "tickets": "https://goout.net/en/mama-je-spat/szjvamy/",
+   "fuente": "GoOut",
+   "lat": 48.1443,
+   "lng": 17.1084,
+   "id": "imp-61e0c2458099",
+   "cat": "fiesta",
+   "t": {
+    "es": "Mamá ha vuelto",
+    "en": "Mom's back"
+   }
+  },
+  {
+   "n": "BRA$$ISLAVA TOUR – Bratislava (krst)",
+   "lugar": "Edison park, Prievozská 18",
+   "desde": "2026-12-12",
+   "hasta": "2026-12-13",
+   "horario": "21:00",
+   "precio": "20–30 €",
+   "desc": "Luca Brassi10x vyráža na zimnú časť tour k albumu Bra$$islava, v rámci ktorej pokrstí svoj najnovší počin v bratislavskom klube Edison Park. Luca Brassi10x odohrá koncert v rodnom meste, kde zároveň pokrstí album Bra$$islava a oslávi svoje 32. narodeniny. Program doplní špeciálna šou a hostia. Od 15 rokov, pod 15 rokov len v sprievode dospelej osoby.",
+   "web": "https://goout.net/en/brassislava-tour-bratislava-krst/szttnoy/",
+   "tickets": "https://goout.net/en/brassislava-tour-bratislava-krst/szttnoy/",
+   "fuente": "GoOut",
+   "lat": 48.148,
+   "lng": 17.1475,
+   "id": "imp-480ac8add4c2",
+   "cat": "concierto",
+   "t": {
+    "es": "BRA$$ISLAVA TOUR – Bratislava (bautizo)",
+    "en": "BRA$$ISLAVA TOUR – Bratislava (baptism)"
+   }
+  },
+  {
+   "n": "Best of the Best: Hajtkovič",
+   "lugar": "Great Club, Suché mýto 6",
+   "desde": "2026-12-12",
+   "hasta": "2026-12-12",
+   "horario": "22:00",
+   "precio": "",
+   "desc": "Sobotná noc Best of the Best v bratislavskom Great Club prinesie mix štýlov hip-hop, commercial a latino v podaní DJ Hajtkoviča. 18 +",
+   "web": "https://goout.net/en/best-of-the-best-hajtkovic/szteiqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.147,
+   "lng": 17.1068,
+   "id": "imp-8eaf93c525cb",
+   "cat": "fiesta",
+   "t": {
+    "es": "Lo mejor de lo mejor: Hajtkovič",
+    "en": "Best of the Best: Hajtkovič"
+   }
+  },
+  {
+   "n": "Latino Fiesta: PabloLiquid",
+   "lugar": "Kácečko, Kamenné námestie 1/a",
+   "desde": "2026-12-12",
+   "hasta": "2026-12-12",
+   "horario": "22:00",
+   "precio": "",
+   "desc": "Keď sa rytmus spojí s vášňou, tanec s emóciou a noc s nekonečnou energiou, vzniká atmosféra, ktorú nemožno opísať – iba zažiť. Ako horúce večery pod svetlami Karibiku, pulzujúce ulice plné hudby a kluby, kde čas prestáva existovať. Divoká. Nespútaná. Plná života a neodolateľného latino vibe. S drinkom v ruke, úsmevom na tvári a hudbou v každej bunke tela. Príležitosť prísť sa ponoriť do rytmov, ktoré strhnú na parket, a zažiť noc, o ktorú sa postará tanečník a DJ PabloLiquid. 18+",
+   "web": "https://goout.net/en/latino-fiesta-pabloliquid/szalcpy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1454,
+   "lng": 17.114,
+   "id": "imp-d92ef0f2eeb1",
+   "cat": "fiesta",
+   "t": {
+    "es": "Latino Fiesta: PabloLiquid",
+    "en": "Latino Fiesta: PabloLiquid"
+   }
+  },
+  {
+   "n": "Millennials Night",
+   "lugar": "Aldea Club, Františkánske námestie 408/3",
+   "desde": "2026-12-12",
+   "hasta": "2026-12-12",
+   "horario": "22:00",
+   "precio": "",
+   "desc": "Späť do najlepšej párty éry. Príležitosť tancovať ako Britney Spears, spievať ako 50 Cent a užiť si všetky 2000s hity. Noc v Aldea Clube, ktorá nepustí z parketu. Vstupné: 8€ na mieste pre pánov, vstup zdarma na mieste pre dámy. 18+",
+   "web": "https://goout.net/en/millennials-night/szkuupy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1443,
+   "lng": 17.1084,
+   "id": "imp-b368f54939be",
+   "cat": "fiesta",
+   "t": {
+    "es": "Millennials Night",
+    "en": "Millennials Night"
+   }
+  },
+  {
+   "n": "Creative writing workshop with Ren Kindja",
+   "lugar": "A4 – priestor súčasnej kultúry, Karpatská 2",
+   "desde": "2026-12-13",
+   "hasta": "2026-12-13",
+   "horario": "10:00",
+   "precio": "0–10 €",
+   "desc": "Jeden milostný príbeh, sto spôsobov, ako ho rozprávať. Čo sa stane, keď ho necháme rozprávať niekoho iného – alebo sa naň pozrieme znova, keď už ten pocit vyprchal? Tento tvorivý písomný workshop, inšpirovaný dielom Annie Ernauxovej Simple Passion, pozýva preskúmať lásku, túžbu a spôsoby, akými sa pocit mení na príbeh. Možno očakávať hravé podnety, svieže pohľady a priestor na to, aby sa účastníci nechali unášať svojou fantáziou. Vítaní sú účastníci všetkých úrovní písania, od úplných…",
+   "web": "https://goout.net/en/creative-writing-workshop-with-ren-kindja/szpxrpy/",
+   "tickets": "https://goout.net/en/creative-writing-workshop-with-ren-kindja/szpxrpy/",
+   "fuente": "GoOut",
+   "lat": 48.1571,
+   "lng": 17.1136,
+   "id": "imp-0f87100fd964",
+   "cat": "otro",
+   "t": {
+    "es": "Creative writing workshop with Ren Kindja",
+    "en": "Creative writing workshop with Ren Kindja"
+   }
+  },
+  {
+   "n": "Živelné Vianoce: Folklórny súbor Živel",
+   "lugar": "Staromestské centrum kultúry a vzdelávania, Školská 14, Školská 14",
+   "desde": "2026-12-13",
+   "hasta": "2026-12-13",
+   "horario": "10:00",
+   "precio": "Gratis / Free",
+   "desc": "Folklórny súbor Živel pozýva na vianočné podujatie pre celú rodinu. Na Luciu sa Staromestské centrum kultúry na Školskej 14 v Bratislave zaplní vôňou, spevom a sviatočnou atmosférou. Tvorivé dielne pre malých aj veľkých a interaktívne workshopy ukážu, ako sa Vianoce chystali kedysi a ponúknu inšpiráciu aj pre tie súčasné. Spoločne sa zaspievajú koledy, ozdobí vianočný stromček a prídu aj betlehemci s tradičnou pochôdzkovou hrou a vinšom. Príležitosť spomaliť, stretnúť sa a zažiť vianočnú…",
+   "web": "https://goout.net/en/zivelne-vianoce-folklorny-subor-zivel/szgxfqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1534,
+   "lng": 17.116,
+   "id": "imp-763b4c7a42fa",
+   "cat": "otro",
+   "t": {
+    "es": "Navidad con Živel: el grupo folclórico Živel",
+    "en": "A Christmas with Živel: The Živel Folklore Ensemble"
+   }
+  },
+  {
+   "n": "Vianočné dielničky: Luciino svetlo – zimný lampášik",
+   "lugar": "Hviezdoslavovo námestie, Hviezdoslavovo nám.",
+   "desde": "2026-12-13",
+   "hasta": "2026-12-13",
+   "horario": "14:00",
+   "precio": "Gratis / Free",
+   "desc": "Vianočné dielničky v rodinnej zóne. Spolu s Dankou Sališovou sa bude vyrábať Luciino svetlo – zimný lampášik. Pri príležitosti sviatku svätej Lucie si deti vyrobia vlastný lampášik, ktorý symbolizuje svetlo, nádej a svetlejšie dni počas zimy. Pomocou lepidla a soli vytvoria na povrchu zaváraninového pohára jemný zasnežený efekt. Lampášik následne dozdobia prírodnými materiálmi, čečinou, špagátikom či stužkami. Vznikne tak originálna dekorácia, ktorá pripomenie tradíciu svetla spojenú so…",
+   "web": "https://goout.net/en/vianocne-dielnicky-luciino-svetlo-zimny-lampasik/szfyfqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1413,
+   "lng": 17.1075,
+   "id": "imp-ce3dda48c313",
+   "cat": "otro",
+   "t": {
+    "es": "Talleres navideños: La luz de Lucía – farolillo de invierno",
+    "en": "Christmas Workshops: Lucia's Light – Winter Lantern"
+   }
+  },
+  {
+   "n": "Snehulienka a sedem trpaslíkov",
+   "lugar": "Bratislavské bábkové divadlo, Dunajská 36",
+   "desde": "2026-12-13",
+   "hasta": "2026-12-13",
+   "horario": "14:30",
+   "precio": "9 €",
+   "desc": "Svieži pohľad na príbeh o závisti a zlobe, ale aj o láske a priateľstve. Rozprávka bratov Grimmovcov o Snehulienke má tisíc podôb. Bratislavské bábkové divadlo prináša novú – tisícprvú. Tvorivý tím rešpektuje dobre známu, trochu strašidelnú zápletku klasického príbehu (žiarlivá macocha chce srdce Snehulienky, horár jej však prinesie srdce zvieraťa, macocha sa pokúsi zbaviť Snehulienky otráveným jablkom, Snehulienka doň zahryzne a...), ale tento detský minihoror originálne aktualizuje a prináša…",
+   "web": "https://goout.net/en/snehulienka-a-sedem-trpaslikov/szgqfqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1453,
+   "lng": 17.118,
+   "id": "imp-1a2c24f5810e",
+   "cat": "ninos",
+   "t": {
+    "es": "Blancanieves y los siete enanitos",
+    "en": "Snow White and the Seven Dwarfs"
+   }
+  },
+  {
+   "n": "Vincent van Gogh - Identita a jedinečnosť / Tvorivý workshop + Prehliadka výstavy",
+   "lugar": "Sport Mall, Hodonínska 27",
+   "desde": "2026-12-13",
+   "hasta": "2026-12-13",
+   "horario": "15:00",
+   "precio": "39 €",
+   "desc": "Veľa slnečníc, ale každá je iná Expresívna kresba a maľba jedného motívu s individuálnou mierkou, gestom, kompozíciou a emóciou Tentoraz umenie nebudete len pozorovať. Budete ho tvoriť. VÝTVARNÝ WORKSHOP 15:00-19:00 / v rámci workshopu aj prehliadka výstavy, ktorá prebieha samostatne pred workshopom, odporúčame prísť na 15:00, začiatok workshopu o 16:00 pod vedením Mgr. art. Rudolf Látečka a doc. Ing. arch. Danica Končeková Na výstave Vincent van Gogh prebieha séria výtvarných workshopov,…",
+   "web": "https://goout.net/en/vincent-van-gogh-identita-a-jedinecnost-tvorivy-workshop+prehliadka/szhceqy/",
+   "tickets": "https://goout.net/en/vincent-van-gogh-identita-a-jedinecnost-tvorivy-workshop+prehliadka/szhceqy/",
+   "fuente": "GoOut",
+   "lat": 48.2081,
+   "lng": 17.0402,
+   "id": "imp-731198f54b5a",
+   "cat": "exposicion",
+   "t": {
+    "es": "Vincent van Gogh - Identidad y singularidad / Taller creativo + Visita a la exposición",
+    "en": "Vincent van Gogh - Identity and Uniqueness / Creative Workshop + Exhibition Tour"
+   }
+  },
+  {
+   "n": "NORBERT DANIŠ – RUAH (Solo Piano Tour SK) - Bratislava",
+   "lugar": "Koncertná sieň Dvorana, Bratislava",
+   "desde": "2026-12-13",
+   "hasta": "2026-12-13",
+   "horario": "18:00",
+   "precio": "",
+   "desc": "",
+   "web": "https://www.livemusic.sk/koncert/ruah-solo-piano-tour-norbert-danis-bratislava-2026/59843",
+   "tickets": "https://predpredaj.sk/sk/listky/norbert-danis-ruah-solo-piano-tour-sk-bratislava-2026-12-13/?utm_source=live_music",
+   "fuente": "livemusic.sk",
+   "id": "imp-239b374731d2",
+   "cat": "concierto",
+   "t": {
+    "es": "NORBERT DANIŠ – RUAH (Gira en solitario con piano por Eslovaquia) - Bratislava",
+    "en": "NORBERT DANIŠ – RUAH (Solo Piano Tour SK) – Bratislava"
+   }
+  },
+  {
+   "n": "Veľký filmový a seriálový kvíz Petra Konečného",
+   "lugar": "Kácečko, Kamenné námestie 1/a",
+   "desde": "2026-12-13",
+   "hasta": "2026-12-13",
+   "horario": "18:00",
+   "precio": "10 €",
+   "desc": "Kvíz pre všetkých, ktorý majú radi filmy a seriály, radi sa o nich rozprávajú a ešte radšej súťažia. Filmový kvíz Petra Konečného má už desať rokov a zahŕňa množstvo ukážok, otázok a netradičných kinematografických disciplín. Účastníci a účastníčky otestujú svoje filmové znalosti, zabavia sa a zasúťažia si. Čakajú ich desiatky vizuálnych a zvukových otázok a veľa filmovej inšpirácie.",
+   "web": "https://goout.net/en/velky-filmovy-a-serialovy-kviz-petra-konecneho/szpmcpy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1454,
+   "lng": 17.114,
+   "id": "imp-6fd8e886ea59",
+   "cat": "otro",
+   "t": {
+    "es": "Gran concurso de cine y series de Peter Konečný",
+    "en": "Peter Konečný's Big Movie and TV Series Quiz"
+   }
+  },
+  {
+   "n": "História istého násilia",
+   "lugar": "A4 – priestor súčasnej kultúry, Karpatská 2",
+   "desde": "2026-12-13",
+   "hasta": "2026-12-13",
+   "horario": "19:00",
+   "precio": "0–20 €",
+   "desc": "História istého násilia podľa románu Édouarda Louisa Histoire de la violence (prvýkrát vydalo Editions du Seuil v roku 2016). Histoire de la violence Édouarda Louisa, autora autobiografických iniciačných noviel, je predovšetkým autentickým a pritom analytickým záznamom vlastného stretnutia s násilím. Ako ten, čo prežil surové znásilnenie a pokus o vraždu, sa odmieta identifikovať s definitívnou nálepkou „obeť násilia“. Sám zažíva a súčasne popisuje postraumatický stres, druhotnú viktimizáciu,…",
+   "web": "https://goout.net/en/historia-isteho-nasilia/szsntny/",
+   "tickets": "https://goout.net/en/historia-isteho-nasilia/szsntny/",
+   "fuente": "GoOut",
+   "lat": 48.1571,
+   "lng": 17.1136,
+   "id": "imp-6024f95af020",
+   "cat": "teatro",
+   "t": {
+    "es": "História istého násilia",
+    "en": "História istého násilia"
+   }
+  },
+  {
+   "n": "Juraj Hnilica + Symfonický orchester",
+   "lugar": "Koncertná sieň Slovenského rozhlasu, Bratislava",
+   "desde": "2026-12-13",
+   "hasta": "2026-12-13",
+   "horario": "19:00",
+   "precio": "",
+   "desc": "",
+   "web": "https://www.livemusic.sk/koncert/symfonicky-orchester-juraj-hnilica-bratislava-2026/46854",
+   "tickets": "https://predpredaj.sk/sk/listky/juraj-hnilica-symfonicky-orchester-2026-12-13/?utm_source=live_music",
+   "fuente": "livemusic.sk",
+   "id": "imp-79bc27d65227",
+   "cat": "concierto",
+   "t": {
+    "es": "Juraj Hnilica + Orquesta Sinfónica",
+    "en": "Juraj Hnilica + Symphony Orchestra"
+   }
+  },
+  {
+   "n": "Adam Stvoriteľ",
+   "lugar": "Divadlo Lab, Svoradova 4",
+   "desde": "2026-12-14",
+   "hasta": "2026-12-14",
+   "horario": "19:00",
+   "precio": "2–8 €",
+   "desc": "„Ťažká je hlava, ktorá nosí korunu,“ hovorí známy citát. O jeho pravdivosti sa má čoskoro presvedčiť Adam, vynálezca, anarchista, samozvolený sudca a popierač súčasného sveta. Znechutený ľudstvom vynesie rozsudok – svet musí byť zničený. Jeho konaniu prihliadajú nezbedné, možno trochu znudené Satyrky, ktoré sa rozhodnú udeliť mu lekciu. A tak sa z Adama ničiteľa stáva Adam stvoriteľ. Nová úloha je však ťažká, preťažká. V ceste k novému svetu Adamovi stojí ego a jeho vlastné výtvory. Kto by to…",
+   "web": "https://goout.net/en/adam-stvoritel/szqtopy/",
+   "tickets": "https://goout.net/en/adam-stvoritel/szqtopy/",
+   "fuente": "GoOut",
+   "lat": 48.1453,
+   "lng": 17.1021,
+   "id": "imp-2ac416f34832",
+   "cat": "teatro",
+   "t": {
+    "es": "Adam Stvoriteľ",
+    "en": "Adam the Creator"
+   }
+  },
+  {
+   "n": "Zeleň v meste s Lenkou Márföldy",
+   "lugar": "Pistoriho palác, Štefánikova 25",
+   "desde": "2026-12-15",
+   "hasta": "2026-12-15",
+   "horario": "18:00",
+   "precio": "20 €",
+   "desc": "Posledný workshop v tomto roku Zeleň v meste s Lenkou Marföldy. V decembri sa na workshope s Lenkou Márföldy bude vyrábať adventný veniec.",
+   "web": "https://goout.net/en/zelen-v-meste-s-lenkou-marfoldy/sznqfqy/",
+   "tickets": "https://goout.net/en/zelen-v-meste-s-lenkou-marfoldy/sznqfqy/",
+   "fuente": "GoOut",
+   "lat": 48.1522,
+   "lng": 17.1065,
+   "id": "imp-1edf528db4b0",
+   "cat": "otro",
+   "t": {
+    "es": "Verde en la ciudad, con Lenka Márföldy",
+    "en": "Green in the City with Lenka Márföldy"
+   }
+  },
+  {
+   "n": "Adam Stvoriteľ",
+   "lugar": "Divadlo Lab, Svoradova 4",
+   "desde": "2026-12-15",
+   "hasta": "2026-12-15",
+   "horario": "19:00",
+   "precio": "2–8 €",
+   "desc": "„Ťažká je hlava, ktorá nosí korunu,“ hovorí známy citát. O jeho pravdivosti sa má čoskoro presvedčiť Adam, vynálezca, anarchista, samozvolený sudca a popierač súčasného sveta. Znechutený ľudstvom vynesie rozsudok – svet musí byť zničený. Jeho konaniu prihliadajú nezbedné, možno trochu znudené Satyrky, ktoré sa rozhodnú udeliť mu lekciu. A tak sa z Adama ničiteľa stáva Adam stvoriteľ. Nová úloha je však ťažká, preťažká. V ceste k novému svetu Adamovi stojí ego a jeho vlastné výtvory. Kto by to…",
+   "web": "https://goout.net/en/adam-stvoritel/szrtopy/",
+   "tickets": "https://goout.net/en/adam-stvoritel/szrtopy/",
+   "fuente": "GoOut",
+   "lat": 48.1453,
+   "lng": 17.1021,
+   "id": "imp-1ca12ce922f4",
+   "cat": "teatro",
+   "t": {
+    "es": "Adam Stvoriteľ",
+    "en": "Adam the Creator"
+   }
+  },
+  {
+   "n": "Málo muziky",
+   "lugar": "Burkovňa, Ventúrska 3",
+   "desde": "2026-12-15",
+   "hasta": "2026-12-15",
+   "horario": "19:00",
+   "precio": "2–4 €",
+   "desc": "„Áno. Vedomie. To je celý problém. My si uvedomujeme, čo bude na konci. Naša inteligencia nám vyspoilovala ako sa náš život skončí, a teraz si ho už nemôžme tak užiť.“ „Sme bytosti odsúdené na celoživotné čakanie na smrť.“ „Vy ste strašne trápni.“ Inscenácie sa väčšinou snažia niečo povedať či vyjadriť. A anotácie slúžia na to, aby divákovi stručne načrtli témy, ktorým sa chce daná inscenácia venovať. Ako však napísať anotáciu o inscenácii, ktorá je prázdna? Nič sa v nej v podstate nedeje.…",
+   "web": "https://goout.net/en/malo-muziky/szauopy/",
+   "tickets": "https://goout.net/en/malo-muziky/szauopy/",
+   "fuente": "GoOut",
+   "lat": 48.1424,
+   "lng": 17.1064,
+   "id": "imp-c6fba32b9afa",
+   "cat": "teatro",
+   "t": {
+    "es": "Málo muziky",
+    "en": "Málo muziky"
+   }
+  },
+  {
+   "n": "Mária Čírová - Moje Vianoce 2026",
+   "lugar": "PEUGEOT aréna Bratislava",
+   "desde": "2026-12-15",
+   "hasta": "2026-12-15",
+   "horario": "19:00",
+   "precio": "",
+   "desc": "",
+   "web": "https://www.livemusic.sk/koncert/moje-vianoce-maria-cirova-bratislava-2026/47243",
+   "tickets": "https://www.ticketportal.sk/performance/211250",
+   "fuente": "livemusic.sk",
+   "id": "imp-c69e036ec831",
+   "cat": "concierto",
+   "t": {
+    "es": "Mária Čírová - Mi Navidad 2026",
+    "en": "Mária Čírová – My Christmas 2026"
+   }
+  },
+  {
+   "n": "Vianoce s Tublatankou",
+   "lugar": "Veľké koncertné štúdio Slovenského rozhlasu, Bratislava",
+   "desde": "2026-12-15",
+   "hasta": "2026-12-15",
+   "horario": "19:00",
+   "precio": "",
+   "desc": "",
+   "web": "https://www.livemusic.sk/koncert/vianoce-s-tublatankou-bratislava-2026/59528",
+   "tickets": "https://predpredaj.sk/sk/listky/vianoce-s-tublatankou-bratislava-2026-12-15/?utm_source=live_music",
+   "fuente": "livemusic.sk",
+   "id": "imp-be490e297b66",
+   "cat": "concierto",
+   "t": {
+    "es": "Navidad con Tublatanka",
+    "en": "Christmas with Tublatanka"
+   }
+  },
+  {
+   "n": "Mikrozvuk #67: Indrė Jurgelevičiūtė + Gintė Preisaitė",
+   "lugar": "LOM space, Mlynarovičova 5",
+   "desde": "2026-12-15",
+   "hasta": "2026-12-15",
+   "horario": "19:30",
+   "precio": "10–15 €",
+   "desc": "V LOM space sa 15. decembra uskutoční Mikrozvuk, kde vystúpia zvukoví umelci Indrė Jurgelevičiūtė a Gintė Preisaitė. Line-up: - 19:30 Doors - 20:00 Gintė Preisaitė - 20:45 Indrė Jurgelevičiūtė Indrė Jurgelevičiūtė je litovská speváčka a hráčka na kanklės, ktorej hudba prepája tradičné litovské ľudové piesne so súčasnými zvukovými krajinami, terénnymi nahrávkami, elektronikou a improvizáciou. Vychádzajúc z minimalizmu litovského folklóru skúma vo svojich kompozíciách vzťah človeka k prírode,…",
+   "web": "https://goout.net/en/mikrozvuk-67-indre-jurgeleviciute+ginte-preisaite/szbbhqy/",
+   "tickets": "https://goout.net/en/mikrozvuk-67-indre-jurgeleviciute+ginte-preisaite/szbbhqy/",
+   "fuente": "GoOut",
+   "lat": 48.1266,
+   "lng": 17.1192,
+   "id": "imp-d8ebb4a20478",
+   "cat": "concierto",
+   "t": {
+    "es": "Microsueno #67: Indrė Jurgelevičiūtė + Gintė Preisaitė",
+    "en": "Microsound #67: Indrė Jurgelevičiūtė + Gintė Preisaitė"
+   }
+  },
+  {
+   "n": "Apatiáni 2026. Zápisky z paranormálnej plavby",
+   "lugar": "A4 – priestor súčasnej kultúry, Karpatská 2",
+   "desde": "2026-12-15",
+   "hasta": "2026-12-15",
+   "horario": "20:00",
+   "precio": "0–15 €",
+   "desc": "Dá sa uniknúť? A keď sa dá, tak kam? A keď je kam, tak ako? A keď je jasné kam a ako, tak načo? Novodobá Loď bláznov sa dáva do pohybu. Slovenský Bludný Holanďan napína plachty a Krížnik Potemkin strieľa slepými na všetky svetové strany. Zmätená posádka sa vydáva za protagonistov divadelnej inscenácie a popri plavbe v hustnúcej informačnej hmle sa snaží odovzdať svoje vlastné posolstvo mestu a svetu o tom, či môže byť pesimizmus plnohodnotný životný postoj a či je možné prehrať boj o…",
+   "web": "https://goout.net/en/apatiani-2026-zapisky-z-paranormalnej-plavby/szvwhny/",
+   "tickets": "https://goout.net/en/apatiani-2026-zapisky-z-paranormalnej-plavby/szvwhny/",
+   "fuente": "GoOut",
+   "lat": 48.1571,
+   "lng": 17.1136,
+   "id": "imp-03e62a4f06a7",
+   "cat": "teatro",
+   "t": {
+    "es": "Los apáticos 2026. Notas de un viaje paranormal",
+    "en": "The Apathetics 2026: Notes from a Paranormal Voyage"
+   }
+  },
+  {
+   "n": "Verejná generálka – Vianočný koncert",
+   "lugar": "Reduta (Slovenská filharmónia), Medená 3",
+   "desde": "2026-12-16",
+   "hasta": "2026-12-16",
+   "horario": "15:30",
+   "precio": "20 €",
+   "desc": "Slovenský komorný orchester, Bratislavský chlapčenský zbor",
+   "web": "https://www.filharmonia.sk/vg1-2026",
+   "tickets": "https://www.filharmonia.sk/vg1-2026",
+   "fuente": "Slovenská filharmónia",
+   "id": "imp-e4bce26b4213",
+   "cat": "concierto",
+   "t": {
+    "es": "Ensayo general abierto al público – Concierto de Navidad",
+    "en": "Public dress rehearsal – Christmas Concert"
+   }
+  },
+  {
+   "n": "Vianočný pilates",
+   "lugar": "Neptune Club, Kolárska 473/3, 81106 Staré Mesto",
+   "desde": "2026-12-16",
+   "hasta": "2026-12-16",
+   "horario": "17:00",
+   "precio": "18 €",
+   "desc": "Vianočná lekcia pilatesu v klube Neptune. Podujatie ponúkne hodinu pilatesu v sprievode vianočnej atmosféry a hudobného playlistu. Súčasťou programu je malé občerstvenie a vianočný punč (nealkoholický aj alkoholický) zdarma. Vianočné outfity sú vítané. 18 +",
+   "web": "https://goout.net/en/vianocny-pilates/szkenpy/",
+   "tickets": "https://goout.net/en/vianocny-pilates/szkenpy/",
+   "fuente": "GoOut",
+   "lat": 48.1454,
+   "lng": 17.1127,
+   "id": "imp-29d157a23643",
+   "cat": "otro",
+   "t": {
+    "es": "Pilates navideño",
+    "en": "Christmas Pilates"
+   }
+  },
+  {
+   "n": "Peťa Polnišová & Evelyn: Inžinierky lásky (comedy show)",
+   "lugar": "STARS auditorium, Junácka 3011/10",
+   "desde": "2026-12-16",
+   "hasta": "2026-12-16",
+   "horario": "17:30",
+   "precio": "24–50 €",
+   "desc": "Text organizátora: Peťa Polnišová a Evelyn prinášajú Inžinierky lásky (comedy show) s hosťom Zuzanou K. Šebovou. Ak vám niekedy niekto zlomil srdce, gratulujeme. Práve ste sa kvalifikovali na našu prednášku! Vo vzťahoch sa nikto poriadne neorientuje, ale skúsené vzťahové hochštaplerky Evelyn Kramerová a Peťa Polnišová sa aspoň snažia načrtnúť mapu. A aby “certifikovaných“ odborníkov na vzťahy nebolo málo, povolali k sebe Zuzanu K.Šebovú. Ako sa vraví, “pre istotu”. Po 7 rokoch úspešného…",
+   "web": "https://goout.net/en/peta-polnisova-and-evelyn-inzinierky-lasky-comedy-show/szhytny/",
+   "tickets": "https://goout.net/en/peta-polnisova-and-evelyn-inzinierky-lasky-comedy-show/szhytny/",
+   "fuente": "GoOut",
+   "lat": 48.1676,
+   "lng": 17.1424,
+   "id": "imp-b10cf330092f",
+   "cat": "otro",
+   "t": {
+    "es": "Peťa Polnišová y Evelyn: Ingenieras del amor (espectáculo de comedia)",
+    "en": "Peťa Polnišová & Evelyn: Engineers of Love (comedy show)"
+   }
+  },
+  {
+   "n": "Po kom budú pomenované verejné priestranstvá v nových štvrtiach Bratislavy?",
+   "lugar": "TU–BA, Štúrová 12/4",
+   "desde": "2026-12-16",
+   "hasta": "2026-12-16",
+   "horario": "18:30",
+   "precio": "Gratis / Free",
+   "desc": "Bratislava rastie a v najbližších rokoch budú vznikať nové štvrte. Znamená to nové ulice, námestia a ďalšie verejné priestory, ktoré bude potrebné pomenovať. Ich názvy pritom nie sú len označením na mape. Určujú, koho a čo si mesto verejne pripomína a aký príbeh o sebe rozpráva. Ženy boli pri pomenovávaní bratislavských ulíc a verejných priestranstiev v histórii výrazne podreprezentované, čo vyplývalo z ich nerovného spoločenského postavenia. Dnes sú priaznivé podmienky na zmenu. Väčšinou nie…",
+   "web": "https://goout.net/en/po-kom-budu-pomenovane-verejne-priestranstva-v-novych-stvrtiach-bratislavy/szwjjqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1432,
+   "lng": 17.113,
+   "id": "imp-ec13ea1f886e",
+   "cat": "charla",
+   "t": {
+    "es": "¿Quiénes darán nombre a los espacios públicos de los nuevos barrios de Bratislava?",
+    "en": "After whom will public spaces in Bratislava's new neighborhoods be named?"
+   }
+  },
+  {
+   "n": "Všetky úžasné veci",
+   "lugar": "Ticho a spol., Školská 14",
+   "desde": "2026-12-16",
+   "hasta": "2026-12-16",
+   "horario": "19:00",
+   "precio": "20 €",
+   "desc": "„Uvažovali ste niekedy nad tým, koľko je na svete úžasných vecí, pre ktoré stojí za to žiť? Pre ktoré sa oplatí to nevzdať?“ Monodráma Všetky úžasné veci v podaní Mira Nogu je pútavým rozprávaním o živote muža, ktorý vyrástol v tieni opakovaných pokusov o samovraždu svojej mamy. Hovorí nám svoj vlastný príbeh, príbeh milujúceho syna, ktorý sa rozhodol vytvoriť zoznam všetkého úžasného, čo na tomto svete je, aby svojej depresívnej mame dokázal, že každý deň môže objaviť niečo nové, pre čo stojí…",
+   "web": "https://goout.net/en/vsetky-uzasne-veci/szmnumy/",
+   "tickets": "https://goout.net/en/vsetky-uzasne-veci/szmnumy/",
+   "fuente": "GoOut",
+   "lat": 48.1535,
+   "lng": 17.1159,
+   "id": "imp-6bf0ac109f10",
+   "cat": "teatro",
+   "t": {
+    "es": "Todas las cosas maravillosas",
+    "en": "All the amazing things"
+   }
+  },
+  {
+   "n": "Figarova svadba očami Barbariny",
+   "lugar": "Slovenský rozhlas, Mýtna 1",
+   "desde": "2026-12-17",
+   "hasta": "2026-12-17",
+   "horario": "11:00",
+   "precio": "1–5.50 €",
+   "desc": "Figarova svadba očami Barbariny – operné predstavenie v talianskom jazyku a slovenským hovoreným slovom. Klavírna spolupráca: Mgr. art. Oksana Zvineková, ArtD., Mgr. art. Ladislav Kaprinay, ArtD. Účinkujú: študenti Katedry spevu HTF VŠMU Zažite najznámejšiu Mozartovu operu Figarova svadba z pohľadu mladej Barbariny, ktorá vás prevedie svetom lásky, žiarlivosti, tajomstiev a komických nedorozumení. Príbeh Figara a Zuzanky ožíva v svižnom hudobno-divadelnom spracovaní, ktoré prináša skrátenú,…",
+   "web": "https://goout.net/en/figarova-svadba-ocami-barbariny/szvtfpy/",
+   "tickets": "https://goout.net/en/figarova-svadba-ocami-barbariny/szvtfpy/",
+   "fuente": "GoOut",
+   "lat": 48.1538,
+   "lng": 17.1145,
+   "id": "imp-1ce2f8e3a502",
+   "cat": "teatro",
+   "t": {
+    "es": "Las bodas de Fígaro vistas por Barbarina",
+    "en": "The Marriage of Figaro through Susanna's eyes"
+   }
+  },
+  {
+   "n": "DESmod - skoro akustik túr",
+   "lugar": "Štúdio L + S, Bratislava",
+   "desde": "2026-12-17",
+   "hasta": "2026-12-17",
+   "horario": "19:00",
+   "precio": "",
+   "desc": "",
+   "web": "https://www.livemusic.sk/koncert/skoro-akustik-tur-desmod-bratislava-2026-12-17/59772",
+   "tickets": "https://www.ticketportal.sk/performance/12500253",
+   "fuente": "livemusic.sk",
+   "id": "imp-131c5889b611",
+   "cat": "concierto",
+   "t": {
+    "es": "DESmod - skoro akustik túr",
+    "en": "DESmod - skoro akustik túr"
+   }
+  },
+  {
+   "n": "Túlavé divadlo: Zuzanka, neplač",
+   "lugar": "Teatro Colorato Bratislava",
+   "desde": "2026-12-17",
+   "hasta": "2026-12-17",
+   "horario": "19:00",
+   "precio": "",
+   "desc": "",
+   "web": "https://www.ticketlive.sk/sk/event/tulave-divadlo-zuzanka-neplac-bratislava-17-12-2026",
+   "tickets": "https://www.ticketlive.sk/sk/event/tulave-divadlo-zuzanka-neplac-bratislava-17-12-2026",
+   "fuente": "ticketlive.sk",
+   "id": "imp-1dfee81c9102",
+   "cat": "teatro",
+   "t": {
+    "es": "Teatro itinerante: Zuzanka, no llores",
+    "en": "Túlavé divadlo: Zuzanka, don't cry"
+   }
+  },
+  {
+   "n": "Ren v Kauke: Čítanie poézie s live hudbou",
+   "lugar": "Kauka, Veterná 8",
+   "desde": "2026-12-17",
+   "hasta": "2026-12-17",
+   "horario": "19:30",
+   "precio": "17 €",
+   "desc": "Instagramová poézia, akustická hudba, večerná Kauka. Poetka Ren Kindja prenesie svoju poéziu z Instagramu do svojej obľúbenej bratislavskej kaviarne Kauka. Na poslednom tohtoročnom autorskom čítaní prečíta obľúbené básne spolu s príbehmi, ktoré sa do veršov nezmestili. Hudobne ju bude prvýkrát sprevádzať jej obľúbená prešovská kapela Alltide, ktorá vo svojej tvorbe mieša indie, pop a elektroniku. Ich piesne sa venujú dospievaniu, hľadaniu vlastného miesta aj pocitu domova. Básne podfarbia…",
+   "web": "https://goout.net/en/ren-v-kauke-citanie-poezie-s-live-hudbou/szirfqy/",
+   "tickets": "https://goout.net/en/ren-v-kauke-citanie-poezie-s-live-hudbou/szirfqy/",
+   "fuente": "GoOut",
+   "lat": 48.1601,
+   "lng": 17.2945,
+   "id": "imp-63a8b5bc0af1",
+   "cat": "otro",
+   "t": {
+    "es": "Ren en Kauka: Recital de poesía con música en directo",
+    "en": "Ren in Kauka: Poetry reading with live music"
+   }
+  },
+  {
+   "n": "Koleda s Veronikou Rabada",
+   "lugar": "Slovenský umelecký dvor Bratislava",
+   "desde": "2026-12-17",
+   "hasta": "2026-12-17",
+   "horario": "20:00",
+   "precio": "",
+   "desc": "",
+   "web": "https://www.ticketlive.sk/sk/event/koleda-s-veronikou-rabada-bratislava-sud-17-12-2026",
+   "tickets": "https://www.ticketlive.sk/sk/event/koleda-s-veronikou-rabada-bratislava-sud-17-12-2026",
+   "fuente": "ticketlive.sk",
+   "id": "imp-95345bac46d5",
+   "cat": "concierto",
+   "t": {
+    "es": "Villancico con Veronika Rabada",
+    "en": "Christmas carol with Veronika Rabada"
+   }
+  },
+  {
+   "n": "Vianočné štvrtky: Adam Lavier",
+   "lugar": "Kácečko, Kamenné námestie 1/a",
+   "desde": "2026-12-17",
+   "hasta": "2026-12-17",
+   "horario": "20:00",
+   "precio": "Gratis / Free",
+   "desc": "Vianočné štvrtky – menej stresu, viac glittru, hudby a pohody. Každý týždeň iný hosť, ale vibe ostáva rovnaký. Štvrtky sa hrá mix vianočných pokladov aj klasík, ktoré vyliečia nervy rýchlejšie než varené víno.",
+   "web": "https://goout.net/en/vianocne-stvrtky-adam-lavier/szvliqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1454,
+   "lng": 17.114,
+   "id": "imp-b90673308c11",
+   "cat": "fiesta",
+   "t": {
+    "es": "Jueves navideños: Adam Lavier",
+    "en": "Christmas Thursdays: Adam Lavier"
    }
   }
  ]
