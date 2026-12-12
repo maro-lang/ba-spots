@@ -3244,3 +3244,46 @@ fetch("ciudades/" + CIUDAD + ".json").then(r => { if (!r.ok) throw new Error("HT
   conectarDB();
 }).catch(() => { const c = $("#cargando"); c.removeAttribute("data-i18n"); c.textContent = tr("errorCarga"); c.hidden = false; });
 </script>
+
+<!-- ===================== Visit counter (GoatCounter) =====================
+     Self-hosted statistics at stats.vesmirian.com: no cookies, no IP addresses stored.
+     Counts the visit and shows a tiny, low-contrast total in the bottom-left corner.
+     Only active on the real address (baspots.vesmirian.com): visits that come through
+     the old GitHub Pages address (which redirects) or from a local copy are not counted.
+     ===================================================================== -->
+<style>
+/* Tiny badge above the map (Leaflet controls use up to z-index 1000) but below the
+   dialogs (z-index 1200). pointer-events:none -> it can never block a tap or click. */
+#visit-counter{position:fixed;left:8px;bottom:6px;z-index:1100;font:11px/1 var(--f-body);color:var(--ink);opacity:.45;pointer-events:none;user-select:none}
+#visit-counter:empty{display:none}
+</style>
+<div id="visit-counter" title="Visits"></div>
+<script>
+(function startVisitCounter(){
+  // ---- Configuration ----
+  var STATS_SERVER = "https://stats.vesmirian.com";
+  var PAGE_NAME = "baspots";                    // how this app appears in the statistics panel
+  var REAL_HOST = "baspots.vesmirian.com";      // count only on the real address
+
+  if (location.hostname !== REAL_HOST) return;
+
+  // ---- 1. Record the visit: load GoatCounter's script from our own server ----
+  window.goatcounter = { path: PAGE_NAME };
+  var countScript = document.createElement("script");
+  countScript.async = true;
+  countScript.src = STATS_SERVER + "/count.js";
+  countScript.setAttribute("data-goatcounter", STATS_SERVER + "/count");
+  document.body.appendChild(countScript);
+
+  // ---- 2. Show the total: GoatCounter caches this number for up to 4 hours ----
+  // If the statistics server does not answer, the badge simply stays hidden.
+  fetch(STATS_SERVER + "/counter/" + PAGE_NAME + ".json")
+    .then(function (response) { return response.ok ? response.json() : null; })
+    .then(function (data) {
+      if (data && data.count) {
+        document.getElementById("visit-counter").textContent = "\u{1F441} " + data.count;
+      }
+    })
+    .catch(function () { /* statistics unavailable: show nothing */ });
+})();
+</script>
