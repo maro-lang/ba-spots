@@ -4,7 +4,7 @@ Things to do in Bratislava right now: open places nearby (by GPS or address), re
 
 Qué hacer en Bratislava ahora mismo: lugares abiertos y cerca (por GPS o dirección), a pie por calles reales, con filtros por actividad, presupuesto y momento, y una agenda de eventos. En inglés, castellano y eslovaco.
 
-- Abrir / Open: https://maro-lang.github.io/ba-spots/
+- Abrir / Open: https://baspots.vesmirian.com/
 - Tus favoritos, notas y lugares se guardan solo en tu navegador. / Your favorites, notes and places stay in your browser.
 - Mapa y lugares / Map and places: © colaboradores de OpenStreetMap / OpenStreetMap contributors (ODbL). Eventos / Events: GoOut, Meetup, Songkick, livemusic.sk, ticketlive.sk, Slovenská filharmónia.
 - Creada por / Created by: Maro
