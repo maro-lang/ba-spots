@@ -1,13 +1,15 @@
 // Bratislava Spots: service worker.
 // Permite instalarla como app y abrirla sin conexión con lo último que se cargó.
-// Archivos propios: primero la red (la página y los datos se revalidan siempre con GitHub, así ves la última versión);
-// si no hay conexión, se usa lo guardado. Leaflet y las fuentes (versión fija): primero lo guardado.
-const CACHE = "ba-spots-v3";
+// Archivos propios: primero la red (la página y los datos se revalidan siempre con el servidor, así ves la última versión);
+// si no hay conexión, se usa lo guardado. Leaflet y las letras (versión fija, copias propias desde dic 2026): primero lo guardado.
+// Since v4 (Dec 2026) nothing is requested from other sites (before: cdnjs and Google Fonts).
+const CACHE = "ba-spots-v4";
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => Promise.all([
     c.addAll(["./", "./manifest.webmanifest", "./icon-192.png"]),
-    c.add("https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js").catch(() => {})   // el mapa, para abrir sin conexión
+    c.add("./vendor/leaflet-1.9.4/leaflet.js").catch(() => {}),   // the map, so the app opens offline
+    c.add("./fonts/fonts.css").catch(() => {})
   ])).then(() => self.skipWaiting()));
 });
 
@@ -20,8 +22,9 @@ self.addEventListener("fetch", e => {
   if (r.method !== "GET") return;
   const u = new URL(r.url);
   const propio = u.origin === self.location.origin;
-  const fijo = /^(cdnjs\.cloudflare\.com|fonts\.googleapis\.com|fonts\.gstatic\.com)$/.test(u.hostname);
-  if (!propio && !fijo) return;
+  if (!propio) return;   // other sites never go through here (the visit counter goes straight, uncached)
+  // Fixed-version files (Leaflet and fonts): cached copy first.
+  const fijo = /\/(vendor|fonts)\//.test(u.pathname);
 
   if (fijo){
     e.respondWith(caches.match(r).then(c => c || fetch(r).then(resp => {
