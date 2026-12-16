@@ -10,4 +10,6 @@ Qué hacer en Bratislava ahora mismo: lugares abiertos y cerca (por GPS o direcc
 - Mapa y lugares / Map and places: © colaboradores de OpenStreetMap / OpenStreetMap contributors (ODbL). Eventos / Events: GoOut, Meetup, Songkick, livemusic.sk, ticketlive.sk, Slovenská filharmónia.
 - Letras / Fonts: Bricolage Grotesque, Figtree, IBM Plex Mono (SIL Open Font License 1.1, en / in `fonts/`). Mapa / Map library: Leaflet 1.9.4 (BSD-2, en / in `vendor/`). Todo se sirve desde el propio sitio: la app no pide nada a otros servidores. / Everything is served from the app's own site: it requests nothing from other servers.
 - Creada por / Created by: Maro
-- © 2026 Maro. Todos los derechos reservados / All rights reserved. Ver / See [LICENSE](LICENSE).
+- Datos de lugares / Place data (`ciudades/*.json`): licencia / licence **ODbL 1.0**, © colaboradores de OpenStreetMap / OpenStreetMap contributors.
+- Código y diseño / Code and design: © 2026 Maro. Todos los derechos reservados / All rights reserved. Detalle / Details: [LICENSE](LICENSE).
+- Privacidad / Privacy: https://vesmirian.com/privacy.html

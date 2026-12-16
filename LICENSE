@@ -1,4 +1,17 @@
-Copyright (c) 2026 Maro. All rights reserved.
+BA Spots (Bratislava Spots) – licences
 
-The map and place data come from OpenStreetMap (© OpenStreetMap contributors) and remain
-available under the Open Database License (ODbL): https://www.openstreetmap.org/copyright
+1. App code, design and own texts (everything not covered by points 2 to 4):
+   Copyright (c) 2026 Maro. All rights reserved.
+
+2. Place data (ciudades/*.json): these files combine data from OpenStreetMap with own data
+   (budget, activities, plan types). As a database derived from OpenStreetMap, they are made
+   available under the Open Data Commons Open Database License (ODbL) 1.0:
+   https://opendatacommons.org/licenses/odbl/1-0/
+   Attribution: © OpenStreetMap contributors – https://www.openstreetmap.org/copyright
+
+3. Event and cinema listings (eventos.json, eventos-curados.json, cartelera.json): dates, places,
+   prices and links collected from the sources named in README.md, each linking to its original
+   page. No rights are claimed over third-party content.
+
+4. Third-party parts keep their own licences, included next to them:
+   fonts/ (SIL Open Font License 1.1) and vendor/leaflet-1.9.4/ (BSD-2-Clause).
