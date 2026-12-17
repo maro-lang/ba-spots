@@ -975,6 +975,8 @@ input[type=range]:disabled{opacity:.35}
     <button type="button" class="marca" data-a="inicio" data-i18n-aria="volverInicio" aria-label="Volver al inicio" title="Volver al inicio"><span data-i18n="marca">Bratislava Spots</span><small data-i18n="sub">Qué hacer en la ciudad</small></button>
     <div class="reloj" id="reloj"></div>
     <button type="button" class="tema" id="btn-instalar" data-a="instalar" hidden></button>
+    <!-- Help: how the app works, "Write to me" form and visit counter (dialog #dlg-ayuda) -->
+    <button type="button" class="tema" id="btn-ayuda" data-a="ayuda" data-i18n-aria="ayuda" aria-label="Ayuda" title="Ayuda"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M9.3 9.2a2.8 2.8 0 0 1 5.4 1c0 1.9-2.7 2.5-2.7 4"/><path d="M12 17.4h.01"/></svg></button>
     <button type="button" class="tema" id="btn-tema" data-a="tema"></button>
     <div class="idioma-sel"><button type="button" class="idioma-btn" id="btn-idioma" data-a="idioma-menu" aria-haspopup="true" aria-expanded="false" aria-controls="menu-idioma" aria-label="Idioma · Language · Jazyk" title="Idioma · Language · Jazyk"></button>
       <div class="idioma-menu" id="menu-idioma" role="menu" hidden>
@@ -992,6 +994,36 @@ input[type=range]:disabled{opacity:.35}
       <a class="link-cafe" href="https://baspots.vesmirian.com/" target="_blank" rel="noopener">baspots.vesmirian.com</a>
       <div class="row" style="justify-content:center"><button type="button" class="btn prim" id="btn-compartir-app" data-a="compartir-app" data-i18n="compartirLink">Compartir link</button><button type="button" class="btn" id="btn-copiar-app" data-a="copiar-app" data-i18n="copiarLink">Copiar link</button></div>
       <p class="small autor" data-i18n="autor">App creada por Maro</p>
+    </div>
+  </dialog>
+  <!-- ===================== Help dialog (opened by the ? button in the header) =====================
+       How the app works, the "Write to me" form and the visit counter.
+       The form sends to the vesmirian.com mailbox (buzon.py on the VPS): the mailbox accepts it only from
+       https://baspots.vesmirian.com and files it under "baspots". Name and contact are optional.
+       ============================================================================================= -->
+  <dialog id="dlg-ayuda" class="dlg dlg-ayuda" aria-labelledby="dlg-ayuda-t">
+    <div class="dlg-in">
+      <button type="button" class="ico dlg-x" data-a="cerrar-ayuda" aria-label="Cerrar" data-i18n-aria="cerrar">✕</button>
+      <h2 id="dlg-ayuda-t" data-i18n="ayuda">Ayuda</h2>
+      <ul class="ayuda-lista">
+        <li data-i18n="ayuda1"></li>
+        <li data-i18n="ayuda2"></li>
+        <li data-i18n="ayuda3"></li>
+        <li data-i18n="ayuda4"></li>
+      </ul>
+      <h3 data-i18n="escribeme">Escríbeme</h3>
+      <p class="small muted" data-i18n="escribemeTxt"></p>
+      <label class="campo-msg"><span data-i18n="tuMensaje">Tu mensaje</span>
+        <textarea id="msg-texto" maxlength="1000" rows="4"></textarea></label>
+      <label class="campo-msg"><span data-i18n="tuNombre">Tu nombre (opcional)</span>
+        <input id="msg-nombre" type="text" maxlength="40" autocomplete="name"></label>
+      <label class="campo-msg"><span data-i18n="tuContacto">Cómo responderte (opcional)</span>
+        <input id="msg-contacto" type="text" maxlength="100" autocomplete="email" inputmode="email"></label>
+      <p class="small muted"><span data-i18n="msgPriv"></span> <a href="https://vesmirian.com/privacy.html" target="_blank" rel="noopener" data-i18n="privacidad">Aviso de privacidad</a></p>
+      <button type="button" class="btn prim" id="btn-enviar-msg" data-a="enviar-msg" data-i18n="enviar">Enviar</button>
+      <p class="small msg-estado" id="msg-estado" role="status" aria-live="polite"></p>
+      <!-- Filled in by the visit counter at the end of the page; stays hidden if there is no number -->
+      <p class="small muted visitas" id="visitas" hidden><span id="visitas-num"></span> <span data-i18n="visitasTxt"></span></p>
     </div>
   </dialog>
   <div id="mapa-wrap">
@@ -1172,6 +1204,18 @@ const I18N = {
     respaldo:"Respaldo", respaldoTxt:"Descarga tus marcas, notas, lugares y eventos en un archivo.", descargarRespaldo:"Respaldo", noDisponible:"No disponible en esta vista",
     creditos:"Mapa y lugares: © colaboradores de OpenStreetMap (datos de noviembre 2026); los datos de lugares se publican bajo la licencia ODbL. Los horarios de OpenStreetMap pueden estar desactualizados: los de tu lista se verifican aparte.",
     privacidad:"Aviso de privacidad",
+    ayuda:"Ayuda",
+    ayuda1:"Cerca mío: lugares abiertos ahora cerca de ti o del punto que elijas en el mapa.",
+    ayuda2:"Explorar: busca lugares por nombre, tipo de plan, presupuesto y más.",
+    ayuda3:"Eventos: conciertos, fiestas, exposiciones, cine y teatro de los próximos días.",
+    ayuda4:"★ Spots: lo que marcas con la estrella. Se guarda solo en este dispositivo.",
+    escribeme:"Escríbeme", escribemeTxt:"¿Una idea, un error o un lugar que falta? Cuéntamelo.",
+    tuMensaje:"Tu mensaje", tuNombre:"Tu nombre (opcional)", tuContacto:"Cómo responderte, por ejemplo tu correo (opcional)",
+    msgPriv:"El mensaje me llega solo a mí y se borra a los 12 meses.",
+    enviar:"Enviar", msgEnviando:"Enviando…", msgOk:"¡Gracias! Tu mensaje llegó.", msgVacio:"Escribe un mensaje primero.",
+    msgEspera:"Enviaste varios mensajes seguidos. Espera unos minutos y prueba de nuevo.",
+    msgError:"No se pudo enviar. Revisa tu conexión y prueba de nuevo.",
+    visitasTxt:"visitas · se cuentan de forma anónima, sin cookies",
     editarLugar:"Editar lugar", nuevoLugar:"Nuevo lugar", nombre:"Nombre", tipo:"Tipo", tipoPlan:"Tipo de plan", actividades:"Actividades", direccion:"Dirección",
     precioPh:"Ej.: 9 €/h", horarioTexto:"Horario (texto)", horarioPh:"Ej.: mié–sáb 16–22", link:"Link", notas:"Notas",
     ubicMarcadaCambiar:"Ubicación marcada · cambiar", marcarMapa:"Marcar en el mapa", sinUbicAviso:"Sin ubicación no aparece en Cerca mío", guardar:"Guardar", cancelar:"Cancelar",
@@ -1271,6 +1315,18 @@ const I18N = {
     respaldo:"Backup", respaldoTxt:"Download your marks, notes, places and events as a file.", descargarRespaldo:"Backup", noDisponible:"Not available in this view",
     creditos:"Map and places: © OpenStreetMap contributors (November 2026 data); the place data is published under the ODbL licence. OpenStreetMap opening hours may be out of date; the ones on your list are checked separately.",
     privacidad:"Privacy notice",
+    ayuda:"Help",
+    ayuda1:"Near me: places open now near you or near the point you pick on the map.",
+    ayuda2:"Explore: find places by name, kind of plan, budget and more.",
+    ayuda3:"Events: concerts, parties, exhibitions, cinema and theatre in the coming days.",
+    ayuda4:"★ Spots: what you mark with the star. It is saved only on this device.",
+    escribeme:"Write to me", escribemeTxt:"An idea, a mistake or a missing place? Tell me.",
+    tuMensaje:"Your message", tuNombre:"Your name (optional)", tuContacto:"How to reply to you, e.g. your e-mail (optional)",
+    msgPriv:"The message reaches only me and is deleted after 12 months.",
+    enviar:"Send", msgEnviando:"Sending…", msgOk:"Thank you! Your message arrived.", msgVacio:"Write a message first.",
+    msgEspera:"You sent several messages in a row. Wait a few minutes and try again.",
+    msgError:"It could not be sent. Check your connection and try again.",
+    visitasTxt:"visits · counted anonymously, without cookies",
     editarLugar:"Edit place", nuevoLugar:"New place", nombre:"Name", tipo:"Type", tipoPlan:"Plan type", actividades:"Activities", direccion:"Address",
     precioPh:"E.g. €9/h", horarioTexto:"Opening hours (text)", horarioPh:"E.g. Wed–Sat 16–22", link:"Link", notas:"Notes",
     ubicMarcadaCambiar:"Location set · change", marcarMapa:"Mark on the map", sinUbicAviso:"Without a location it won't show in Near me", guardar:"Save", cancelar:"Cancel",
@@ -1370,6 +1426,18 @@ const I18N = {
     respaldo:"Záloha", respaldoTxt:"Stiahni si svoje značky, poznámky, miesta a podujatia do súboru.", descargarRespaldo:"Záloha", noDisponible:"V tomto zobrazení nie je dostupné",
     creditos:"Mapa a miesta: © prispievatelia OpenStreetMap (údaje z novembra 2026); údaje o miestach sú zverejnené pod licenciou ODbL. Otváracie hodiny z OpenStreetMap môžu byť neaktuálne.",
     privacidad:"Ochrana osobných údajov (po anglicky)",
+    ayuda:"Pomoc",
+    ayuda1:"Teraz v okolí: miesta, ktoré sú práve otvorené blízko teba alebo bodu, ktorý vyberieš na mape.",
+    ayuda2:"Objavuj: hľadaj miesta podľa názvu, druhu programu, rozpočtu a ďalších filtrov.",
+    ayuda3:"Podujatia: koncerty, párty, výstavy, kino a divadlo na najbližšie dni.",
+    ayuda4:"★ Spots: to, čo označíš hviezdičkou. Ukladá sa len v tomto zariadení.",
+    escribeme:"Napíš mi", escribemeTxt:"Nápad, chyba alebo chýbajúce miesto? Napíš mi.",
+    tuMensaje:"Tvoja správa", tuNombre:"Tvoje meno (nepovinné)", tuContacto:"Ako ti odpovedať, napr. tvoj e-mail (nepovinné)",
+    msgPriv:"Správa príde len mne a po 12 mesiacoch sa vymaže.",
+    enviar:"Odoslať", msgEnviando:"Odosiela sa…", msgOk:"Ďakujem! Tvoja správa prišla.", msgVacio:"Najprv napíš správu.",
+    msgEspera:"Poslal/a si viac správ za sebou. Počkaj pár minút a skús to znova.",
+    msgError:"Správu sa nepodarilo odoslať. Skontroluj pripojenie a skús to znova.",
+    visitasTxt:"návštev · počítajú sa anonymne, bez cookies",
     editarLugar:"Upraviť miesto", nuevoLugar:"Nové miesto", nombre:"Názov", tipo:"Typ", tipoPlan:"Typ plánu", actividades:"Aktivity", direccion:"Adresa",
     precioPh:"Napr. 9 €/h", horarioTexto:"Otváracie hodiny (text)", horarioPh:"Napr. St–So 16–22", link:"Odkaz", notas:"Poznámky",
     ubicMarcadaCambiar:"Poloha nastavená · zmeniť", marcarMapa:"Označiť na mape", sinUbicAviso:"Bez polohy sa nezobrazí v „Teraz v okolí“", guardar:"Uložiť", cancelar:"Zrušiť",
@@ -2890,6 +2958,9 @@ document.addEventListener("click", ev => {
     case "respaldo": respaldo(); break;
     case "gps": usarGPS(); break;
     case "qr-app": { const d = document.getElementById("dlg-app"); if (d && !d.open){ if (d.showModal) d.showModal(); else d.setAttribute("open", ""); } break; }
+    case "ayuda": abrirAyuda(); break;
+    case "cerrar-ayuda": { const d = document.getElementById("dlg-ayuda"); if (d){ if (d.close) d.close(); else d.removeAttribute("open"); } break; }
+    case "enviar-msg": enviarMensaje(); break;
     case "cerrar-app": { const d = document.getElementById("dlg-app"); if (d){ if (d.close) d.close(); else d.removeAttribute("open"); } break; }
     case "compartir-app": {
       const txt = "Bratislava Spots: " + tr("sub");
@@ -3016,6 +3087,7 @@ matchMedia("(prefers-color-scheme: dark)").addEventListener("change", colorBarra
 setTimeout(colorBarra, 0);
 const ICONO_QR = `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM18 18h3v3h-3zM14 20h1M20 14h1"/></svg>`;
 document.addEventListener("click", ev => { const d = document.getElementById("dlg-app"); if (d && d.open && ev.target === d) d.close(); });
+document.addEventListener("click", ev => { const d = document.getElementById("dlg-ayuda"); if (d && d.open && ev.target === d) d.close(); });
 /* Walking route from where you are to an event shown on the map (c = the event's {lat, lng}).
    askGps: when no location is set yet, ask the phone for it once (only from the "Show on map" buttons). */
 function rutaAlEvento(c, askGps){
@@ -3253,19 +3325,97 @@ fetch("ciudades/" + CIUDAD + ".json").then(r => { if (!r.ok) throw new Error("HT
 }).catch(() => { const c = $("#cargando"); c.removeAttribute("data-i18n"); c.textContent = tr("errorCarga"); c.hidden = false; });
 </script>
 
+<!-- ===================== Help dialog: "Write to me" form =====================
+     Sends the message to the vesmirian.com mailbox. Nothing else is sent: no cookies
+     (credentials: "omit"), only the message, the optional name and contact, the language and the app version.
+     ========================================================================== -->
+<style>
+/* Wider than the share dialog and left-aligned, because it holds a form */
+.dlg-ayuda{width:min(440px,calc(100vw - 24px));overflow:auto}
+.dlg-ayuda .dlg-in{justify-items:stretch;text-align:left}
+.dlg-ayuda h2{text-align:center}
+.dlg-ayuda h3{font-family:var(--f-display);font-size:17px;margin:6px 0 0}
+.dlg-ayuda .dlg-in p{max-width:none}
+.ayuda-lista{margin:0;padding-left:18px;display:grid;gap:6px;font-size:14px}
+.campo-msg{display:grid;gap:4px;font-size:13.5px;font-weight:600}
+/* 16px text: phones do not zoom in when the field gets the focus */
+.campo-msg textarea,.campo-msg input{font:inherit;font-weight:400;font-size:16px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--r);background:var(--bg);color:var(--ink);width:100%;box-sizing:border-box}
+.campo-msg textarea{resize:vertical;min-height:90px}
+.campo-msg textarea:focus-visible,.campo-msg input:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+#btn-enviar-msg{justify-self:center}
+.msg-estado{text-align:center;font-weight:600}
+.msg-estado:empty{display:none}
+.msg-estado.ok{color:var(--accent)}
+.msg-estado.error{color:#c0392b}
+/* Links in the dialog (privacy notice) in the app's own color, not the browser's default blue */
+.dlg-ayuda a{color:var(--accent);font-weight:600}
+.dlg-ayuda .visitas{text-align:center;border-top:1px solid var(--line);padding-top:8px;margin-top:2px}
+</style>
+<script>
+"use strict";
+// ---- Configuration ----
+const MAILBOX_URL = "https://vesmirian.com/api/message";   // buzon.py on the VPS, behind Caddy
+const APP_VERSION_FOR_MAILBOX = "2026-12-17";              // shown in the mailbox panel next to each message
+
+/** Open the help dialog (the ? button in the header). */
+function abrirAyuda(){
+  const d = document.getElementById("dlg-ayuda");
+  if (!d || d.open) return;
+  if (d.showModal) d.showModal(); else d.setAttribute("open", "");
+}
+
+/** Show a short result under the Send button ("ok" = green, "error" = red, "" = neutral). */
+function estadoMensaje(texto, tipo){
+  const p = document.getElementById("msg-estado");
+  p.textContent = texto;
+  p.className = "small msg-estado" + (tipo ? " " + tipo : "");
+}
+
+/** Send the form to the mailbox and tell the visitor how it went. */
+async function enviarMensaje(){
+  const texto = document.getElementById("msg-texto");
+  const boton = document.getElementById("btn-enviar-msg");
+  const mensaje = texto.value.trim();
+  if (!mensaje){ estadoMensaje(tr("msgVacio"), "error"); texto.focus(); return; }
+  boton.disabled = true;
+  estadoMensaje(tr("msgEnviando"), "");
+  try {
+    const respuesta = await fetch(MAILBOX_URL, {
+      method: "POST",
+      headers: {"Content-Type": "application/json"},
+      credentials: "omit",                     // never send cookies to the mailbox
+      body: JSON.stringify({
+        message: mensaje,
+        name: document.getElementById("msg-nombre").value.trim(),
+        contact: document.getElementById("msg-contacto").value.trim(),
+        language: LANG,
+        version: APP_VERSION_FOR_MAILBOX
+      })
+    });
+    if (respuesta.status === 201){
+      // Sent: empty the form so the same message is not sent twice by mistake.
+      texto.value = ""; document.getElementById("msg-nombre").value = ""; document.getElementById("msg-contacto").value = "";
+      estadoMensaje(tr("msgOk"), "ok");
+    } else if (respuesta.status === 429){
+      estadoMensaje(tr("msgEspera"), "error");     // the mailbox allows 5 messages every 10 minutes
+    } else {
+      estadoMensaje(tr("msgError"), "error");
+    }
+  } catch (error){
+    estadoMensaje(tr("msgError"), "error");        // no connection, or the mailbox did not answer
+  } finally {
+    boton.disabled = false;
+  }
+}
+</script>
+
 <!-- ===================== Visit counter (GoatCounter) =====================
      Self-hosted statistics at stats.vesmirian.com: no cookies, no IP addresses stored.
-     Counts the visit and shows a tiny, low-contrast total in the bottom-left corner.
+     Counts the visit and shows the total inside the Help dialog (since 17 Dec 2026; before,
+     it was a tiny badge in the bottom-left corner of the main view).
      Only active on the real address (baspots.vesmirian.com): visits that come through
      the old GitHub Pages address (which redirects) or from a local copy are not counted.
      ===================================================================== -->
-<style>
-/* Tiny badge above the map (Leaflet controls use up to z-index 1000) but below the
-   dialogs (z-index 1200). pointer-events:none -> it can never block a tap or click. */
-#visit-counter{position:fixed;left:8px;bottom:6px;z-index:1100;font:11px/1 var(--f-body);color:var(--ink);opacity:.45;pointer-events:none;user-select:none}
-#visit-counter:empty{display:none}
-</style>
-<div id="visit-counter" title="Visits"></div>
 <script>
 (function startVisitCounter(){
   // ---- Configuration ----
@@ -3283,13 +3433,14 @@ fetch("ciudades/" + CIUDAD + ".json").then(r => { if (!r.ok) throw new Error("HT
   countScript.setAttribute("data-goatcounter", STATS_SERVER + "/count");
   document.body.appendChild(countScript);
 
-  // ---- 2. Show the total: GoatCounter caches this number for up to 4 hours ----
-  // If the statistics server does not answer, the badge simply stays hidden.
+  // ---- 2. Show the total in the Help dialog: GoatCounter caches this number for up to 4 hours ----
+  // If the statistics server does not answer, the line simply stays hidden.
   fetch(STATS_SERVER + "/counter/" + PAGE_NAME + ".json")
     .then(function (response) { return response.ok ? response.json() : null; })
     .then(function (data) {
       if (data && data.count) {
-        document.getElementById("visit-counter").textContent = "\u{1F441} " + data.count;
+        document.getElementById("visitas-num").textContent = "\u{1F441} " + data.count;
+        document.getElementById("visitas").hidden = false;
       }
     })
     .catch(function () { /* statistics unavailable: show nothing */ });
