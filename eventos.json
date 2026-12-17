@@ -1,6 +1,6 @@
 {
  "formato": "citas-bratislava-eventos/1",
- "generado": "2026-12-10T07:51+01:00",
+ "generado": "2026-12-17T07:13+01:00",
  "eventos": [
   {
    "n": "11. Bienále voľného výtvarného umenia",
@@ -383,26 +383,6 @@
    }
   },
   {
-   "n": "Príbehy z Írska",
-   "lugar": "Kino Lumière, Špitálska 4",
-   "desde": "2026-11-07",
-   "hasta": "2026-12-10",
-   "horario": "",
-   "precio": "",
-   "desc": "",
-   "web": "https://goout.net/en/pribehy-z-irska/szghwny/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1469,
-   "lng": 17.1158,
-   "id": "imp-9d96f50b5edf",
-   "cat": "festival",
-   "t": {
-    "es": "Historias de Irlanda",
-    "en": "Stories from Ireland"
-   }
-  },
-  {
    "n": "Rodinné skutočnosti: Obraz života bratislavských rodín",
    "lugar": "Apponyiho palác, Radničná 577/1",
    "desde": "2025-10-24",
@@ -563,215 +543,23 @@
    }
   },
   {
-   "n": "dizajn.sk",
-   "lugar": "Slovenské múzeum dizajnu, Hurbanové kasárne, Kollárovo nám. 10 , Bratislava",
-   "desde": "2025-09-27",
-   "hasta": "2026-12-31",
+   "n": "Vianočná tržnica 2026",
+   "lugar": "Stará tržnica, Nám. SNP 25",
+   "desde": "2026-12-13",
+   "hasta": "2026-12-22",
    "horario": "",
-   "precio": "1–2 €",
-   "desc": "",
-   "web": "https://goout.net/en/dizajn-sk/szpcmby/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1491,
-   "lng": 17.1117,
-   "id": "imp-def8dae3edb9",
-   "cat": "exposicion",
-   "t": {
-    "es": "dizajn.sk",
-    "en": "dizajn.sk"
-   }
-  },
-  {
-   "n": "Vincent van Gogh",
-   "lugar": "Sport Mall, Hodonínska 27",
-   "desde": "2026-12-10",
-   "hasta": "2026-12-10",
-   "horario": "09:00",
-   "precio": "10–56 €",
-   "desc": "",
-   "web": "https://goout.net/en/vincent-van-gogh/szsuiky/",
-   "tickets": "https://goout.net/en/vincent-van-gogh/szsuiky/",
-   "fuente": "GoOut",
-   "lat": 48.2081,
-   "lng": 17.0402,
-   "id": "imp-d553a9d18d20",
-   "cat": "exposicion",
-   "t": {
-    "es": "Vincent van Gogh",
-    "en": "Vincent van Gogh"
-   }
-  },
-  {
-   "n": "52. neformálny meetup - Cloud native/Kubernetes - prvé pivo/kofola je na nás!",
-   "lugar": "Kolkovňa, Pribinova 8, Bratislava-Ružinov",
-   "desde": "2026-12-10",
-   "hasta": "2026-12-10",
-   "horario": "18:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://www.meetup.com/cloudnativesk/events/317424402/",
-   "tickets": "",
-   "fuente": "Meetup",
-   "id": "imp-a9f6fafa0e97",
-   "cat": "charla",
-   "t": {
-    "es": "52.º encuentro informal - Cloud native/Kubernetes - ¡La primera cerveza/Kofola va por nuestra cuenta!",
-    "en": "52nd informal meetup – Cloud Native/Kubernetes – the first beer/Kofola is on us!"
-   }
-  },
-  {
-   "n": "Bonis, Poulenc, Dvořák",
-   "lugar": "Reduta (Slovenská filharmónia), Medená 3",
-   "desde": "2026-12-10",
-   "hasta": "2026-12-10",
-   "horario": "19:00",
-   "precio": "18–22 €",
-   "desc": "",
-   "web": "https://www.filharmonia.sk/a3-2026",
-   "tickets": "https://www.filharmonia.sk/a3-2026",
-   "fuente": "Slovenská filharmónia",
-   "id": "imp-c97502d12339",
-   "cat": "concierto",
-   "t": {
-    "es": "Bonis, Poulenc, Dvorak",
-    "en": "Bonis, Poulenc, Dvořák"
-   }
-  },
-  {
-   "n": "Jarek Nohavica",
-   "lugar": "Radošinské naivné divadlo, Bratislava",
-   "desde": "2026-12-10",
-   "hasta": "2026-12-10",
-   "horario": "19:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://www.livemusic.sk/koncert/jarek-nohavica-bratislava-10-12-2026/58436",
-   "tickets": "https://www.ticketportal.sk/performance/219862",
-   "fuente": "livemusic.sk",
-   "id": "imp-c8ba43f8e6de",
-   "cat": "concierto",
-   "t": {
-    "es": "Jarek Nohavica",
-    "en": "Jarek Nohavica"
-   }
-  },
-  {
-   "n": "Túlavé divadlo a jeho Žltý kanárik",
-   "lugar": "Teatro Colorato Bratislava",
-   "desde": "2026-12-10",
-   "hasta": "2026-12-10",
-   "horario": "19:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://www.ticketlive.sk/sk/event/tulave-divadlo-zlty-kanarik-bratislava-10-12-2026",
-   "tickets": "https://www.ticketlive.sk/sk/event/tulave-divadlo-zlty-kanarik-bratislava-10-12-2026",
-   "fuente": "ticketlive.sk",
-   "id": "imp-51f8c6fcf107",
-   "cat": "teatro",
-   "t": {
-    "es": "El Teatro Ambulante y su Canario Amarillo",
-    "en": "The Traveling Theater and its Yellow Canary"
-   }
-  },
-  {
-   "n": "Friends of Asia",
-   "lugar": "Jazztikot, Biela 5",
-   "desde": "2026-12-10",
-   "hasta": "2026-12-10",
-   "horario": "19:30",
-   "precio": "",
-   "desc": "",
-   "web": "https://www.songkick.com/concerts/43341209-friends-of-asia-at-jazztikot",
-   "tickets": "",
-   "fuente": "Songkick",
-   "lat": 48.14424,
-   "lng": 17.10757,
-   "id": "imp-e0be6b5d909f",
-   "cat": "concierto",
-   "t": {
-    "es": "Friends of Asia",
-    "en": "Friends of Asia"
-   }
-  },
-  {
-   "n": "Kizomba vs UrbanKiz Night: DJ Patricio",
-   "lugar": "Šafko Klub, Šafárikovo nám. 7",
-   "desde": "2026-12-10",
-   "hasta": "2026-12-11",
-   "horario": "20:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://goout.net/en/kizomba-vs-urbankiz-night-dj-patricio/szulkqy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1419,
-   "lng": 17.1155,
-   "id": "imp-f7658f6f4acb",
-   "cat": "fiesta",
-   "t": {
-    "es": "Kizomba vs UrbanKiz Night: DJ Patricio",
-    "en": "Kizomba vs UrbanKiz Night: DJ Patricio"
-   }
-  },
-  {
-   "n": "Nu Spirit Live: Peter Dobai Quintet + Oskar Török",
-   "lugar": "Nu Spirit Bar, Medená 96/16",
-   "desde": "2026-12-10",
-   "hasta": "2026-12-10",
-   "horario": "20:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://goout.net/en/nu-spirit-live-peter-dobai-quintet+oskar-torok/szjylqy/",
-   "tickets": "https://www.ticketportal.sk/event/Nu-Spirit-LIVE-Peter-Dobai-Quintet-feat-Oskar-Torok",
-   "fuente": "GoOut",
-   "lat": 48.1422,
-   "lng": 17.1129,
-   "id": "imp-b6c3804c2897",
-   "cat": "concierto",
-   "t": {
-    "es": "Nu Spirit Live: Peter Dobai Quintet + Oskar Török",
-    "en": "Nu Spirit Live: Peter Dobai Quintet + Oskar Török"
-   }
-  },
-  {
-   "n": "Uprising Winter Edition 2026",
-   "lugar": "Majestic Music Club, Karpatská 2",
-   "desde": "2026-12-10",
-   "hasta": "2026-12-10",
-   "horario": "20:00",
-   "precio": "15–20 €",
-   "desc": "",
-   "web": "https://goout.net/en/uprising-winter-edition-2026/szcssoy/",
-   "tickets": "https://goout.net/en/uprising-winter-edition-2026/szcssoy/",
-   "fuente": "GoOut",
-   "lat": 48.1569,
-   "lng": 17.1137,
-   "id": "imp-290ad0726688",
-   "cat": "concierto",
-   "t": {
-    "es": "Uprising Winter Edition 2026",
-    "en": "Uprising Winter Edition 2026"
-   }
-  },
-  {
-   "n": "Vianočné štvrtky: Kar'ma",
-   "lugar": "Kácečko, Kamenné námestie 1/a",
-   "desde": "2026-12-10",
-   "hasta": "2026-12-10",
-   "horario": "20:00",
    "precio": "Gratis / Free",
    "desc": "",
-   "web": "https://goout.net/en/vianocne-stvrtky-karma/szsliqy/",
+   "web": "https://goout.net/en/vianocna-trznica-2026/szggoqy/",
    "tickets": "",
    "fuente": "GoOut",
-   "lat": 48.1454,
-   "lng": 17.114,
-   "id": "imp-7b33e1861b40",
-   "cat": "fiesta",
+   "lat": 48.1446,
+   "lng": 17.1117,
+   "id": "imp-01bfae86087f",
+   "cat": "otro",
    "t": {
-    "es": "Jueves navideños: Kar'ma",
-    "en": "Christmas Thursdays: Kar'ma"
+    "es": "Mercado navideño 2026",
+    "en": "Christmas Market 2026"
    }
   },
   {
@@ -795,1633 +583,43 @@
    }
   },
   {
-   "n": "Światłodźwięki V4 v A4: Festival audiovizuálneho umenia",
-   "lugar": "A4 – priestor súčasnej kultúry, Karpatská 2",
-   "desde": "2026-12-11",
-   "hasta": "2026-12-12",
+   "n": "dizajn.sk",
+   "lugar": "Slovenské múzeum dizajnu, Hurbanové kasárne, Kollárovo nám. 10 , Bratislava",
+   "desde": "2025-09-27",
+   "hasta": "2026-12-31",
    "horario": "",
-   "precio": "0–15 €",
+   "precio": "1–2 €",
    "desc": "",
-   "web": "https://goout.net/en/swiatlodzwieki-v4-v-a4-festival-audiovizualneho-umenia/szxeiqy/",
-   "tickets": "https://goout.net/en/swiatlodzwieki-v4-v-a4-festival-audiovizualneho-umenia/szxeiqy/",
-   "fuente": "GoOut",
-   "lat": 48.1571,
-   "lng": 17.1136,
-   "id": "imp-061a7bfe0f11",
-   "cat": "festival",
-   "t": {
-    "es": "Światłodźwięki V4 en A4: Festival de Arte Audiovisual",
-    "en": "Światłodźwięki V4 in A4: Festival of Audiovisual Art"
-   }
-  },
-  {
-   "n": "Creative Mornings: Heart/Soul s Michalom Belejom",
-   "lugar": "TU–BA, Štúrová 12/4",
-   "desde": "2026-12-11",
-   "hasta": "2026-12-11",
-   "horario": "08:30",
-   "precio": "Gratis / Free",
-   "desc": "",
-   "web": "https://goout.net/en/creative-mornings-heart-soul-s-michalom-belejom/sztjjqy/",
+   "web": "https://goout.net/en/dizajn-sk/szpcmby/",
    "tickets": "",
    "fuente": "GoOut",
-   "lat": 48.1432,
-   "lng": 17.113,
-   "id": "imp-a17b00eed842",
-   "cat": "charla",
-   "t": {
-    "es": "Creative Mornings: Corazón/Alma con Michal Belej",
-    "en": "Creative Mornings: Heart/Soul with Michal Belej"
-   }
-  },
-  {
-   "n": "Vincent van Gogh - Hviezdna noc / Tvorivý workshop + Prehliadka výstavy",
-   "lugar": "Sport Mall, Hodonínska 27",
-   "desde": "2026-12-11",
-   "hasta": "2026-12-11",
-   "horario": "15:00",
-   "precio": "39 €",
-   "desc": "",
-   "web": "https://goout.net/en/vincent-van-gogh-hviezdna-noc-tvorivy-workshop+prehliadka-vystavy/szbkdqy/",
-   "tickets": "https://goout.net/en/vincent-van-gogh-hviezdna-noc-tvorivy-workshop+prehliadka-vystavy/szbkdqy/",
-   "fuente": "GoOut",
-   "lat": 48.2081,
-   "lng": 17.0402,
-   "id": "imp-ec6d13157ad0",
+   "lat": 48.1491,
+   "lng": 17.1117,
+   "id": "imp-def8dae3edb9",
    "cat": "exposicion",
    "t": {
-    "es": "Vincent van Gogh - La noche estrellada / Taller creativo + Visita a la exposición",
-    "en": "Vincent van Gogh - Starry Night / Creative Workshop + Exhibition Tour"
+    "es": "dizajn.sk",
+    "en": "dizajn.sk"
    }
   },
   {
-   "n": "Cestopisná prednáška s Vitem Szaridze: Sichuan & Yunnan – Lov čaju v srdci Číny",
-   "lugar": "Teabar, Zámocká 6890/18",
-   "desde": "2026-12-11",
-   "hasta": "2026-12-11",
-   "horario": "17:00",
-   "precio": "15 €",
-   "desc": "",
-   "web": "https://goout.net/en/cestopisna-prednaska-s-vitem-szaridze-sichuan-and-yunnan-lov-caju-v-srdci-ciny/szyyupy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1444,
-   "lng": 17.0993,
-   "id": "imp-74f46a0df888",
-   "cat": "otro",
-   "t": {
-    "es": "Conferencia de viajes con Vite Szaridze: Sichuan y Yunnan – En busca del té en el corazón de China",
-    "en": "Travel lecture with Vito Szaridze: Sichuan & Yunnan – Tea Hunting in the Heart of China"
-   }
-  },
-  {
-   "n": "O rukavičke",
-   "lugar": "Staromestské centrum kultúry a vzdelávania, Gaštanová 19, Gaštanová 19",
-   "desde": "2026-12-11",
-   "hasta": "2026-12-11",
-   "horario": "17:00",
-   "precio": "3 €",
-   "desc": "",
-   "web": "https://goout.net/en/o-rukavicke/szrwfqy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1661,
-   "lng": 17.0793,
-   "id": "imp-3b34b4d6790b",
-   "cat": "teatro",
-   "t": {
-    "es": "Sobre el guante",
-    "en": "About the glove"
-   }
-  },
-  {
-   "n": "Vianoce na Devíne",
-   "lugar": "Hrad Devín, Muránská 10",
-   "desde": "2026-12-11",
-   "hasta": "2026-12-11",
-   "horario": "17:00",
-   "precio": "2 €",
-   "desc": "",
-   "web": "https://goout.net/en/vianoce-na-devine/szbgvpy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1745,
-   "lng": 16.9811,
-   "id": "imp-fc1d55378753",
-   "cat": "otro",
-   "t": {
-    "es": "Navidad en Devín",
-    "en": "Christmas at Devín Castle"
-   }
-  },
-  {
-   "n": "Jarek Nohavica",
-   "lugar": "Veľké koncertné štúdio Slov. rozhlasu, Bratislava",
-   "desde": "2026-12-11",
-   "hasta": "2026-12-11",
-   "horario": "18:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://www.livemusic.sk/koncert/jarek-nohavica-bratislava-11-12-2026/58440",
-   "tickets": "https://www.ticketportal.sk/performance/1210628",
-   "fuente": "livemusic.sk",
-   "id": "imp-4b8a1dedcbf9",
-   "cat": "concierto",
-   "t": {
-    "es": "Jarek Nohavica",
-    "en": "Jarek Nohavica"
-   }
-  },
-  {
-   "n": "Terchovské Vianoce - Jasliková pobožnosť",
-   "lugar": "Veľký evanjelický kostol, Panenská 28, Bratislava",
-   "desde": "2026-12-11",
-   "hasta": "2026-12-11",
-   "horario": "18:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://www.livemusic.sk/koncert/terchovske-vianoce-bratislava-2026/47176",
-   "tickets": "https://www.ticketportal.sk/performance/211404",
-   "fuente": "livemusic.sk",
-   "id": "imp-98298c8ee957",
-   "cat": "concierto",
-   "t": {
-    "es": "Navidad en Terchová - Celebración del nacimiento de Jesús",
-    "en": "Terchová Christmas – Nativity Scene Service"
-   }
-  },
-  {
-   "n": "Adam Stvoriteľ",
-   "lugar": "Divadlo Lab, Svoradova 4",
-   "desde": "2026-12-11",
-   "hasta": "2026-12-11",
-   "horario": "19:00",
-   "precio": "2–8 €",
-   "desc": "",
-   "web": "https://goout.net/en/adam-stvoritel/szptopy/",
-   "tickets": "https://goout.net/en/adam-stvoritel/szptopy/",
-   "fuente": "GoOut",
-   "lat": 48.1453,
-   "lng": 17.1021,
-   "id": "imp-382ea8684eb7",
-   "cat": "teatro",
-   "t": {
-    "es": "Adam Stvoriteľ",
-    "en": "Adam the Creator"
-   }
-  },
-  {
-   "n": "Bonis, Poulenc, Dvořák",
-   "lugar": "Reduta (Slovenská filharmónia), Medená 3",
-   "desde": "2026-12-11",
-   "hasta": "2026-12-11",
-   "horario": "19:00",
-   "precio": "18–22 €",
-   "desc": "",
-   "web": "https://www.filharmonia.sk/b3-2026",
-   "tickets": "https://www.filharmonia.sk/b3-2026",
-   "fuente": "Slovenská filharmónia",
-   "id": "imp-89c859f6376a",
-   "cat": "concierto",
-   "t": {
-    "es": "Bonis, Poulenc, Dvorak",
-    "en": "Bonis, Poulenc, Dvořák"
-   }
-  },
-  {
-   "n": "Hulejová x Jureš x Štefánik",
-   "lugar": "Hviezdoslavovo námestie, Hviezdoslavovo nám.",
-   "desde": "2026-12-11",
-   "hasta": "2026-12-11",
-   "horario": "19:00",
-   "precio": "Gratis / Free",
-   "desc": "",
-   "web": "https://goout.net/en/hulejova-x-jures-x-stefanik/szefvpy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1413,
-   "lng": 17.1075,
-   "id": "imp-52bd3ccfefcc",
-   "cat": "concierto",
-   "t": {
-    "es": "Hulejová c. Jureš c. Štefánik",
-    "en": "Hulejová v Jureš v Štefánik"
-   }
-  },
-  {
-   "n": "Vianočný slnovrat: Kvartálny večierok pesničkárov",
-   "lugar": "Ticho a spol., Školská 14",
-   "desde": "2026-12-11",
-   "hasta": "2026-12-11",
-   "horario": "19:00",
-   "precio": "12 €",
-   "desc": "",
-   "web": "https://goout.net/en/vianocny-slnovrat-kvartalny-vecierok-pesnickarov/szstopy/",
-   "tickets": "https://goout.net/en/vianocny-slnovrat-kvartalny-vecierok-pesnickarov/szstopy/",
-   "fuente": "GoOut",
-   "lat": 48.1535,
-   "lng": 17.1159,
-   "id": "imp-724f0af04f29",
-   "cat": "concierto",
-   "t": {
-    "es": "Solsticio de Navidad: Fiesta trimestral de cantautores",
-    "en": "Winter Solstice: Quarterly Singer-Songwriter Party"
-   }
-  },
-  {
-   "n": "Štefan Štec s Fajtou - ŠTEDRUJ",
-   "lugar": "Majestic Music Club Bratislava",
-   "desde": "2026-12-11",
-   "hasta": "2026-12-11",
-   "horario": "19:00",
-   "precio": "Vypredané / Sold out",
-   "desc": "",
-   "web": "https://www.ticketlive.sk/sk/event/stefan-stec-stedruj-bratislava-mmc-11-12-2026",
-   "tickets": "",
-   "fuente": "ticketlive.sk",
-   "id": "imp-71ef1067e0a1",
-   "cat": "concierto",
-   "t": {
-    "es": "Štefan Štec con Fajta - ŠTEDRUJ",
-    "en": "Štefan Štec with Fajta – ŠTEDRUJ"
-   }
-  },
-  {
-   "n": "Ned",
-   "lugar": "Hviezdoslavovo námestie, Hviezdoslavovo nám.",
-   "desde": "2026-12-11",
-   "hasta": "2026-12-11",
-   "horario": "20:00",
-   "precio": "Gratis / Free",
-   "desc": "",
-   "web": "https://goout.net/en/ned/szxwfqy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1413,
-   "lng": 17.1075,
-   "id": "imp-bec6e7a55cbe",
-   "cat": "fiesta",
-   "t": {
-    "es": "Ned",
-    "en": "Ned"
-   }
-  },
-  {
-   "n": "WWW Neurobeat: 20 rokov od debutu",
-   "lugar": "DK Zrkadlový háj, Rovniankova 3",
-   "desde": "2026-12-11",
-   "hasta": "2026-12-11",
-   "horario": "20:00",
-   "precio": "15 €",
-   "desc": "",
-   "web": "https://goout.net/en/www-neurobeat-20-rokov-od-debutu/szravpy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1169,
-   "lng": 17.1108,
-   "id": "imp-bf96f16220d2",
-   "cat": "concierto",
-   "t": {
-    "es": "WWW Neurobeat: 20 años desde su debut",
-    "en": "WWW Neurobeat: 20 years since its debut"
-   }
-  },
-  {
-   "n": "Disco Duck: Koki + Code",
-   "lugar": "Nu Spirit Bar, Medená 96/16",
-   "desde": "2026-12-11",
-   "hasta": "2026-12-11",
-   "horario": "22:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://goout.net/en/disco-duck-koki+code/szjwlqy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1422,
-   "lng": 17.1129,
-   "id": "imp-1ec3e76d276b",
-   "cat": "fiesta",
-   "t": {
-    "es": "Disco Duck: Koki + Code",
-    "en": "Disco Duck: Koki + Code"
-   }
-  },
-  {
-   "n": "Kludne: Neraev + OQB + ďalší",
-   "lugar": "Temný Ost Block, Kamenné námestie 1",
-   "desde": "2026-12-11",
-   "hasta": "2026-12-12",
-   "horario": "22:00",
-   "precio": "Gratis / Free",
-   "desc": "",
-   "web": "https://goout.net/en/kludne-neraev+oqb+dalsi/szykiqy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1449,
-   "lng": 17.1143,
-   "id": "imp-0a35a59dadfe",
-   "cat": "fiesta",
-   "t": {
-    "es": "Tranquilamente: Neraev + OQB + otros",
-    "en": "Kludne: Neraev + OQB + others"
-   }
-  },
-  {
-   "n": "Okamžité krepčenie: Škrupo + Metys",
-   "lugar": "Kácečko, Kamenné námestie 1/a",
-   "desde": "2026-12-11",
-   "hasta": "2026-12-11",
-   "horario": "22:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://goout.net/en/okamzite-krepcenie-skrupo+metys/sztliqy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1454,
-   "lng": 17.114,
-   "id": "imp-1db44e6662ed",
-   "cat": "fiesta",
-   "t": {
-    "es": "Rizado instantáneo: Škrupo + Metys",
-    "en": "Instant frizz control: Škrupo + Metys"
-   }
-  },
-  {
-   "n": "Spektraal: Sideral + Denes Toth + Enyta & Zana",
-   "lugar": "Aldea Club, Františkánske námestie 408/3",
-   "desde": "2026-12-11",
-   "hasta": "2026-12-11",
-   "horario": "22:00",
-   "precio": "12 €",
-   "desc": "",
-   "web": "https://goout.net/en/spektraal-sideral+denes-toth+enyta-and-zana/szowmpy/",
-   "tickets": "https://goout.net/en/spektraal-sideral+denes-toth+enyta-and-zana/szowmpy/",
-   "fuente": "GoOut",
-   "lat": 48.1443,
-   "lng": 17.1084,
-   "id": "imp-f9ccf7579bb9",
-   "cat": "fiesta",
-   "t": {
-    "es": "Spektraal: Sideral + Denes Toth + Enyta & Zana",
-    "en": "Spektraal: Sideral + Denes Toth + Enyta & Zana"
-   }
-  },
-  {
-   "n": "The Drop: Maghi",
-   "lugar": "Great Club, Suché mýto 6",
-   "desde": "2026-12-11",
-   "hasta": "2026-12-11",
-   "horario": "22:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://goout.net/en/the-drop-maghi/szreiqy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.147,
-   "lng": 17.1068,
-   "id": "imp-56adaf0382b6",
-   "cat": "fiesta",
-   "t": {
-    "es": "The Drop: Maghi",
-    "en": "The Drop: Maghi"
-   }
-  },
-  {
-   "n": "Made2Matter Afterparty: Dorothyyy + Coby + Lavra",
-   "lugar": "Temný Ost Block, Kamenné námestie 1",
-   "desde": "2026-12-12",
-   "hasta": "2026-12-12",
-   "horario": "",
-   "precio": "Gratis / Free",
-   "desc": "",
-   "web": "https://goout.net/en/made2matter-afterparty-dorothyyy+coby+lavra/szdliqy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1449,
-   "lng": 17.1143,
-   "id": "imp-51b961ca159a",
-   "cat": "fiesta",
-   "t": {
-    "es": "Made2Matter Afterparty: Dorothyyy + Coby + Lavra",
-    "en": "Made2Matter Afterparty: Dorothyyy + Coby + Lavra"
-   }
-  },
-  {
-   "n": "Trh – Piac – Markt",
-   "lugar": "Stará tržnica, Nám. SNP 25",
-   "desde": "2026-12-12",
-   "hasta": "2026-12-12",
+   "n": "Vincent van Gogh",
+   "lugar": "Sport Mall, Hodonínska 27",
+   "desde": "2026-12-17",
+   "hasta": "2026-12-17",
    "horario": "09:00",
-   "precio": "Gratis / Free",
+   "precio": "10–56 €",
    "desc": "",
-   "web": "https://goout.net/en/trh-piac-markt/szmfily/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1446,
-   "lng": 17.1117,
-   "id": "imp-5e2e4d5311c8",
-   "cat": "ninos",
-   "t": {
-    "es": "Trh – Piac – Markt",
-    "en": "Trh – Piac – Markt"
-   }
-  },
-  {
-   "n": "Bach zblízka",
-   "lugar": "Koncertná sieň Dvorana, Zochova 1",
-   "desde": "2026-12-12",
-   "hasta": "2026-12-12",
-   "horario": "10:00",
-   "precio": "8–10 €",
-   "desc": "",
-   "web": "https://goout.net/en/bach-zblizka/szybrpy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1456,
-   "lng": 17.1034,
-   "id": "imp-8db3fd4f2210",
-   "cat": "concierto",
-   "t": {
-    "es": "Bach zblízka",
-    "en": "Bach zblízka"
-   }
-  },
-  {
-   "n": "Made2Matter Design Market",
-   "lugar": "Temný Ost Block, Kamenné námestie 1",
-   "desde": "2026-12-12",
-   "hasta": "2026-12-12",
-   "horario": "10:00",
-   "precio": "Gratis / Free",
-   "desc": "",
-   "web": "https://goout.net/en/made2matter-design-market/szcliqy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1449,
-   "lng": 17.1143,
-   "id": "imp-256acae1ccac",
-   "cat": "otro",
-   "t": {
-    "es": "Made2Matter Design Market",
-    "en": "Made2Matter Design Market"
-   }
-  },
-  {
-   "n": "Snehulienka a sedem trpaslíkov",
-   "lugar": "Bratislavské bábkové divadlo, Dunajská 36",
-   "desde": "2026-12-12",
-   "hasta": "2026-12-12",
-   "horario": "10:00",
-   "precio": "9 €",
-   "desc": "",
-   "web": "https://goout.net/en/snehulienka-a-sedem-trpaslikov/szfqfqy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1453,
-   "lng": 17.118,
-   "id": "imp-9379263bd221",
-   "cat": "ninos",
-   "t": {
-    "es": "Blancanieves y los siete enanitos",
-    "en": "Snow White and the Seven Dwarfs"
-   }
-  },
-  {
-   "n": "Zimný Dobrý trh 2026",
-   "lugar": "Nová tržnica, Šancová 112",
-   "desde": "2026-12-12",
-   "hasta": "2026-12-12",
-   "horario": "10:00",
-   "precio": "Gratis / Free",
-   "desc": "",
-   "web": "https://goout.net/en/zimny-dobry-trh-2026/szsgoqy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.158,
-   "lng": 17.1251,
-   "id": "imp-79d49356bd37",
-   "cat": "festival",
-   "t": {
-    "es": "Mercado de Invierno Dobrý trh 2026",
-    "en": "Winter Good Market 2026"
-   }
-  },
-  {
-   "n": "Bratislava Discovery: Castlemania",
-   "lugar": "Clarion Congress Hotel Bratislava, Žabotova 2, Bratislava-Staré Mesto",
-   "desde": "2026-12-12",
-   "hasta": "2026-12-12",
-   "horario": "10:30",
-   "precio": "",
-   "desc": "",
-   "web": "https://www.meetup.com/bratislava/events/317552151/",
-   "tickets": "",
-   "fuente": "Meetup",
-   "id": "imp-cdecf5bc8f42",
-   "cat": "charla",
-   "t": {
-    "es": "Bratislava Discovery: Castlemania",
-    "en": "Bratislava Discovery: Castlemania"
-   }
-  },
-  {
-   "n": "Ukáž mi tržnicu bejby – Prechádzka históriou Tržnice",
-   "lugar": "Nová tržnica, Šancová 112",
-   "desde": "2026-12-12",
-   "hasta": "2026-12-12",
-   "horario": "10:30",
-   "precio": "10 €",
-   "desc": "",
-   "web": "https://goout.net/en/ukaz-mi-trznicu-bejby-prechadzka-historiou-trznice/szspfqy/",
-   "tickets": "https://goout.net/en/ukaz-mi-trznicu-bejby-prechadzka-historiou-trznice/szspfqy/",
-   "fuente": "GoOut",
-   "lat": 48.158,
-   "lng": 17.1251,
-   "id": "imp-33bc52dcba42",
-   "cat": "otro",
-   "t": {
-    "es": "Enséñame el mercado, cariño – Un paseo por la historia del Mercado",
-    "en": "Show me the Market Hall, baby – A walk through the history of the Market Hall"
-   }
-  },
-  {
-   "n": "Art Market",
-   "lugar": "Dočasný kultúrny priestor, Rovniakova 5",
-   "desde": "2026-12-12",
-   "hasta": "2026-12-12",
-   "horario": "11:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://goout.net/en/art-market/szjgoqy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1168,
-   "lng": 17.1097,
-   "id": "imp-972ae7474771",
-   "cat": "charla",
-   "t": {
-    "es": "Art Market",
-    "en": "Art Market"
-   }
-  },
-  {
-   "n": "Morning Disco x Metropol",
-   "lugar": "Metropol, Špitálska 61",
-   "desde": "2026-12-12",
-   "hasta": "2026-12-12",
-   "horario": "11:00",
-   "precio": "15 €",
-   "desc": "",
-   "web": "https://goout.net/en/morning-disco-x-metropol/szsuupy/",
-   "tickets": "https://goout.net/en/morning-disco-x-metropol/szsuupy/",
-   "fuente": "GoOut",
-   "lat": 48.1503,
-   "lng": 17.1175,
-   "id": "imp-2d25943c3e3c",
-   "cat": "fiesta",
-   "t": {
-    "es": "Morning Disco x Metropol",
-    "en": "Morning Disco x Metropol"
-   }
-  },
-  {
-   "n": "Nepovolaným vstup zakázaný – expedícia do útrob tržnice",
-   "lugar": "Nová tržnica, Šancová 112",
-   "desde": "2026-12-12",
-   "hasta": "2026-12-12",
-   "horario": "12:30",
-   "precio": "10 €",
-   "desc": "",
-   "web": "https://goout.net/en/nepovolanym-vstup-zakazany-expedicia-do-utrob-trznice/szupfqy/",
-   "tickets": "https://goout.net/en/nepovolanym-vstup-zakazany-expedicia-do-utrob-trznice/szupfqy/",
-   "fuente": "GoOut",
-   "lat": 48.158,
-   "lng": 17.1251,
-   "id": "imp-0f189753988b",
-   "cat": "otro",
-   "t": {
-    "es": "Prohibida la entrada a personas no autorizadas: expedición a las entrañas del mercado",
-    "en": "No unauthorized entry – an expedition into the bowels of the market"
-   }
-  },
-  {
-   "n": "Berlin Vintage",
-   "lugar": "Kácečko, Kamenné námestie 1/a",
-   "desde": "2026-12-12",
-   "hasta": "2026-12-12",
-   "horario": "13:00",
-   "precio": "Gratis / Free",
-   "desc": "",
-   "web": "https://goout.net/en/berlin-vintage/szuliqy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1454,
-   "lng": 17.114,
-   "id": "imp-7462dd5b2a66",
-   "cat": "otro",
-   "t": {
-    "es": "Berlin Vintage",
-    "en": "Berlin Vintage"
-   }
-  },
-  {
-   "n": "Komentované kŕmenie: Krkavec čierny",
-   "lugar": "ZOO Bratislava, Mlynská dolina 1A",
-   "desde": "2026-12-12",
-   "hasta": "2026-12-12",
-   "horario": "13:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://goout.net/en/komentovane-krmenie-krkavec-cierny/szcgoqy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1567,
-   "lng": 17.0757,
-   "id": "imp-e6ee18b310e3",
-   "cat": "otro",
-   "t": {
-    "es": "Alimentación comentada: Cuervo grande",
-    "en": "Commented feeding: Common raven"
-   }
-  },
-  {
-   "n": "Do Room #5 Rice paper lamp",
-   "lugar": "A4 – priestor súčasnej kultúry, Karpatská 2",
-   "desde": "2026-12-12",
-   "hasta": "2026-12-12",
-   "horario": "14:00",
-   "precio": "0–15 €",
-   "desc": "",
-   "web": "https://goout.net/en/do-room-5-rice-paper-lamp/szqmtpy/",
-   "tickets": "https://goout.net/en/do-room-5-rice-paper-lamp/szqmtpy/",
-   "fuente": "GoOut",
-   "lat": 48.1571,
-   "lng": 17.1136,
-   "id": "imp-386885cc7fa2",
-   "cat": "otro",
-   "t": {
-    "es": "Habitación n.º 5 Lámpara de papel de arroz",
-    "en": "For Room #5 Rice paper lamp"
-   }
-  },
-  {
-   "n": "Rodinný program: Odtlačky reality",
-   "lugar": "Mirbachov palác, Františkánske nám. 11",
-   "desde": "2026-12-12",
-   "hasta": "2026-12-12",
-   "horario": "14:00",
-   "precio": "4 €",
-   "desc": "",
-   "web": "https://goout.net/en/rodinny-program-odtlacky-reality/sznsspy/",
-   "tickets": "https://goout.net/en/rodinny-program-odtlacky-reality/sznsspy/",
-   "fuente": "GoOut",
-   "lat": 48.1449,
-   "lng": 17.1079,
-   "id": "imp-cfcfdda00dfb",
-   "cat": "ninos",
-   "t": {
-    "es": "Programa familiar: Huellas de la realidad",
-    "en": "Family Program: Imprints of Reality"
-   }
-  },
-  {
-   "n": "Vianočné dielničky: Vianočný baliaci papier",
-   "lugar": "Hviezdoslavovo námestie, Hviezdoslavovo nám.",
-   "desde": "2026-12-12",
-   "hasta": "2026-12-12",
-   "horario": "14:00",
-   "precio": "Gratis / Free",
-   "desc": "",
-   "web": "https://goout.net/en/vianocne-dielnicky-vianocny-baliaci-papier/szdxfqy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1413,
-   "lng": 17.1075,
-   "id": "imp-be33046c247b",
-   "cat": "otro",
-   "t": {
-    "es": "Talleres navideños: Papel de regalo navideño",
-    "en": "Christmas workshops: Christmas wrapping paper"
-   }
-  },
-  {
-   "n": "German Language Lab Eurovea",
-   "lugar": "Eurovea, Pribinova 8, 811 09 Bratislava-Ružinov, Slovakia, Bratislava",
-   "desde": "2026-12-12",
-   "hasta": "2026-12-12",
-   "horario": "14:30",
-   "precio": "",
-   "desc": "",
-   "web": "https://www.meetup.com/bratislava/events/317552169/",
-   "tickets": "",
-   "fuente": "Meetup",
-   "id": "imp-149a9c10c04e",
-   "cat": "charla",
-   "t": {
-    "es": "German Language Lab Eurovea",
-    "en": "German Language Lab Eurovea"
-   }
-  },
-  {
-   "n": "Procesia",
-   "lugar": "Ticho a spol., Školská 14",
-   "desde": "2026-12-12",
-   "hasta": "2026-12-12",
-   "horario": "16:00",
-   "precio": "5–12 €",
-   "desc": "",
-   "web": "https://goout.net/en/procesia/szuuspy/",
-   "tickets": "https://goout.net/en/procesia/szuuspy/",
-   "fuente": "GoOut",
-   "lat": 48.1535,
-   "lng": 17.1159,
-   "id": "imp-5b35c6a98396",
-   "cat": "teatro",
-   "t": {
-    "es": "Procesia",
-    "en": "Procesia"
-   }
-  },
-  {
-   "n": "Slovak Language Walk Eurovea",
-   "lugar": "Eurovea, Pribinova 8, 811 09 Bratislava-Ružinov, Slovakia, Bratislava",
-   "desde": "2026-12-12",
-   "hasta": "2026-12-12",
-   "horario": "16:15",
-   "precio": "",
-   "desc": "",
-   "web": "https://www.meetup.com/bratislava/events/317552189/",
-   "tickets": "",
-   "fuente": "Meetup",
-   "id": "imp-510be1b22e60",
-   "cat": "charla",
-   "t": {
-    "es": "Slovak Language Walk Eurovea",
-    "en": "Slovak Language Walk Eurovea"
-   }
-  },
-  {
-   "n": "Fragile & Robo Opatovský",
-   "lugar": "Veľké koncertné štúdio Slov. rozhlasu, Bratislava",
-   "desde": "2026-12-12",
-   "hasta": "2026-12-12",
-   "horario": "16:30",
-   "precio": "",
-   "desc": "",
-   "web": "https://www.livemusic.sk/koncert/fragile-robo-opatovsky-bratislava-2026/56376",
-   "tickets": "https://www.ticketportal.sk/performance/1210612",
-   "fuente": "livemusic.sk",
-   "id": "imp-b29547853fa3",
-   "cat": "concierto",
-   "t": {
-    "es": "Fragile y Robo Opatovský",
-    "en": "Fragile & Robo Opatovsky"
-   }
-  },
-  {
-   "n": "Cestopisná prednáška s Vitem Szaridze: Singapur & Malajzia – Liu Bao Párty",
-   "lugar": "Teabar, Zámocká 6890/18",
-   "desde": "2026-12-12",
-   "hasta": "2026-12-12",
-   "horario": "17:00",
-   "precio": "15 €",
-   "desc": "",
-   "web": "https://goout.net/en/cestopisna-prednaska-s-vitem-szaridze-singapur-and-malajzia-liu-bao-party/szdavpy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1444,
-   "lng": 17.0993,
-   "id": "imp-8f30d0903e3a",
-   "cat": "charla",
-   "t": {
-    "es": "Conferencia de viajes con Vite Szaridze: Singapur y Malasia – Fiesta Liu Bao",
-    "en": "Travel lecture with Vito Szaridze: Singapore & Malaysia – Liu Bao Party"
-   }
-  },
-  {
-   "n": "Držitelia",
-   "lugar": "Štúdio 12, Jakubovo námestie 12",
-   "desde": "2026-12-12",
-   "hasta": "2026-12-12",
-   "horario": "19:00",
-   "precio": "7–11 €",
-   "desc": "",
-   "web": "https://goout.net/en/drzitelia/szsgqoy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1432,
-   "lng": 17.1202,
-   "id": "imp-f9a6877d48ea",
-   "cat": "otro",
-   "t": {
-    "es": "Titulares",
-    "en": "Keepers"
-   }
-  },
-  {
-   "n": "Friends of Asia",
-   "lugar": "Pálffyho palc, Zámocká",
-   "desde": "2026-12-12",
-   "hasta": "2026-12-12",
-   "horario": "19:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://www.songkick.com/concerts/43444259-friends-of-asia-at-palffyho-palc",
-   "tickets": "",
-   "fuente": "Songkick",
-   "lat": 48.14485,
-   "lng": 17.10117,
-   "id": "imp-995ef18cb792",
-   "cat": "concierto",
-   "t": {
-    "es": "Friends of Asia",
-    "en": "Friends of Asia"
-   }
-  },
-  {
-   "n": "International Night Bratislava",
-   "lugar": "Clarion Congress Hotel Bratislava, Žabotova 2, Bratislava-Staré Mesto",
-   "desde": "2026-12-12",
-   "hasta": "2026-12-12",
-   "horario": "19:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://www.meetup.com/bratislava/events/315955457/",
-   "tickets": "",
-   "fuente": "Meetup",
-   "id": "imp-c93230a3e7ed",
-   "cat": "charla",
-   "t": {
-    "es": "Noche internacional de Bratislava",
-    "en": "International Night Bratislava"
-   }
-  },
-  {
-   "n": "Inými Slovami (krst albumu) + Lara Samson",
-   "lugar": "Šafko Klub, Šafárikovo nám. 7",
-   "desde": "2026-12-12",
-   "hasta": "2026-12-13",
-   "horario": "19:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://goout.net/en/inymi-slovami-krst-albumu+lara-samson/szkciqy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1419,
-   "lng": 17.1155,
-   "id": "imp-0cfb8c56ccee",
-   "cat": "concierto",
-   "t": {
-    "es": "Inými Slovami (presentación del álbum) + Lara Samson",
-    "en": "In Other Words (album launch) + Lara Samson"
-   }
-  },
-  {
-   "n": "Nu Spirit Live: Jazzinfection Trio",
-   "lugar": "Nu Spirit Bar, Medená 96/16",
-   "desde": "2026-12-12",
-   "hasta": "2026-12-12",
-   "horario": "19:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://goout.net/en/nu-spirit-live-jazzinfection-trio/szkylqy/",
-   "tickets": "https://www.ticketportal.sk/event/Nu-Spirit-LIVE-Jazzinfection-Trio-306307",
-   "fuente": "GoOut",
-   "lat": 48.1422,
-   "lng": 17.1129,
-   "id": "imp-f09ee81cd805",
-   "cat": "concierto",
-   "t": {
-    "es": "Nu Spirit Live: Jazzinfection Trio",
-    "en": "Nu Spirit Live: Jazzinfection Trio"
-   }
-  },
-  {
-   "n": "Mama je späť",
-   "lugar": "Aldea Club, Františkánske námestie 408/3",
-   "desde": "2026-12-12",
-   "hasta": "2026-12-12",
-   "horario": "20:00",
-   "precio": "15 €",
-   "desc": "",
-   "web": "https://goout.net/en/mama-je-spat/szjvamy/",
-   "tickets": "https://goout.net/en/mama-je-spat/szjvamy/",
-   "fuente": "GoOut",
-   "lat": 48.1443,
-   "lng": 17.1084,
-   "id": "imp-61e0c2458099",
-   "cat": "fiesta",
-   "t": {
-    "es": "Mamá ha vuelto",
-    "en": "Mom's back"
-   }
-  },
-  {
-   "n": "BRA$$ISLAVA TOUR – Bratislava (krst)",
-   "lugar": "Edison park, Prievozská 18",
-   "desde": "2026-12-12",
-   "hasta": "2026-12-13",
-   "horario": "21:00",
-   "precio": "25–30 €",
-   "desc": "",
-   "web": "https://goout.net/en/brassislava-tour-bratislava-krst/szttnoy/",
-   "tickets": "https://goout.net/en/brassislava-tour-bratislava-krst/szttnoy/",
-   "fuente": "GoOut",
-   "lat": 48.148,
-   "lng": 17.1475,
-   "id": "imp-480ac8add4c2",
-   "cat": "concierto",
-   "t": {
-    "es": "BRA$$ISLAVA TOUR – Bratislava (bautizo)",
-    "en": "BRA$$ISLAVA TOUR – Bratislava (baptism)"
-   }
-  },
-  {
-   "n": "Best of the Best: Hajtkovič",
-   "lugar": "Great Club, Suché mýto 6",
-   "desde": "2026-12-12",
-   "hasta": "2026-12-12",
-   "horario": "22:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://goout.net/en/best-of-the-best-hajtkovic/szteiqy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.147,
-   "lng": 17.1068,
-   "id": "imp-8eaf93c525cb",
-   "cat": "fiesta",
-   "t": {
-    "es": "Lo mejor de lo mejor: Hajtkovič",
-    "en": "Best of the Best: Hajtkovič"
-   }
-  },
-  {
-   "n": "Latino Fiesta: PabloLiquid",
-   "lugar": "Kácečko, Kamenné námestie 1/a",
-   "desde": "2026-12-12",
-   "hasta": "2026-12-12",
-   "horario": "22:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://goout.net/en/latino-fiesta-pabloliquid/szalcpy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1454,
-   "lng": 17.114,
-   "id": "imp-d92ef0f2eeb1",
-   "cat": "fiesta",
-   "t": {
-    "es": "Latino Fiesta: PabloLiquid",
-    "en": "Latino Fiesta: PabloLiquid"
-   }
-  },
-  {
-   "n": "Millennials Night",
-   "lugar": "Aldea Club, Františkánske námestie 408/3",
-   "desde": "2026-12-12",
-   "hasta": "2026-12-12",
-   "horario": "22:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://goout.net/en/millennials-night/szkuupy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1443,
-   "lng": 17.1084,
-   "id": "imp-b368f54939be",
-   "cat": "fiesta",
-   "t": {
-    "es": "Millennials Night",
-    "en": "Millennials Night"
-   }
-  },
-  {
-   "n": "Vianočná tržnica 2026",
-   "lugar": "Stará tržnica, Nám. SNP 25",
-   "desde": "2026-12-13",
-   "hasta": "2026-12-22",
-   "horario": "",
-   "precio": "Gratis / Free",
-   "desc": "",
-   "web": "https://goout.net/en/vianocna-trznica-2026/szggoqy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1446,
-   "lng": 17.1117,
-   "id": "imp-01bfae86087f",
-   "cat": "otro",
-   "t": {
-    "es": "Mercado navideño 2026",
-    "en": "Christmas Market 2026"
-   }
-  },
-  {
-   "n": "Creative writing workshop with Ren Kindja",
-   "lugar": "A4 – priestor súčasnej kultúry, Karpatská 2",
-   "desde": "2026-12-13",
-   "hasta": "2026-12-13",
-   "horario": "10:00",
-   "precio": "0–10 €",
-   "desc": "",
-   "web": "https://goout.net/en/creative-writing-workshop-with-ren-kindja/szpxrpy/",
-   "tickets": "https://goout.net/en/creative-writing-workshop-with-ren-kindja/szpxrpy/",
-   "fuente": "GoOut",
-   "lat": 48.1571,
-   "lng": 17.1136,
-   "id": "imp-0f87100fd964",
-   "cat": "otro",
-   "t": {
-    "es": "Creative writing workshop with Ren Kindja",
-    "en": "Creative writing workshop with Ren Kindja"
-   }
-  },
-  {
-   "n": "Živelné Vianoce: Folklórny súbor Živel",
-   "lugar": "Staromestské centrum kultúry a vzdelávania, Školská 14, Školská 14",
-   "desde": "2026-12-13",
-   "hasta": "2026-12-13",
-   "horario": "10:00",
-   "precio": "Gratis / Free",
-   "desc": "",
-   "web": "https://goout.net/en/zivelne-vianoce-folklorny-subor-zivel/szgxfqy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1534,
-   "lng": 17.116,
-   "id": "imp-763b4c7a42fa",
-   "cat": "otro",
-   "t": {
-    "es": "Navidad con Živel: el grupo folclórico Živel",
-    "en": "A Christmas with Živel: The Živel Folklore Ensemble"
-   }
-  },
-  {
-   "n": "Komentované kŕmenie: Leňochod dvojprstý",
-   "lugar": "ZOO Bratislava, Mlynská dolina 1A",
-   "desde": "2026-12-13",
-   "hasta": "2026-12-13",
-   "horario": "11:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://goout.net/en/komentovane-krmenie-lenochod-dvojprsty/szdgoqy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1567,
-   "lng": 17.0757,
-   "id": "imp-addac722a718",
-   "cat": "otro",
-   "t": {
-    "es": "Sesión de alimentación comentada: perezoso de dos dedos",
-    "en": "Commented feeding: Two-toed sloth"
-   }
-  },
-  {
-   "n": "Doma dobre 2026",
-   "lugar": "Nocľaháreň sv. Vincenta de Paul, Ivanská cesta 32",
-   "desde": "2026-12-13",
-   "hasta": "2026-12-13",
-   "horario": "13:00",
-   "precio": "Gratis / Free",
-   "desc": "",
-   "web": "https://goout.net/en/doma-dobre-2026/szcylqy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1722,
-   "lng": 17.1855,
-   "id": "imp-a298ca07b4ff",
-   "cat": "charla",
-   "t": {
-    "es": "Doma dobre 2026",
-    "en": "Doma dobre 2026"
-   }
-  },
-  {
-   "n": "A4 Bookclub: Passion Simple",
-   "lugar": "A4 – priestor súčasnej kultúry, Karpatská 2",
-   "desde": "2026-12-13",
-   "hasta": "2026-12-13",
-   "horario": "14:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://goout.net/en/a4-bookclub-passion-simple/szbcmqy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1571,
-   "lng": 17.1136,
-   "id": "imp-8f38fd1a658f",
-   "cat": "otro",
-   "t": {
-    "es": "Club de lectura A4: Passion Simple",
-    "en": "A4 Book Club: Passion Simple"
-   }
-  },
-  {
-   "n": "Vianočné dielničky: Luciino svetlo – zimný lampášik",
-   "lugar": "Hviezdoslavovo námestie, Hviezdoslavovo nám.",
-   "desde": "2026-12-13",
-   "hasta": "2026-12-13",
-   "horario": "14:00",
-   "precio": "Gratis / Free",
-   "desc": "",
-   "web": "https://goout.net/en/vianocne-dielnicky-luciino-svetlo-zimny-lampasik/szfyfqy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1413,
-   "lng": 17.1075,
-   "id": "imp-ce3dda48c313",
-   "cat": "otro",
-   "t": {
-    "es": "Talleres navideños: La luz de Lucía – farolillo de invierno",
-    "en": "Christmas Workshops: Lucia's Light – Winter Lantern"
-   }
-  },
-  {
-   "n": "Snehulienka a sedem trpaslíkov",
-   "lugar": "Bratislavské bábkové divadlo, Dunajská 36",
-   "desde": "2026-12-13",
-   "hasta": "2026-12-13",
-   "horario": "14:30",
-   "precio": "9 €",
-   "desc": "",
-   "web": "https://goout.net/en/snehulienka-a-sedem-trpaslikov/szgqfqy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1453,
-   "lng": 17.118,
-   "id": "imp-1a2c24f5810e",
-   "cat": "ninos",
-   "t": {
-    "es": "Blancanieves y los siete enanitos",
-    "en": "Snow White and the Seven Dwarfs"
-   }
-  },
-  {
-   "n": "Vincent van Gogh - Identita a jedinečnosť / Tvorivý workshop + Prehliadka výstavy",
-   "lugar": "Sport Mall, Hodonínska 27",
-   "desde": "2026-12-13",
-   "hasta": "2026-12-13",
-   "horario": "15:00",
-   "precio": "39 €",
-   "desc": "",
-   "web": "https://goout.net/en/vincent-van-gogh-identita-a-jedinecnost-tvorivy-workshop+prehliadka/szhceqy/",
-   "tickets": "https://goout.net/en/vincent-van-gogh-identita-a-jedinecnost-tvorivy-workshop+prehliadka/szhceqy/",
+   "web": "https://goout.net/en/vincent-van-gogh/sznwiky/",
+   "tickets": "https://goout.net/en/vincent-van-gogh/sznwiky/",
    "fuente": "GoOut",
    "lat": 48.2081,
    "lng": 17.0402,
-   "id": "imp-731198f54b5a",
+   "id": "imp-01eae02fba8b",
    "cat": "exposicion",
    "t": {
-    "es": "Vincent van Gogh - Identidad y singularidad / Taller creativo + Visita a la exposición",
-    "en": "Vincent van Gogh - Identity and Uniqueness / Creative Workshop + Exhibition Tour"
-   }
-  },
-  {
-   "n": "Norbert Daniš - Ruah",
-   "lugar": "Koncertná sieň Dvorana, Bratislava",
-   "desde": "2026-12-13",
-   "hasta": "2026-12-13",
-   "horario": "18:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://www.livemusic.sk/koncert/ruah-solo-piano-tour-norbert-danis-bratislava-2026/59843",
-   "tickets": "https://predpredaj.sk/sk/listky/norbert-danis-ruah-solo-piano-tour-sk-bratislava-2026-12-13/?utm_source=live_music",
-   "fuente": "livemusic.sk",
-   "id": "imp-239b374731d2",
-   "cat": "concierto",
-   "t": {
-    "es": "Norbert Daniš – Ruah",
-    "en": "Norbert Daniš – Ruah"
-   }
-  },
-  {
-   "n": "Veľký filmový a seriálový kvíz Petra Konečného",
-   "lugar": "Kácečko, Kamenné námestie 1/a",
-   "desde": "2026-12-13",
-   "hasta": "2026-12-13",
-   "horario": "18:00",
-   "precio": "10 €",
-   "desc": "",
-   "web": "https://goout.net/en/velky-filmovy-a-serialovy-kviz-petra-konecneho/szpmcpy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1454,
-   "lng": 17.114,
-   "id": "imp-6fd8e886ea59",
-   "cat": "otro",
-   "t": {
-    "es": "Gran concurso de cine y series de Peter Konečný",
-    "en": "Peter Konečný's Big Movie and TV Series Quiz"
-   }
-  },
-  {
-   "n": "História istého násilia",
-   "lugar": "A4 – priestor súčasnej kultúry, Karpatská 2",
-   "desde": "2026-12-13",
-   "hasta": "2026-12-13",
-   "horario": "19:00",
-   "precio": "0–20 €",
-   "desc": "",
-   "web": "https://goout.net/en/historia-isteho-nasilia/szsntny/",
-   "tickets": "https://goout.net/en/historia-isteho-nasilia/szsntny/",
-   "fuente": "GoOut",
-   "lat": 48.1571,
-   "lng": 17.1136,
-   "id": "imp-6024f95af020",
-   "cat": "teatro",
-   "t": {
-    "es": "História istého násilia",
-    "en": "História istého násilia"
-   }
-  },
-  {
-   "n": "Juraj Hnilica + Symfonický orchester",
-   "lugar": "Koncertná sieň Slovenského rozhlasu, Bratislava",
-   "desde": "2026-12-13",
-   "hasta": "2026-12-13",
-   "horario": "19:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://www.livemusic.sk/koncert/symfonicky-orchester-juraj-hnilica-bratislava-2026/46854",
-   "tickets": "https://predpredaj.sk/sk/listky/juraj-hnilica-symfonicky-orchester-2026-12-13/?utm_source=live_music",
-   "fuente": "livemusic.sk",
-   "id": "imp-79bc27d65227",
-   "cat": "concierto",
-   "t": {
-    "es": "Juraj Hnilica + Orquesta Sinfónica",
-    "en": "Juraj Hnilica + Symphony Orchestra"
-   }
-  },
-  {
-   "n": "Adam Stvoriteľ",
-   "lugar": "Divadlo Lab, Svoradova 4",
-   "desde": "2026-12-14",
-   "hasta": "2026-12-14",
-   "horario": "19:00",
-   "precio": "2–8 €",
-   "desc": "",
-   "web": "https://goout.net/en/adam-stvoritel/szqtopy/",
-   "tickets": "https://goout.net/en/adam-stvoritel/szqtopy/",
-   "fuente": "GoOut",
-   "lat": 48.1453,
-   "lng": 17.1021,
-   "id": "imp-2ac416f34832",
-   "cat": "teatro",
-   "t": {
-    "es": "Adam Stvoriteľ",
-    "en": "Adam the Creator"
-   }
-  },
-  {
-   "n": "Desperate House Vibes: Kinet",
-   "lugar": "Nu Spirit Bar, Medená 96/16",
-   "desde": "2026-12-14",
-   "hasta": "2026-12-14",
-   "horario": "22:00",
-   "precio": "Gratis / Free",
-   "desc": "",
-   "web": "https://goout.net/en/desperate-house-vibes-kinet/szhwlqy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1422,
-   "lng": 17.1129,
-   "id": "imp-bb65660ac33e",
-   "cat": "fiesta",
-   "t": {
-    "es": "Desperate House Vibes: Kinet",
-    "en": "Desperate House Vibes: Kinet"
-   }
-  },
-  {
-   "n": "I hate my job: How to survive while you can´t quit",
-   "lugar": "",
-   "desde": "2026-12-15",
-   "hasta": "2026-12-15",
-   "horario": "18:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://www.meetup.com/bratislava-strategic-management-meetup-group/events/317759704/",
-   "tickets": "",
-   "fuente": "Meetup",
-   "id": "imp-ee5cc8443054",
-   "cat": "charla",
-   "t": {
-    "es": "I hate my job: How to survive while you can´t quit",
-    "en": "I hate my job: How to survive while you can´t quit"
-   }
-  },
-  {
-   "n": "Zeleň v meste s Lenkou Márföldy",
-   "lugar": "Pistoriho palác, Štefánikova 25",
-   "desde": "2026-12-15",
-   "hasta": "2026-12-15",
-   "horario": "18:00",
-   "precio": "20 €",
-   "desc": "",
-   "web": "https://goout.net/en/zelen-v-meste-s-lenkou-marfoldy/sznqfqy/",
-   "tickets": "https://goout.net/en/zelen-v-meste-s-lenkou-marfoldy/sznqfqy/",
-   "fuente": "GoOut",
-   "lat": 48.1522,
-   "lng": 17.1065,
-   "id": "imp-1edf528db4b0",
-   "cat": "otro",
-   "t": {
-    "es": "Verde en la ciudad, con Lenka Márföldy",
-    "en": "Green in the City with Lenka Márföldy"
-   }
-  },
-  {
-   "n": "Adam Stvoriteľ",
-   "lugar": "Divadlo Lab, Svoradova 4",
-   "desde": "2026-12-15",
-   "hasta": "2026-12-15",
-   "horario": "19:00",
-   "precio": "2–8 €",
-   "desc": "",
-   "web": "https://goout.net/en/adam-stvoritel/szrtopy/",
-   "tickets": "https://goout.net/en/adam-stvoritel/szrtopy/",
-   "fuente": "GoOut",
-   "lat": 48.1453,
-   "lng": 17.1021,
-   "id": "imp-1ca12ce922f4",
-   "cat": "teatro",
-   "t": {
-    "es": "Adam Stvoriteľ",
-    "en": "Adam the Creator"
-   }
-  },
-  {
-   "n": "Málo muziky",
-   "lugar": "Burkovňa, Ventúrska 3",
-   "desde": "2026-12-15",
-   "hasta": "2026-12-15",
-   "horario": "19:00",
-   "precio": "2–4 €",
-   "desc": "",
-   "web": "https://goout.net/en/malo-muziky/szauopy/",
-   "tickets": "https://goout.net/en/malo-muziky/szauopy/",
-   "fuente": "GoOut",
-   "lat": 48.1424,
-   "lng": 17.1064,
-   "id": "imp-c6fba32b9afa",
-   "cat": "teatro",
-   "t": {
-    "es": "Málo muziky",
-    "en": "Málo muziky"
-   }
-  },
-  {
-   "n": "Mária Čírová - Moje Vianoce 2026",
-   "lugar": "PEUGEOT aréna Bratislava",
-   "desde": "2026-12-15",
-   "hasta": "2026-12-15",
-   "horario": "19:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://www.livemusic.sk/koncert/moje-vianoce-maria-cirova-bratislava-2026/47243",
-   "tickets": "https://www.ticketportal.sk/performance/211250",
-   "fuente": "livemusic.sk",
-   "id": "imp-c69e036ec831",
-   "cat": "concierto",
-   "t": {
-    "es": "Mária Čírová - Mi Navidad 2026",
-    "en": "Mária Čírová – My Christmas 2026"
-   }
-  },
-  {
-   "n": "Vianoce s Tublatankou",
-   "lugar": "Veľké koncertné štúdio Slovenského rozhlasu, Bratislava",
-   "desde": "2026-12-15",
-   "hasta": "2026-12-15",
-   "horario": "19:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://www.livemusic.sk/koncert/vianoce-s-tublatankou-bratislava-2026/59528",
-   "tickets": "https://predpredaj.sk/sk/listky/vianoce-s-tublatankou-bratislava-2026-12-15/?utm_source=live_music",
-   "fuente": "livemusic.sk",
-   "id": "imp-be490e297b66",
-   "cat": "concierto",
-   "t": {
-    "es": "Navidad con Tublatanka",
-    "en": "Christmas with Tublatanka"
-   }
-  },
-  {
-   "n": "Mikrozvuk #67: Indrė Jurgelevičiūtė + Gintė Preisaitė",
-   "lugar": "LOM space, Mlynarovičova 5",
-   "desde": "2026-12-15",
-   "hasta": "2026-12-15",
-   "horario": "19:30",
-   "precio": "10–15 €",
-   "desc": "",
-   "web": "https://goout.net/en/mikrozvuk-67-indre-jurgeleviciute+ginte-preisaite/szbbhqy/",
-   "tickets": "https://goout.net/en/mikrozvuk-67-indre-jurgeleviciute+ginte-preisaite/szbbhqy/",
-   "fuente": "GoOut",
-   "lat": 48.1266,
-   "lng": 17.1192,
-   "id": "imp-d8ebb4a20478",
-   "cat": "concierto",
-   "t": {
-    "es": "Microsueno #67: Indrė Jurgelevičiūtė + Gintė Preisaitė",
-    "en": "Microsound #67: Indrė Jurgelevičiūtė + Gintė Preisaitė"
-   }
-  },
-  {
-   "n": "Apatiáni 2026. Zápisky z paranormálnej plavby",
-   "lugar": "A4 – priestor súčasnej kultúry, Karpatská 2",
-   "desde": "2026-12-15",
-   "hasta": "2026-12-15",
-   "horario": "20:00",
-   "precio": "0–15 €",
-   "desc": "",
-   "web": "https://goout.net/en/apatiani-2026-zapisky-z-paranormalnej-plavby/szvwhny/",
-   "tickets": "https://goout.net/en/apatiani-2026-zapisky-z-paranormalnej-plavby/szvwhny/",
-   "fuente": "GoOut",
-   "lat": 48.1571,
-   "lng": 17.1136,
-   "id": "imp-03e62a4f06a7",
-   "cat": "teatro",
-   "t": {
-    "es": "Los apáticos 2026. Notas de un viaje paranormal",
-    "en": "The Apathetics 2026: Notes from a Paranormal Voyage"
-   }
-  },
-  {
-   "n": "Nu Spirit Live: Zero Gravity",
-   "lugar": "Nu Spirit Bar, Medená 96/16",
-   "desde": "2026-12-15",
-   "hasta": "2026-12-15",
-   "horario": "20:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://goout.net/en/nu-spirit-live-zero-gravity/szmylqy/",
-   "tickets": "https://www.ticketportal.sk/event/Nu-Spirit-LIVE-Zero-Gravity-Plays-Covers",
-   "fuente": "GoOut",
-   "lat": 48.1422,
-   "lng": 17.1129,
-   "id": "imp-c438e9323134",
-   "cat": "concierto",
-   "t": {
-    "es": "Nu Spirit Live: Zero Gravity",
-    "en": "Nu Spirit Live: Zero Gravity"
-   }
-  },
-  {
-   "n": "Verejná generálka – Vianočný koncert",
-   "lugar": "Reduta (Slovenská filharmónia), Medená 3",
-   "desde": "2026-12-16",
-   "hasta": "2026-12-16",
-   "horario": "15:30",
-   "precio": "20 €",
-   "desc": "",
-   "web": "https://www.filharmonia.sk/vg1-2026",
-   "tickets": "https://www.filharmonia.sk/vg1-2026",
-   "fuente": "Slovenská filharmónia",
-   "id": "imp-e4bce26b4213",
-   "cat": "concierto",
-   "t": {
-    "es": "Ensayo general abierto al público – Concierto de Navidad",
-    "en": "Public dress rehearsal – Christmas Concert"
-   }
-  },
-  {
-   "n": "Vianočný pilates",
-   "lugar": "Neptune Club, Kolárska 473/3, 81106 Staré Mesto",
-   "desde": "2026-12-16",
-   "hasta": "2026-12-16",
-   "horario": "17:00",
-   "precio": "18 €",
-   "desc": "",
-   "web": "https://goout.net/en/vianocny-pilates/szkenpy/",
-   "tickets": "https://goout.net/en/vianocny-pilates/szkenpy/",
-   "fuente": "GoOut",
-   "lat": 48.1454,
-   "lng": 17.1127,
-   "id": "imp-29d157a23643",
-   "cat": "otro",
-   "t": {
-    "es": "Pilates navideño",
-    "en": "Christmas Pilates"
-   }
-  },
-  {
-   "n": "Peťa Polnišová & Evelyn: Inžinierky lásky (comedy show)",
-   "lugar": "STARS auditorium, Junácka 3011/10",
-   "desde": "2026-12-16",
-   "hasta": "2026-12-16",
-   "horario": "17:30",
-   "precio": "24–50 €",
-   "desc": "",
-   "web": "https://goout.net/en/peta-polnisova-and-evelyn-inzinierky-lasky-comedy-show/szhytny/",
-   "tickets": "https://goout.net/en/peta-polnisova-and-evelyn-inzinierky-lasky-comedy-show/szhytny/",
-   "fuente": "GoOut",
-   "lat": 48.1676,
-   "lng": 17.1424,
-   "id": "imp-b10cf330092f",
-   "cat": "otro",
-   "t": {
-    "es": "Peťa Polnišová y Evelyn: Ingenieras del amor (espectáculo de comedia)",
-    "en": "Peťa Polnišová & Evelyn: Engineers of Love (comedy show)"
-   }
-  },
-  {
-   "n": "Po kom budú pomenované verejné priestranstvá v nových štvrtiach Bratislavy?",
-   "lugar": "TU–BA, Štúrová 12/4",
-   "desde": "2026-12-16",
-   "hasta": "2026-12-16",
-   "horario": "18:30",
-   "precio": "Gratis / Free",
-   "desc": "",
-   "web": "https://goout.net/en/po-kom-budu-pomenovane-verejne-priestranstva-v-novych-stvrtiach-bratislavy/szwjjqy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1432,
-   "lng": 17.113,
-   "id": "imp-ec13ea1f886e",
-   "cat": "charla",
-   "t": {
-    "es": "¿Quiénes darán nombre a los espacios públicos de los nuevos barrios de Bratislava?",
-    "en": "After whom will public spaces in Bratislava's new neighborhoods be named?"
-   }
-  },
-  {
-   "n": "Koza alebo Kto je Sylvia?",
-   "lugar": "Štúdio Kaplnka, Ventúrska 3",
-   "desde": "2026-12-16",
-   "hasta": "2026-12-16",
-   "horario": "19:00",
-   "precio": "Gratis / Free",
-   "desc": "",
-   "web": "https://goout.net/en/koza-alebo-kto-je-sylvia/szxkkqy/",
-   "tickets": "https://goout.net/en/koza-alebo-kto-je-sylvia/szxkkqy/",
-   "fuente": "GoOut",
-   "lat": 48.1424,
-   "lng": 17.1064,
-   "id": "imp-744830822923",
-   "cat": "teatro",
-   "t": {
-    "es": "La cabra o ¿Quién es Sylvia?",
-    "en": "The Goat, or Who Is Sylvia?"
-   }
-  },
-  {
-   "n": "Všetky úžasné veci",
-   "lugar": "Ticho a spol., Školská 14",
-   "desde": "2026-12-16",
-   "hasta": "2026-12-16",
-   "horario": "19:00",
-   "precio": "20 €",
-   "desc": "",
-   "web": "https://goout.net/en/vsetky-uzasne-veci/szmnumy/",
-   "tickets": "https://goout.net/en/vsetky-uzasne-veci/szmnumy/",
-   "fuente": "GoOut",
-   "lat": 48.1535,
-   "lng": 17.1159,
-   "id": "imp-6bf0ac109f10",
-   "cat": "teatro",
-   "t": {
-    "es": "Todas las cosas maravillosas",
-    "en": "All the amazing things"
-   }
-  },
-  {
-   "n": "Vianoce v meste: Spin + Sonia + Smart",
-   "lugar": "Alchymista pub, Františkánske námestie 10",
-   "desde": "2026-12-16",
-   "hasta": "2026-12-16",
-   "horario": "21:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://goout.net/en/vianoce-v-meste-spin+sonia+smart/sztfoqy/",
-   "tickets": "https://www.ticketportal.sk/event/VIANOCE-V-MESTE",
-   "fuente": "GoOut",
-   "lat": 48.1449,
-   "lng": 17.1081,
-   "id": "imp-09f038cc4293",
-   "cat": "concierto",
-   "t": {
-    "es": "Navidad en la ciudad: Spin + Sonia + Smart",
-    "en": "Christmas in the City: Spin + Sonia + Smart"
-   }
-  },
-  {
-   "n": "SweetCup: Shifter + Bafko",
-   "lugar": "Nu Spirit Bar, Medená 96/16",
-   "desde": "2026-12-16",
-   "hasta": "2026-12-16",
-   "horario": "22:00",
-   "precio": "",
-   "desc": "",
-   "web": "https://goout.net/en/sweetcup-shifter+bafko/szrwlqy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1422,
-   "lng": 17.1129,
-   "id": "imp-420a275f8be4",
-   "cat": "fiesta",
-   "t": {
-    "es": "SweetCup: Shifter + Bafko",
-    "en": "SweetCup: Shifter + Bafko"
+    "es": "Vincent van Gogh",
+    "en": "Vincent van Gogh"
    }
   },
   {
@@ -2460,6 +658,44 @@
    "t": {
     "es": "DESmod - skoro akustik túr",
     "en": "DESmod - skoro akustik túr"
+   }
+  },
+  {
+   "n": "Kata Gurová & Menfis Fazuľa za barom",
+   "lugar": "Backstage Bar, Šafárikovo Námestie 7",
+   "desde": "2026-12-17",
+   "hasta": "2026-12-18",
+   "horario": "19:00",
+   "precio": "Gratis / Free",
+   "desc": "",
+   "web": "https://goout.net/en/kata-gurova-and-menfis-fazula-za-barom/szyiqqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1416,
+   "lng": 17.1156,
+   "id": "imp-acd60410fe40",
+   "cat": "fiesta",
+   "t": {
+    "es": "Kata Gurová y Menfis Fazuľa detrás de la barra",
+    "en": "Kata Gurová & Menfis Fazuľa behind the bar"
+   }
+  },
+  {
+   "n": "PyDataVE #29 - #DataEngineering & #MLEngineering",
+   "lugar": "",
+   "desde": "2026-12-17",
+   "hasta": "2026-12-17",
+   "horario": "19:00",
+   "precio": "",
+   "desc": "",
+   "web": "https://www.meetup.com/pydata-venice/events/312820146/",
+   "tickets": "",
+   "fuente": "Meetup",
+   "id": "imp-94d62f9a72ab",
+   "cat": "charla",
+   "t": {
+    "es": "PyDataVE #29 - #DataEngineering & #MLEngineering",
+    "en": "PyDataVE #29 - #DataEngineering & #MLEngineering"
    }
   },
   {
@@ -3212,7 +1448,7 @@
    "desde": "2026-12-20",
    "hasta": "2026-12-20",
    "horario": "18:00",
-   "precio": "10 €",
+   "precio": "10–30 €",
    "desc": "",
    "web": "https://goout.net/en/reading-riot-ovarius/szifkqy/",
    "tickets": "https://goout.net/en/reading-riot-ovarius/szifkqy/",
@@ -3288,10 +1524,10 @@
    "desde": "2026-12-21",
    "hasta": "2026-12-21",
    "horario": "16:00",
-   "precio": "",
+   "precio": "Vypredané / Sold out",
    "desc": "",
    "web": "https://www.ticketlive.sk/sk/event/vianocne-koncerty-zuzany-maurery-bratislava-1-21-12-2026",
-   "tickets": "https://www.ticketlive.sk/sk/event/vianocne-koncerty-zuzany-maurery-bratislava-1-21-12-2026",
+   "tickets": "",
    "fuente": "ticketlive.sk",
    "id": "imp-e1e25b0548dc",
    "cat": "concierto",
@@ -3508,6 +1744,472 @@
    "t": {
     "es": "Feliz Navidad: Hajtkovič",
     "en": "Merry Xmas: Hajtkovič"
+   }
+  },
+  {
+   "n": "Club Oldies: Christmas Edition",
+   "lugar": "Aldea Club, Františkánske námestie 408/3",
+   "desde": "2026-12-25",
+   "hasta": "2026-12-25",
+   "horario": "22:00",
+   "precio": "",
+   "desc": "",
+   "web": "https://goout.net/en/club-oldies-christmas-edition/szmuupy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1443,
+   "lng": 17.1084,
+   "id": "imp-62fa6496568f",
+   "cat": "fiesta",
+   "t": {
+    "es": "Club Oldies: Christmas Edition",
+    "en": "Club Oldies: Christmas Edition"
+   }
+  },
+  {
+   "n": "Reload: FLP",
+   "lugar": "Great Club, Suché mýto 6",
+   "desde": "2026-12-25",
+   "hasta": "2026-12-25",
+   "horario": "22:00",
+   "precio": "",
+   "desc": "",
+   "web": "https://goout.net/en/reload-flp/sznfiqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.147,
+   "lng": 17.1068,
+   "id": "imp-39244a1081a1",
+   "cat": "fiesta",
+   "t": {
+    "es": "Reload: FLP",
+    "en": "Reload: FLP"
+   }
+  },
+  {
+   "n": "Tobias Trajanov",
+   "lugar": "Hviezdoslavovo námestie, Hviezdoslavovo nám.",
+   "desde": "2026-12-26",
+   "hasta": "2026-12-26",
+   "horario": "19:00",
+   "precio": "Gratis / Free",
+   "desc": "",
+   "web": "https://goout.net/en/tobias-trajanov/szjogqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1413,
+   "lng": 17.1075,
+   "id": "imp-c06867eb3699",
+   "cat": "fiesta",
+   "t": {
+    "es": "Tobias Trajanov",
+    "en": "Tobias Trajanov"
+   }
+  },
+  {
+   "n": "HOGO POGO v klube Pod Lampou",
+   "lugar": ".klub pod lampou Bratislava",
+   "desde": "2026-12-26",
+   "hasta": "2026-12-26",
+   "horario": "20:00",
+   "precio": "",
+   "desc": "",
+   "web": "https://www.ticketlive.sk/sk/event/hogo-pogo-bratislava-26-12-2026",
+   "tickets": "https://www.ticketlive.sk/sk/event/hogo-pogo-bratislava-26-12-2026",
+   "fuente": "ticketlive.sk",
+   "id": "imp-b999a19ea2e5",
+   "cat": "concierto",
+   "t": {
+    "es": "HOGO POGO en el club Pod Lampou",
+    "en": "HOGO POGO at the Pod Lampou Club"
+   }
+  },
+  {
+   "n": "Latino Party",
+   "lugar": "Club Hron, Dudvážska 5",
+   "desde": "2026-12-26",
+   "hasta": "2026-12-26",
+   "horario": "20:00",
+   "precio": "15 €",
+   "desc": "",
+   "web": "https://goout.net/en/latino-party/szypgqy/",
+   "tickets": "https://goout.net/en/latino-party/szypgqy/",
+   "fuente": "GoOut",
+   "lat": 48.1369,
+   "lng": 17.2144,
+   "id": "imp-f27f421db1bd",
+   "cat": "fiesta",
+   "t": {
+    "es": "Latino Party",
+    "en": "Latino Party"
+   }
+  },
+  {
+   "n": "ViaNočná: Merry Crisis",
+   "lugar": "Nová Cvernovka, Račianska 1575/78",
+   "desde": "2026-12-26",
+   "hasta": "2026-12-27",
+   "horario": "20:00",
+   "precio": "9.90–65.40 €",
+   "desc": "",
+   "web": "https://goout.net/en/vianocna-merry-crisis/szgleqy/",
+   "tickets": "https://goout.net/en/vianocna-merry-crisis/szgleqy/",
+   "fuente": "GoOut",
+   "lat": 48.1831,
+   "lng": 17.1317,
+   "id": "imp-5b5dfb37e96d",
+   "cat": "fiesta",
+   "t": {
+    "es": "Navidad: Merry Crisis",
+    "en": "Christmas: Merry Crisis"
+   }
+  },
+  {
+   "n": "Štefan v meste x Oldies v meste",
+   "lugar": "Alchymista pub, Františkánske námestie 10",
+   "desde": "2026-12-26",
+   "hasta": "2026-12-26",
+   "horario": "20:00",
+   "precio": "",
+   "desc": "",
+   "web": "https://goout.net/en/stefan-v-meste-x-oldies-v-meste/szylkqy/",
+   "tickets": "https://www.ticketportal.sk/event/STEFAN-V-MESTE-OLDIES-V-MESTE",
+   "fuente": "GoOut",
+   "lat": 48.1449,
+   "lng": 17.1081,
+   "id": "imp-231b1fd4fa18",
+   "cat": "fiesta",
+   "t": {
+    "es": "Štefan v meste (Esteban en la ciudad) x Oldies v meste (Viejos en la ciudad)",
+    "en": "Štefan in Town x Oldies in Town"
+   }
+  },
+  {
+   "n": "Temná Štefánska: Hugo Hypetrain + Stame",
+   "lugar": "Temný Ost Block, Kamenné námestie 1",
+   "desde": "2026-12-26",
+   "hasta": "2026-12-27",
+   "horario": "22:00",
+   "precio": "Gratis / Free",
+   "desc": "",
+   "web": "https://goout.net/en/temna-stefanska-hugo-hypetrain+stame/szlliqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1449,
+   "lng": 17.1143,
+   "id": "imp-f63c37ea3a57",
+   "cat": "fiesta",
+   "t": {
+    "es": "Temná Štefánska: Hugo Hypetrain + Stame",
+    "en": "Dark Štefánska: Hugo Hypetrain + Stame"
+   }
+  },
+  {
+   "n": "Štefanská párty: Eren",
+   "lugar": "Great Club, Suché mýto 6",
+   "desde": "2026-12-26",
+   "hasta": "2026-12-26",
+   "horario": "22:00",
+   "precio": "",
+   "desc": "",
+   "web": "https://goout.net/en/stefanska-party-eren/szofiqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.147,
+   "lng": 17.1068,
+   "id": "imp-9c597ba1504a",
+   "cat": "fiesta",
+   "t": {
+    "es": "Fiesta de San Esteban: Eren",
+    "en": "Boxing Day Party: Eren"
+   }
+  },
+  {
+   "n": "Richard Müller - Vianoce´26",
+   "lugar": "Stará tržnica, Bratislava",
+   "desde": "2026-12-27",
+   "hasta": "2026-12-27",
+   "horario": "18:00",
+   "precio": "",
+   "desc": "",
+   "web": "https://www.livemusic.sk/koncert/vianoce26-richard-muller-bratislava-2026-12-27/60447",
+   "tickets": "https://predpredaj.sk/sk/listky/richard-muller-vianoce26-bratislava-pridany-koncert-2026-12-27/?utm_source=live_music",
+   "fuente": "livemusic.sk",
+   "id": "imp-7a8ed25e84b0",
+   "cat": "concierto",
+   "t": {
+    "es": "Richard Müller - Vianoce´26",
+    "en": "Richard Müller - Vianoce´26"
+   }
+  },
+  {
+   "n": "Jozef Holly - Power piano show",
+   "lugar": "Veľké koncertné štúdio Slov. rozhlasu, Bratislava",
+   "desde": "2026-12-27",
+   "hasta": "2026-12-27",
+   "horario": "19:00",
+   "precio": "",
+   "desc": "",
+   "web": "https://www.livemusic.sk/koncert/power-piano-show-jozef-holly-bratislava-2026-12-27/60600",
+   "tickets": "https://www.ticketportal.sk/performance/1210646",
+   "fuente": "livemusic.sk",
+   "id": "imp-a5a4298205af",
+   "cat": "concierto",
+   "t": {
+    "es": "Jozef Holly - Power piano show",
+    "en": "Jozef Holly - Power piano show"
+   }
+  },
+  {
+   "n": "Filip Jančík - Dokonalé Vianoce 2026",
+   "lugar": "Veľké koncertné štúdio Slovenského rozhlasu, Bratislava",
+   "desde": "2026-12-28",
+   "hasta": "2026-12-28",
+   "horario": "20:00",
+   "precio": "",
+   "desc": "",
+   "web": "https://www.livemusic.sk/koncert/dokonale-vianoce-filip-jancik-bratislava-2026-12-28/59848",
+   "tickets": "https://predpredaj.sk/sk/listky/filip-jancik-dokonale-vianoce-2026-bratislava-2026-12-28/?utm_source=live_music",
+   "fuente": "livemusic.sk",
+   "id": "imp-bc5f54b44d29",
+   "cat": "concierto",
+   "t": {
+    "es": "Filip Jančík - Una Navidad perfecta 2026",
+    "en": "Filip Jančík – A Perfect Christmas 2026"
+   }
+  },
+  {
+   "n": "Filip Jančík - Dokonalé Vianoce 2026",
+   "lugar": "Veľké koncertné štúdio Slovenského rozhlasu, Bratislava",
+   "desde": "2026-12-29",
+   "hasta": "2026-12-29",
+   "horario": "17:00",
+   "precio": "",
+   "desc": "",
+   "web": "https://www.livemusic.sk/koncert/dokonale-vianoce-filip-jancik-bratislava-2026-12-29/60842",
+   "tickets": "https://predpredaj.sk/sk/listky/filip-jancik-dokonale-vianoce-2026-bratislava-3-2026-12-29/?utm_source=live_music",
+   "fuente": "livemusic.sk",
+   "id": "imp-2232c6566add",
+   "cat": "concierto",
+   "t": {
+    "es": "Filip Jančík - Una Navidad perfecta 2026",
+    "en": "Filip Jančík – A Perfect Christmas 2026"
+   }
+  },
+  {
+   "n": "Frank Sinatra & Friends",
+   "lugar": "PEUGEOT aréna Bratislava",
+   "desde": "2026-12-30",
+   "hasta": "2026-12-30",
+   "horario": "20:00",
+   "precio": "",
+   "desc": "",
+   "web": "https://www.livemusic.sk/koncert/friends-frank-sinatra-bratislava-2026/49464",
+   "tickets": "https://www.ticketportal.sk/performance/212141",
+   "fuente": "livemusic.sk",
+   "id": "imp-2b6aab2daa7a",
+   "cat": "concierto",
+   "t": {
+    "es": "Frank Sinatra & Friends",
+    "en": "Frank Sinatra & Friends"
+   }
+  },
+  {
+   "n": "Trip to Brazil: Kinet",
+   "lugar": "Nu Spirit Bar, Medená 96/16",
+   "desde": "2026-12-30",
+   "hasta": "2026-12-30",
+   "horario": "22:00",
+   "precio": "",
+   "desc": "",
+   "web": "https://goout.net/en/trip-to-brazil-kinet/szywlqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1422,
+   "lng": 17.1129,
+   "id": "imp-5c30681bdfdc",
+   "cat": "fiesta",
+   "t": {
+    "es": "Trip to Brazil: Kinet",
+    "en": "Trip to Brazil: Kinet"
+   }
+  },
+  {
+   "n": "Nejdem na chatu",
+   "lugar": "Nová Cvernovka, Račianska 1575/78",
+   "desde": "2026-12-31",
+   "hasta": "2026-12-31",
+   "horario": "",
+   "precio": "14–40 €",
+   "desc": "",
+   "web": "https://goout.net/en/nejdem-na-chatu/szdyoqy/",
+   "tickets": "https://goout.net/en/nejdem-na-chatu/szdyoqy/",
+   "fuente": "GoOut",
+   "lat": 48.1831,
+   "lng": 17.1317,
+   "id": "imp-8cf29fc0a674",
+   "cat": "fiesta",
+   "t": {
+    "es": "No voy a entrar en el chat",
+    "en": "I'm not going to the cottage."
+   }
+  },
+  {
+   "n": "Silvestrovský koncert",
+   "lugar": "Reduta (Slovenská filharmónia), Medená 3",
+   "desde": "2026-12-31",
+   "hasta": "2026-12-31",
+   "horario": "16:00",
+   "precio": "35–40 €",
+   "desc": "",
+   "web": "https://www.filharmonia.sk/m6-2026",
+   "tickets": "https://www.filharmonia.sk/m6-2026",
+   "fuente": "Slovenská filharmónia",
+   "id": "imp-61ae2112a2ed",
+   "cat": "concierto",
+   "t": {
+    "es": "Concierto de Nochevieja",
+    "en": "New Year's Eve Concert"
+   }
+  },
+  {
+   "n": "Silvester v meste: Ego",
+   "lugar": "Alchymista pub, Františkánske námestie 10",
+   "desde": "2026-12-31",
+   "hasta": "2026-12-31",
+   "horario": "20:00",
+   "precio": "",
+   "desc": "",
+   "web": "https://goout.net/en/silvester-v-meste-ego/szemkqy/",
+   "tickets": "https://www.ticketportal.sk/event/SILVESTER-V-MESTE-EGO-LIVE-SHOW",
+   "fuente": "GoOut",
+   "lat": 48.1449,
+   "lng": 17.1081,
+   "id": "imp-4d2a9bfb7212",
+   "cat": "concierto",
+   "t": {
+    "es": "Nochevieja en la ciudad: Ego",
+    "en": "New Year's Eve in the city: Ego"
+   }
+  },
+  {
+   "n": "Backstage Bar Silvester: Yanko Kral + Neraev + Stame",
+   "lugar": "Backstage Bar, Šafárikovo Námestie 7",
+   "desde": "2026-12-31",
+   "hasta": "2027-01-01",
+   "horario": "21:00",
+   "precio": "10–15 €",
+   "desc": "",
+   "web": "https://goout.net/en/backstage-bar-silvester-yanko-kral+neraev+stame/szdeqqy/",
+   "tickets": "https://goout.net/en/backstage-bar-silvester-yanko-kral+neraev+stame/szdeqqy/",
+   "fuente": "GoOut",
+   "lat": 48.1416,
+   "lng": 17.1156,
+   "id": "imp-9ae306559af8",
+   "cat": "fiesta",
+   "t": {
+    "es": "Backstage Bar Silvester: Yanko Kral + Neraev + Stame",
+    "en": "Backstage Bar Silvester: Yanko Kral + Neraev + Stame"
+   }
+  },
+  {
+   "n": "Silvester v Bohéme: MTV Edition – 90’ & 00’",
+   "lugar": "Bohéma Bar, Kamenné Námestie 1",
+   "desde": "2026-12-31",
+   "hasta": "2027-01-01",
+   "horario": "21:00",
+   "precio": "10 €",
+   "desc": "",
+   "web": "https://goout.net/en/silvester-v-boheme-mtv-edition-90-and-00/szmgoqy/",
+   "tickets": "https://goout.net/en/silvester-v-boheme-mtv-edition-90-and-00/szmgoqy/",
+   "fuente": "GoOut",
+   "lat": 48.1449,
+   "lng": 17.1143,
+   "id": "imp-10dd681b01a1",
+   "cat": "fiesta",
+   "t": {
+    "es": "Nochevieja en Bohéme: Edición MTV – Años 90 y 2000",
+    "en": "New Year's Eve in Bohème: MTV Edition – 90s & 00s"
+   }
+  },
+  {
+   "n": "Happy New Year: Lukas.O",
+   "lugar": "Great Club, Suché mýto 6",
+   "desde": "2026-12-31",
+   "hasta": "2026-12-31",
+   "horario": "22:00",
+   "precio": "",
+   "desc": "",
+   "web": "https://goout.net/en/happy-new-year-lukas-o/szqhhqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.147,
+   "lng": 17.1068,
+   "id": "imp-1a27b62e84a4",
+   "cat": "fiesta",
+   "t": {
+    "es": "Happy New Year: Lukas.O",
+    "en": "Happy New Year: Lukas.O"
+   }
+  },
+  {
+   "n": "SilMäster 2026",
+   "lugar": "Subdeck, Tyršovo náb.",
+   "desde": "2026-12-31",
+   "hasta": "2027-01-01",
+   "horario": "22:00",
+   "precio": "20–25 €",
+   "desc": "",
+   "web": "https://goout.net/en/silmaster-2026/sztpkqy/",
+   "tickets": "https://goout.net/en/silmaster-2026/sztpkqy/",
+   "fuente": "GoOut",
+   "lat": 48.1369,
+   "lng": 17.1162,
+   "id": "imp-d494313756dd",
+   "cat": "fiesta",
+   "t": {
+    "es": "SilMäster 2026",
+    "en": "SilMäster 2026"
+   }
+  },
+  {
+   "n": "Temný New Year's Eve: Otec Mirec + friends",
+   "lugar": "Temný Ost Block, Kamenné námestie 1",
+   "desde": "2026-12-31",
+   "hasta": "2027-01-01",
+   "horario": "22:00",
+   "precio": "Gratis / Free",
+   "desc": "",
+   "web": "https://goout.net/en/temny-new-years-eve-otec-mirec+friends/szmliqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1449,
+   "lng": 17.1143,
+   "id": "imp-b72f796f3469",
+   "cat": "fiesta",
+   "t": {
+    "es": "Nochevieja oscura: Otec Mirec + amigos",
+    "en": "Dark New Year's Eve: Father Mirec + friends"
+   }
+  },
+  {
+   "n": "Tepláreň Silvester: Rhuby Wax + Tapcue + ďalší",
+   "lugar": "Šafko Klub, Šafárikovo nám. 7",
+   "desde": "2026-12-31",
+   "hasta": "2026-12-31",
+   "horario": "22:00",
+   "precio": "12–20 €",
+   "desc": "",
+   "web": "https://goout.net/en/teplaren-silvester-rhuby-wax+tapcue+dalsi/szwoiqy/",
+   "tickets": "",
+   "fuente": "GoOut",
+   "lat": 48.1419,
+   "lng": 17.1155,
+   "id": "imp-7500824aa47d",
+   "cat": "fiesta",
+   "t": {
+    "es": "Fiesta de Nochevieja en Tepláreň: Rhuby Wax + Tapcue + otros",
+    "en": "Tepláreň New Year's Eve: Rhuby Wax + Tapcue + others"
    }
   }
  ]
