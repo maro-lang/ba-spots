@@ -1,6 +1,6 @@
 {
  "formato": "citas-bratislava-eventos/1",
- "generado": "2026-12-24T21:11+01:00",
+ "generado": "2026-12-24T21:43+01:00",
  "eventos": [
   {
    "n": "11. Bienále voľného výtvarného umenia",
@@ -953,6 +953,24 @@
   {
    "n": "Filip Jančík - Dokonalé Vianoce 2026",
    "lugar": "Veľké koncertné štúdio Slovenského rozhlasu, Bratislava",
+   "desde": "2026-12-28",
+   "hasta": "2026-12-28",
+   "horario": "20:00",
+   "precio": "",
+   "desc": "",
+   "web": "https://www.livemusic.sk/koncert/dokonale-vianoce-filip-jancik-bratislava-2026-12-28/59848",
+   "tickets": "https://predpredaj.sk/sk/listky/filip-jancik-dokonale-vianoce-2026-bratislava-2026-12-28/",
+   "fuente": "livemusic.sk",
+   "id": "imp-bc5f54b44d29",
+   "cat": "concierto",
+   "t": {
+    "es": "Filip Jančík - Una Navidad perfecta 2026",
+    "en": "Filip Jančík – A Perfect Christmas 2026"
+   }
+  },
+  {
+   "n": "Filip Jančík - Dokonalé Vianoce 2026",
+   "lugar": "Veľké koncertné štúdio Slovenského rozhlasu, Bratislava",
    "desde": "2026-12-29",
    "hasta": "2026-12-29",
    "horario": "17:00",
@@ -1055,7 +1073,7 @@
    "precio": "",
    "desc": "",
    "web": "https://goout.net/en/silvester-dungeon-2026/szpyuqy/",
-   "tickets": "https://goout.net/en/silvester-dominik-gehringer+makepeace+dalsi/szftopy/",
+   "tickets": "",
    "fuente": "GoOut",
    "lat": 48.1531,
    "lng": 17.1069,
@@ -1167,6 +1185,26 @@
    }
   },
   {
+   "n": "Silvester: Galagha + Gambo",
+   "lugar": "Nu Spirit Bar, Medená 96/16",
+   "desde": "2026-12-31",
+   "hasta": "2026-12-31",
+   "horario": "22:00",
+   "precio": "",
+   "desc": "",
+   "web": "https://goout.net/en/silvester-galagha+gambo/szbxlqy/",
+   "tickets": "https://goout.net/en/silvester-dominik-gehringer+makepeace+dalsi/szftopy/",
+   "fuente": "GoOut",
+   "lat": 48.1422,
+   "lng": 17.1129,
+   "id": "imp-92a2a3f0b6a8",
+   "cat": "fiesta",
+   "t": {
+    "es": "Silvester: Galagha + Gambo",
+    "en": "Silvester: Galagha + Gambo"
+   }
+  },
+  {
    "n": "Temný New Year's Eve: Otec Mirec + friends",
    "lugar": "Temný Ost Block, Kamenné námestie 1",
    "desde": "2026-12-31",
@@ -1184,26 +1222,6 @@
    "t": {
     "es": "Nochevieja en Temný: Otec Mirec + amigos",
     "en": "Temný New Year's Eve: Otec Mirec + friends"
-   }
-  },
-  {
-   "n": "Tepláreň Silvester: Rhuby Wax + Tapcue + ďalší",
-   "lugar": "Šafko Klub, Šafárikovo nám. 7",
-   "desde": "2026-12-31",
-   "hasta": "2026-12-31",
-   "horario": "22:00",
-   "precio": "12–20 €",
-   "desc": "",
-   "web": "https://goout.net/en/teplaren-silvester-rhuby-wax+tapcue+dalsi/szwoiqy/",
-   "tickets": "",
-   "fuente": "GoOut",
-   "lat": 48.1419,
-   "lng": 17.1155,
-   "id": "imp-7500824aa47d",
-   "cat": "fiesta",
-   "t": {
-    "es": "Fiesta de Nochevieja en Tepláreň: Rhuby Wax + Tapcue + otros",
-    "en": "Tepláreň New Year's Eve: Rhuby Wax + Tapcue + others"
    }
   },
   {
