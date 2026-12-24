@@ -1,6 +1,6 @@
 {
  "formato": "citas-bratislava-eventos/1",
- "generado": "2026-12-24T08:28+01:00",
+ "generado": "2026-12-24T21:11+01:00",
  "eventos": [
   {
    "n": "11. Bienále voľného výtvarného umenia",
@@ -543,26 +543,6 @@
    }
   },
   {
-   "n": "Štedrovečerná",
-   "lugar": "Šafko Klub, Šafárikovo nám. 7",
-   "desde": "2026-12-24",
-   "hasta": "2026-12-25",
-   "horario": "21:00",
-   "precio": "10 €",
-   "desc": "",
-   "web": "https://goout.net/en/stedrovecerna/szcetqy/",
-   "tickets": "https://goout.net/en/stedrovecerna/szcetqy/",
-   "fuente": "GoOut",
-   "lat": 48.1419,
-   "lng": 17.1155,
-   "id": "imp-b1e921a00b67",
-   "cat": "fiesta",
-   "t": {
-    "es": "Nochebuena",
-    "en": "Christmas Eve"
-   }
-  },
-  {
    "n": "Polnočná: Kinet + guest",
    "lugar": "Nu Spirit Bar, Medená 96/16",
    "desde": "2026-12-24",
@@ -583,6 +563,26 @@
    }
   },
   {
+   "n": "Štedrovečerná",
+   "lugar": "Šafko Klub, Šafárikovo nám. 7",
+   "desde": "2026-12-24",
+   "hasta": "2026-12-25",
+   "horario": "22:00",
+   "precio": "10 €",
+   "desc": "",
+   "web": "https://goout.net/en/stedrovecerna/szcetqy/",
+   "tickets": "https://goout.net/en/stedrovecerna/szcetqy/",
+   "fuente": "GoOut",
+   "lat": 48.1419,
+   "lng": 17.1155,
+   "id": "imp-b1e921a00b67",
+   "cat": "fiesta",
+   "t": {
+    "es": "Nochebuena",
+    "en": "Christmas Eve"
+   }
+  },
+  {
    "n": "Slobodná Európa",
    "lugar": "Randal Club Bratislava",
    "desde": "2026-12-24",
@@ -590,10 +590,10 @@
    "horario": "22:30",
    "precio": "",
    "desc": "",
-   "web": "https://www.ticketlive.sk/sk/event/slobodna-europa-bratislava-24-12-2026",
-   "tickets": "https://www.ticketlive.sk/sk/event/slobodna-europa-bratislava-24-12-2026",
-   "fuente": "ticketlive.sk",
-   "id": "imp-7e6f91157a5b",
+   "web": "https://www.livemusic.sk/koncert/slobodna-europa-bratislava-2026/61560",
+   "tickets": "",
+   "fuente": "livemusic.sk",
+   "id": "imp-894a3e7c95c5",
    "cat": "concierto",
    "t": {
     "es": "Slobodná Európa",
@@ -678,6 +678,24 @@
    "t": {
     "es": "Vincent van Gogh",
     "en": "Vincent van Gogh"
+   }
+  },
+  {
+   "n": "Richard Müller - Vianoce´26",
+   "lugar": "Stará tržnica, Bratislava",
+   "desde": "2026-12-26",
+   "hasta": "2026-12-26",
+   "horario": "18:00",
+   "precio": "",
+   "desc": "",
+   "web": "https://www.livemusic.sk/koncert/vianoce26-richard-muller-bratislava-2026/58346",
+   "tickets": "https://predpredaj.sk/sk/listky/richard-muller-vianoce26-bratislava-2026-12-26/",
+   "fuente": "livemusic.sk",
+   "id": "imp-e43f7320744f",
+   "cat": "concierto",
+   "t": {
+    "es": "Richard Müller - Vianoce´26",
+    "en": "Richard Müller - Vianoce´26"
    }
   },
   {
@@ -859,6 +877,60 @@
    }
   },
   {
+   "n": "Richard Müller - Vianoce´26",
+   "lugar": "Stará tržnica, Bratislava",
+   "desde": "2026-12-27",
+   "hasta": "2026-12-27",
+   "horario": "18:00",
+   "precio": "",
+   "desc": "",
+   "web": "https://www.livemusic.sk/koncert/vianoce26-richard-muller-bratislava-2026-12-27/60447",
+   "tickets": "https://predpredaj.sk/sk/listky/richard-muller-vianoce26-bratislava-pridany-koncert-2026-12-27/",
+   "fuente": "livemusic.sk",
+   "id": "imp-7a8ed25e84b0",
+   "cat": "concierto",
+   "t": {
+    "es": "Richard Müller - Vianoce´26",
+    "en": "Richard Müller - Vianoce´26"
+   }
+  },
+  {
+   "n": "Jozef Holly - Power piano show",
+   "lugar": "Veľké koncertné štúdio Slov. rozhlasu, Bratislava",
+   "desde": "2026-12-27",
+   "hasta": "2026-12-27",
+   "horario": "19:00",
+   "precio": "",
+   "desc": "",
+   "web": "https://www.livemusic.sk/koncert/power-piano-show-jozef-holly-bratislava-2026-12-27/60600",
+   "tickets": "https://www.ticketportal.sk/performance/1210650",
+   "fuente": "livemusic.sk",
+   "id": "imp-a5a4298205af",
+   "cat": "concierto",
+   "t": {
+    "es": "Jozef Holly - Power piano show",
+    "en": "Jozef Holly - Power piano show"
+   }
+  },
+  {
+   "n": "Filip Jančík - Dokonalé Vianoce 2026",
+   "lugar": "Veľké koncertné štúdio Slovenského rozhlasu, Bratislava",
+   "desde": "2026-12-28",
+   "hasta": "2026-12-28",
+   "horario": "17:00",
+   "precio": "",
+   "desc": "",
+   "web": "https://www.livemusic.sk/koncert/dokonale-vianoce-filip-jancik-bratislava-2026-12-28-17-00/60056",
+   "tickets": "https://predpredaj.sk/sk/listky/filip-jancik-dokonale-vianoce-2026-bratislava-2-2026-12-28/",
+   "fuente": "livemusic.sk",
+   "id": "imp-a351028bbcbf",
+   "cat": "concierto",
+   "t": {
+    "es": "Filip Jančík - Una Navidad perfecta 2026",
+    "en": "Filip Jančík – A Perfect Christmas 2026"
+   }
+  },
+  {
    "n": "Dungeons & Dragons Sessions: Na ceste hrdinov",
    "lugar": "Dungeon Pub, Štefánikova 14",
    "desde": "2026-12-28",
@@ -876,6 +948,24 @@
    "t": {
     "es": "Sesiones de Dungeons & Dragons: En el camino de los héroes",
     "en": "Dungeons & Dragons Sessions: On the Path of Heroes"
+   }
+  },
+  {
+   "n": "Filip Jančík - Dokonalé Vianoce 2026",
+   "lugar": "Veľké koncertné štúdio Slovenského rozhlasu, Bratislava",
+   "desde": "2026-12-29",
+   "hasta": "2026-12-29",
+   "horario": "17:00",
+   "precio": "",
+   "desc": "",
+   "web": "https://www.livemusic.sk/koncert/dokonale-vianoce-filip-jancik-bratislava-2026-12-29/60842",
+   "tickets": "https://predpredaj.sk/sk/listky/filip-jancik-dokonale-vianoce-2026-bratislava-3-2026-12-29/",
+   "fuente": "livemusic.sk",
+   "id": "imp-2232c6566add",
+   "cat": "concierto",
+   "t": {
+    "es": "Filip Jančík - Una Navidad perfecta 2026",
+    "en": "Filip Jančík – A Perfect Christmas 2026"
    }
   },
   {
